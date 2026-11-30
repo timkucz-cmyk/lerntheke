@@ -7,21 +7,21 @@
       "themen": [
         {
           "id": "prozentrechnung",
-          "name": "Dreisatz, Prozent- und Zinsrechnung – Training",
+          "name": "Dreisatz, Prozent- und Zinsrechnung",
           "fach": "mathe",
           "aktiv": true,
           "beschreibung": "Antiproportionale Zuordnung, Dreisatz, Grundwert/Prozentwert/Prozentsatz, Rabatte, Zinsen"
         },
         {
           "id": "zuordnungen",
-          "name": "Zuordnungen – Training",
+          "name": "Zuordnungen",
           "fach": "mathe",
           "aktiv": true,
           "beschreibung": "Diagramme lesen, Formeln und Wertetabellen, proportionale Zuordnungen"
         },
         {
           "id": "geometrie",
-          "name": "Winkel, Dreiecke und Konstruktionen – Training",
+          "name": "Winkel, Dreiecke und Konstruktionen",
           "fach": "mathe",
           "aktiv": true,
           "beschreibung": "Neben-, Scheitel-, Stufen- und Wechselwinkel, Winkelsummen, Basiswinkelsatz, Satz des Thales, Grundkonstruktionen, besondere Linien, Umkreis und Inkreis"
@@ -41,28 +41,28 @@
       "themen": [
         {
           "id": "terme-und-gleichungen",
-          "name": "Terme und Gleichungen – Training",
+          "name": "Terme und Gleichungen",
           "fach": "mathe",
           "aktiv": true,
           "beschreibung": "Terme umformen, binomische Formeln, Gleichungen und Ungleichungen, Sachprobleme"
         },
         {
           "id": "flaecheninhalt",
-          "name": "Flächeninhalt ebener Figuren – Training",
+          "name": "Flächeninhalt ebener Figuren",
           "fach": "mathe",
           "aktiv": true,
           "beschreibung": "Haus der Vierecke, Kongruenzsätze, Konstruktion, Parallelogramm, Dreieck, Trapez, Drachen und Raute, Vielecke"
         },
         {
           "id": "lineare-funktionen",
-          "name": "Lineare Funktionen – Training",
+          "name": "Lineare Funktionen",
           "fach": "mathe",
           "aktiv": true,
           "beschreibung": "Funktionsbegriff, Steigung, y-Achsenabschnitt, Funktionsgleichung, Nullstelle, Schnittpunkt"
         },
         {
           "id": "lineare-gleichungssysteme",
-          "name": "Lineare Gleichungssysteme – Training",
+          "name": "Lineare Gleichungssysteme",
           "fach": "mathe",
           "aktiv": true,
           "beschreibung": "Gleichungen mit zwei Variablen, grafisch lösen, Anzahl der Lösungen, Gleichsetzungs-, Einsetzungs- und Additionsverfahren, Sachaufgaben"
@@ -282,28 +282,28 @@
       "themen": [
         {
           "id": "integralrechnung",
-          "name": "Integralrechnung – Training",
+          "name": "Integralrechnung",
           "fach": "mathe",
           "aktiv": true,
           "beschreibung": "Ober-/Untersumme, Stammfunktionen, Hauptsatz, Flächen, Änderungsrate und Bestand, Mittelwerte, grafisch integrieren"
         },
         {
           "id": "analytische-geometrie",
-          "name": "Analytische Geometrie – Trainingswoche",
+          "name": "Analytische Geometrie",
           "fach": "mathe",
           "aktiv": true,
           "beschreibung": "Skalarprodukt, Vektorprodukt, Ebenen in Parameter-, Koordinaten- und Normalenform, Lagebeziehungen, Schnittpunkte, Winkel, Scharen"
         },
         {
           "id": "analysis",
-          "name": "Analysis – Trainingswoche",
+          "name": "Analysis",
           "fach": "mathe",
           "aktiv": true,
           "beschreibung": "Produkt- und Kettenregel, Tangente und Normale, Stetigkeit, e-Funktion, Funktionen mit e-Anteil, Wendetangente, Randextrema, Ortskurven, Optimierung"
         },
         {
           "id": "stochastik",
-          "name": "Stochastik (Q1) – Trainingswoche",
+          "name": "Stochastik (Q1)",
           "fach": "mathe",
           "aktiv": true,
           "beschreibung": "Lage- und Streumaße, Zufallsgrößen, Simulation, Erwartungswert und Standardabweichung, Bernoulli-Ketten, Binomialverteilung, hypergeometrische Verteilung"
@@ -344,14 +344,14 @@
       "themen": [
         {
           "id": "quantenphysik",
-          "name": "Quantenphysik – Training",
+          "name": "Quantenphysik",
           "fach": "physik",
           "aktiv": true,
           "beschreibung": "Photoeffekt, Photonen, Quantenobjekte und Wahrscheinlichkeit, Weginformation, Deutung, Elektronen und de Broglie"
         },
         {
           "id": "atommodell",
-          "name": "Quantenmechanisches Atommodell – Training",
+          "name": "Quantenmechanisches Atommodell",
           "fach": "physik",
           "aktiv": true,
           "beschreibung": "Orbitale, Energieniveaus, Emission und Absorption, Linienspektren des Wasserstoffatoms"

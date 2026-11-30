@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "titel": "Stochastik – Lerntheke vor der Klausur",
+  "titel": "Stochastik",
   "fach": "mathe",
   "anrede": "sie",
   "hinweis": "Alle Stationen sind klausurrelevant – auch die Grundlagen. Sind Sie bei Häufigkeiten, Laplace-Wahrscheinlichkeiten, Baumdiagrammen, Pfadregeln oder Prozenten unsicher, beginnen Sie mit den **Grundlagen**: G1 (Check-in) zeigt Ihnen, welcher Block noch fehlt, G2 frischt das Vorwissen auf. Die **neuen Themen** beginnen mit N1 (Diagnose) – die Lösungen von N1 empfehlen Ihnen passende Stationen – und folgen dem Lernweg bis N10. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N2 bis N3 (Bedingte Wahrscheinlichkeit), V2 nach N4 bis N6 (Invertieren und Vierfeldertafel), V3 nach N7 bis N8 (Unabhängigkeit), V4 nach N9 bis N10 (Erwartungswert) als Komplexaufgabe. N11 (Check-out) bearbeiten Sie am Ende – vergleichen Sie dann Ihre Punkte in N1 und N11. Ganz zum Schluss können Sie mit V5 (Probeklausur, 90 Minuten) unter Klausurbedingungen üben.",
@@ -1238,7 +1238,7 @@
         "c7"
       ],
       "kategorie": "neu",
-      "hinweis": "Am Ende der dritten Stunde bearbeiten. Ohne Hilfsmittel, 8 Minuten. Jede Aufgabe gehört zur Aufgabe mit derselben Nummer in N1 – vergleichen Sie in der Auswertung Ihre Punkte in N1 und N11.",
+      "hinweis": "Am Ende der Lerntheke bearbeiten. Ohne Hilfsmittel, 8 Minuten. Jede Aufgabe gehört zur Aufgabe mit derselben Nummer in N1 – vergleichen Sie in der Auswertung Ihre Punkte in N1 und N11.",
       "bild": "img/st_N11.svg",
       "pdf": "pdf/N11_Check-out.pdf",
       "aufgaben": [

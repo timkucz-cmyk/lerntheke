@@ -1,7 +1,9 @@
 # AGENTS.md – Lerntheke
 
-Statische Web-App (GitHub Pages, Repo `timkucz-cmyk/lerntheke`) für Lerntheken und
-Trainingsphasen im Mathe-/Physikunterricht am LMG Uetersen. Kein Build, keine Frameworks.
+Statische Web-App (GitHub Pages, Repo `timkucz-cmyk/lerntheke`) für Lerntheken im
+Mathe-/Physikunterricht aller Stufen am LMG Uetersen. Die Schüler:innen nutzen sie
+eigenverantwortlich und lernbegleitend – Themen nicht als „Trainingsstunde“ o. Ä. betiteln.
+Kein Build, keine Frameworks.
 Gilt für alle KI-Agenten (Codex, Claude Code, Jules, …) und für Beiträge von Kolleg:innen.
 
 ## Was ein Beitrag ändern darf

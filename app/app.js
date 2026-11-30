@@ -521,7 +521,7 @@ function ansichtStart(fokus) {
     '<header class="st-held"><div class="st-held-innen">' +
     '<p class="st-kicker">Fachschaft Mathematik und Physik</p>' +
     '<h1 class="st-titel">Lerntheke</h1>' +
-    '<p class="st-lead">Lerntheken und Trainingsphasen für Mathematik und Physik: Stationen bearbeiten, ' +
+    '<p class="st-lead">Lerntheken für Mathematik und Physik, eigenverantwortlich und lernbegleitend: Stationen bearbeiten, ' +
     'Lösungen freischalten und den eigenen Stand im Blick behalten. Wähle deine Klassenstufe, dein Fach und dein Thema.</p>' +
     '</div></header></div>' +
     '<div class="st-main">';
