@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 70" width="160" height="70"
-     role="img" aria-label="Kreis mit markiertem Anteil und Prozentzeichen">
+     role="img" aria-label="Sparschwein mit Münze">
   <style>
     .akzent { fill: none; stroke: #B61E33; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
     .marke  { fill: #B61E33; }
@@ -17,8 +17,9 @@
       .text   { fill: #9aa1a9; }
     }
   </style>
-  <circle class="grau" cx="50" cy="36" r="24"/>
-  <path class="fuell" d="M50 36 L50 12 A24 24 0 0 1 74 36 Z"/>
-  <path class="akzent" d="M50 36 L50 12 M50 36 L74 36"/>
-  <text class="text gross" x="96" y="46">W : G</text>
+  <ellipse class="grau" cx="78" cy="42" rx="34" ry="20"/>
+  <path class="grau" d="M56 60 v6 M98 60 v6 M112 38 h8"/>
+  <path class="akzent" d="M68 24 h20"/>
+  <circle class="akzent" cx="78" cy="12" r="7"/>
+  <text class="text" x="126" y="30">%</text>
 </svg>

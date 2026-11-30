@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 70" width="160" height="70"
-     role="img" aria-label="Uhr mit Preisschild">
+     role="img" aria-label="Arbeitsblatt mit Prozentzeichen und Uhr">
   <style>
     .akzent { fill: none; stroke: #B61E33; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
     .marke  { fill: #B61E33; }
@@ -17,9 +17,10 @@
       .text   { fill: #9aa1a9; }
     }
   </style>
-  <rect class="grau" x="30" y="20" width="30" height="30" rx="6"/>
-  <path class="grau" d="M38 20 v-12 h14 v12 M38 50 v12 h14 v-12"/>
-  <path class="akzent" d="M45 35 v-9 M45 35 h7"/>
-  <path class="akzent" d="M84 22 L124 22 L140 36 L124 50 L84 50 Z"/>
-  <text class="text" x="90" y="41">−25 %</text>
+  <rect class="fuell" x="36" y="8" width="44" height="56"/>
+  <rect class="grau" x="36" y="8" width="44" height="56"/>
+  <path class="grau" d="M44 20 H72 M44 30 H72 M44 40 H66"/>
+  <text class="text" x="46" y="58">%</text>
+  <circle class="akzent" cx="114" cy="38" r="18"/>
+  <path class="akzent" d="M114 38 V26 M114 38 L123 43"/>
 </svg>

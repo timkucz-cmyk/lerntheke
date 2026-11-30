@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 70" width="160" height="70"
-     role="img" aria-label="Vier Darstellungen: Text, Tabelle, Graph, Formel">
+     role="img" aria-label="Vier Darstellungen: Text, Tabelle, Graph, Funktionsgleichung">
   <style>
     .akzent { fill: none; stroke: #B61E33; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
     .marke  { fill: #B61E33; }

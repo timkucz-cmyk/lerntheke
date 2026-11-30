@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "titel": "Dreisatz, Prozent- und Zinsrechnung",
+  "titel": "Prozent- und Zinsrechnung",
   "fach": "mathe",
   "anrede": "du",
-  "hinweis": "Alle Stationen sind wichtig für die Klassenarbeit. Bist du bei Brüchen, Kommazahlen, Anteilen oder proportionalen Zuordnungen unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt Brüche, Dezimalzahlen, Prozent und proportionale Zuordnungen auf. Die **neuen Themen** beginnen mit N1 und folgen dem Lernweg bis N8. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N1 und N2 (antiproportional und Dreisatz), V2 nach N3 (Prozentrechnung), V3 nach N4 bis N8 (Prozente im Alltag und Zinsen). Ganz zum Schluss kannst du mit V4 (Probearbeit, 60 Minuten) wie in der Klassenarbeit üben – dort ohne Regelheft. Ohne Taschenrechner – nur in N8 darfst du ihn benutzen. Für N2 Geodreieck bereitlegen; dein Regelheft darfst du benutzen.",
+  "hinweis": "Alle Stationen sind wichtig für die Klassenarbeit. Bist du bei Brüchen, Kommazahlen, Anteilen oder beim Dreisatz unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt. G2 frischt Brüche, Dezimalzahlen und Prozent auf, G3 den Dreisatz aus dem Thema Funktionen. Die **neuen Themen** beginnen mit N1 und folgen dem Lernweg bis N6. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N1 (Prozentrechnung), V2 nach N2 bis N6 (Prozente im Alltag und Zinsen). Ganz zum Schluss kannst du mit V3 (Probearbeit, 60 Minuten) wie in der Klassenarbeit üben – dort ohne Regelheft. Ohne Taschenrechner – nur in N6 darfst du ihn benutzen. Dein Regelheft darfst du sonst überall benutzen.",
   "checkliste": [
     {
       "id": "g1",
@@ -19,46 +19,30 @@
     },
     {
       "id": "g4",
-      "text": "Proportionale Zuordnungen erkennen und fehlende Werte berechnen (aus dem Thema Zuordnungen)"
+      "text": "Fehlende Werte bei proportionalen und antiproportionalen Funktionen mit dem Dreisatz berechnen (aus dem Thema Funktionen)"
     },
     {
       "id": "c1",
-      "text": "Prüfen und begründen, ob eine Zuordnung antiproportional sein kann (Vervielfachen, Produktgleichheit)"
-    },
-    {
-      "id": "c2",
-      "text": "Die Antiproportionalitätskonstante $p$ bestimmen, die Formel $y = p : x$ angeben, $p$ im Sachzusammenhang beschreiben und den Graphen (Hyperbel) zeichnen"
-    },
-    {
-      "id": "c3",
-      "text": "Fehlende Werte mit dem Dreisatz berechnen – bei proportionalen und bei antiproportionalen Zuordnungen"
-    },
-    {
-      "id": "c4",
-      "text": "Entscheiden, ob ein Dreisatz in einer Sachsituation sinnvoll ist, und beurteilen, ob das Ergebnis realistisch ist"
-    },
-    {
-      "id": "c5",
       "text": "Anteile als Bruch, Dezimalzahl und in Prozent angeben und ineinander umwandeln – auch über 100 %"
     },
     {
-      "id": "c6",
+      "id": "c2",
       "text": "In Sachsituationen Grundwert $G$, Prozentwert $W$ und Prozentsatz $p\\,\\%$ erkennen und erläutern"
     },
     {
-      "id": "c7",
+      "id": "c3",
       "text": "Prozentwert, Grundwert und Prozentsatz mit der Grundformel oder mit dem Dreisatz berechnen"
     },
     {
-      "id": "c8",
+      "id": "c4",
       "text": "Rabatte, Preiserhöhungen und prozentuale Änderungen berechnen – auch rückwärts den alten Preis"
     },
     {
-      "id": "c9",
+      "id": "c5",
       "text": "Jahreszinsen $Z$, Kapital $K$ und Zinssatz $p\\,\\%$ berechnen und das Guthaben nach einem Jahr angeben"
     },
     {
-      "id": "c10",
+      "id": "c6",
       "text": "Prozentangaben in Alltag und Werbung beurteilen (Worauf bezieht sich der Grundwert?)"
     }
   ],
@@ -66,7 +50,7 @@
     {
       "id": "p0",
       "name": "Grundlagen",
-      "untertitel": "Vorwissen aus Klasse 5 und 6 und Zuordnungen",
+      "untertitel": "Vorwissen aus Klasse 5 und 6 und dem Thema Funktionen",
       "farbe": "neutral",
       "checkliste": [
         "g1",
@@ -77,36 +61,24 @@
     },
     {
       "id": "p1",
-      "name": "Antiproportional und Dreisatz",
-      "untertitel": "Prüfen, Konstante, Dreisatz",
-      "farbe": "blau",
-      "checkliste": [
-        "c1",
-        "c2",
-        "c3",
-        "c4"
-      ]
-    },
-    {
-      "id": "p2",
       "name": "Prozentrechnung",
       "untertitel": "Anteile, Grundwert, Prozentwert, Prozentsatz",
       "farbe": "orange",
       "checkliste": [
-        "c5",
-        "c6",
-        "c7"
+        "c1",
+        "c2",
+        "c3"
       ]
     },
     {
-      "id": "p3",
+      "id": "p2",
       "name": "Prozente im Alltag und Zinsen",
       "untertitel": "Rabatt, Preiserhöhung, Sparen",
       "farbe": "gruen",
       "checkliste": [
-        "c8",
-        "c9",
-        "c10"
+        "c4",
+        "c5",
+        "c6"
       ]
     }
   ],
@@ -126,7 +98,7 @@
         "g4"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 4 gehören zu den Grundlagen g1 bis g4 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2.",
+      "hinweis": "Einzelarbeit, ohne Taschenrechner, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 4 gehören zu den Grundlagen g1 bis g4 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2 und G3.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -184,7 +156,7 @@
           "label": "3b",
           "punkte": 1,
           "afb": "I",
-          "loesung": "- $1{,}2 \\cdot 0{,}5 = 0{,}6$ (denn $12 \\cdot 5 = 60$, zwei Nachkommastellen; oder: die Hälfte von 1,2)\n- $6 : 0{,}2 = 60 : 2 = 30$ (beide Zahlen mit 10 multiplizieren, das Ergebnis bleibt gleich)\n\nJe Ergebnis 0,5 P."
+          "loesung": "- $1{,}4 \\cdot 0{,}5 = 0{,}7$ (denn $14 \\cdot 5 = 70$, zwei Nachkommastellen; oder: die Hälfte von 1,4)\n- $6 : 0{,}2 = 60 : 2 = 30$ (beide Zahlen mit 10 multiplizieren, das Ergebnis bleibt gleich)\n\nJe Ergebnis 0,5 P."
         },
         {
           "id": "G1-3c",
@@ -198,7 +170,7 @@
           "label": "4a",
           "punkte": 1,
           "afb": "I",
-          "loesung": "Preis pro Meter: $1{,}20 : 0{,}5 = 2{,}40$, $3{,}60 : 1{,}5 = 2{,}40$, $4{,}80 : 2 = 2{,}40$. Für jedes Wertepaar ergibt sich derselbe Preis pro Meter, nämlich 2,40 €. Die Zuordnung kann proportional sein.\n\nAuch richtig: Dreimal so lang (0,5 m → 1,5 m) kostet dreimal so viel (1,20 € → 3,60 €)."
+          "loesung": "Preis pro Meter: $1{,}20 : 0{,}5 = 2{,}40$, $3{,}60 : 1{,}5 = 2{,}40$, $4{,}80 : 2 = 2{,}40$. Für jedes Wertepaar ergibt sich derselbe Preis pro Meter, nämlich 2,40 €. Die Funktion kann proportional sein.\n\nAuch richtig: Dreimal so lang (0,5 m → 1,5 m) kostet dreimal so viel (1,20 € → 3,60 €)."
         },
         {
           "id": "G1-4b",
@@ -212,7 +184,7 @@
           "label": "4c",
           "punkte": 1,
           "afb": "II",
-          "loesung": "1 km kostet $4 + 2 = 6$ €, 2 km kosten $4 + 4 = 8$ €. Bei doppelter Strecke müsste der Preis doppelt so hoch sein (12 €). Er ist es nicht, weil die Grundgebühr nur einmal bezahlt wird.\n\nAuch richtig: Für 0 km zahlt man schon 4 €, der Graph geht nicht durch den Ursprung.\n\nÜben: **G2** Aufgabe 6."
+          "loesung": "Antiproportional: Mehr Band pro Päckchen – weniger Päckchen. Rechts steht deshalb die **Gegenoperation**.\n\n| | Band pro Päckchen (in m) | Anzahl der Päckchen | |\n|---|---|---|---|\n|  | 0,8 | 30 |  |\n| $: 2$ | 0,4 | 60 | $\\cdot 2$ |\n| $\\cdot 3$ | 1,2 | 20 | $: 3$ |\n\nDie Rolle reicht für **20 Päckchen**. Probe: $0{,}8 \\cdot 30 = 24$ und $1{,}2 \\cdot 20 = 24$ – auf der Rolle sind 24 m ✓\n\nÜben: **G3** und **G2** Aufgabe 6."
         }
       ]
     },
@@ -228,10 +200,10 @@
         "g2",
         "g3",
         "g4",
-        "c5"
+        "c1"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 25 Minuten für alle Aufgaben. Hier schließt du die Lücken aus G1: Aufgabe 1 und 2 Brüche und Dezimalzahlen, Aufgabe 3 und 6 Rechnen mit Kommazahlen, Aufgabe 5 Anteile, Aufgabe 6 proportionale Zuordnungen. Aufgabe 1 bis 4 üben außerdem Prozent.",
+      "hinweis": "Einzelarbeit, ohne Taschenrechner, 25 Minuten für alle Aufgaben. Hier schließt du die Lücken aus G1: Aufgabe 1 und 2 Brüche und Dezimalzahlen, Aufgabe 3 und 6 Rechnen mit Kommazahlen, Aufgabe 5 Anteile, Aufgabe 6 proportionale Funktionen. Aufgabe 1 bis 4 üben außerdem Prozent. Den Dreisatz übst du in G3.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Startklar.pdf",
       "aufgaben": [
@@ -294,183 +266,113 @@
       ]
     },
     {
-      "id": "N1",
-      "titel": "Antiproportional und Dreisatz",
-      "typ": "wahl",
-      "sozialform": "einzel",
-      "dauer_min": 25,
-      "hilfsmittel": "ohne Taschenrechner",
-      "checkliste": [
-        "c1",
-        "c2",
-        "c3",
-        "c4"
-      ],
-      "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Schreibe beim Dreisatz die Tabelle mit den Rechenzeichen links und rechts auf. Antiproportionale Zuordnungen heißen im Regelheft auch antiproportionale Funktionen.",
-      "bild": "img/st_N1.svg",
-      "pdf": "pdf/N1_Antiproportional_Dreisatz.pdf",
-      "aufgaben": [
-        {
-          "id": "N1-1",
-          "label": "1",
-          "punkte": 2,
-          "afb": "I",
-          "loesung": "Produkte berechnen: $2 \\cdot 16 = 32$ und $4 \\cdot 12 = 48$. Schon die ersten beiden Produkte sind verschieden. Die Zuordnung **kann nicht antiproportional sein**.\n\nAuch zu sehen: Zum Doppelten von 2 gehört 12. Die Hälfte von 16 wäre aber 8.\n\n1 P Produkte (oder Doppeltes/Hälfte), 1 P Entscheidung.\n\n*„Je mehr, desto weniger“ gedacht?* Das reicht nicht. Die y-Werte werden zwar kleiner, aber nicht im richtigen Verhältnis. → **N6** Aufgabe 2 und **N2**"
-        },
-        {
-          "id": "N1-2a",
-          "label": "2a",
-          "punkte": 2,
-          "afb": "I",
-          "loesung": "Kosten pro Person = 720 € geteilt durch die Anzahl der Personen: $720 : 10 = 72$, $720 : 20 = 36$, $720 : 24 = 30$, $720 : 30 = 24$.\n\n| Anzahl der Personen | 10 | 20 | 24 | 30 |\n|---|---|---|---|---|\n| Kosten pro Person (in €) | 72 | 36 | 30 | 24 |"
-        },
-        {
-          "id": "N1-2b",
-          "label": "2b",
-          "punkte": 2,
-          "afb": "II",
-          "loesung": "$p = x \\cdot y$, zum Beispiel $10 \\cdot 72 = 720$ (ebenso $20 \\cdot 36 = 720$). Die Antiproportionalitätskonstante ist $p = 720$.\n\nBedeutung: $p$ gibt die **gesamten Kosten für den Bus** an (720 €). Anzahl der Personen mal Betrag pro Person ergibt immer den ganzen Preis."
-        },
-        {
-          "id": "N1-3",
-          "label": "3",
-          "punkte": 2,
-          "afb": "I",
-          "loesung": "Die Zuordnung *Anzahl der Karten → Preis (in €)* ist proportional: Doppelt so viele Karten kosten doppelt so viel. Links und rechts wird gleich gerechnet.\n\n| | Anzahl der Karten | Preis (in €) | |\n|---|---|---|---|\n|  | 4 | 14 |  |\n| $: 4$ | 1 | 3,50 | $: 4$ |\n| $\\cdot 7$ | 7 | 24,50 | $\\cdot 7$ |\n\n7 Karten kosten **24,50 €**."
-        },
-        {
-          "id": "N1-4",
-          "label": "4",
-          "punkte": 2,
-          "afb": "II",
-          "loesung": "Die Zuordnung *Anzahl der Pumpen → Zeit (in min)* ist antiproportional: Doppelt so viele Pumpen brauchen nur halb so lange. Rechts steht deshalb immer die **Gegenoperation**.\n\n| | Anzahl der Pumpen | Zeit (in min) | |\n|---|---|---|---|\n|  | 2 | 45 |  |\n| $: 2$ | 1 | 90 | $\\cdot 2$ |\n| $\\cdot 3$ | 3 | 30 | $: 3$ |\n\nMit 3 Pumpen dauert es **30 Minuten**. Probe: $2 \\cdot 45 = 90$ und $3 \\cdot 30 = 90$ ✓\n\n*Rechts auch durch 2 geteilt?* Eine Pumpe allein braucht länger, nicht kürzer. → **N6** Aufgabe 1"
-        },
-        {
-          "id": "N1-5",
-          "label": "5",
-          "punkte": 2,
-          "afb": "III",
-          "loesung": "Die Aussage ist **falsch**.\n\nDie Zuordnung ist antiproportional, das Produkt bleibt $p = 90$ (eine Pumpe braucht 90 Minuten):\n\n- 4 Pumpen: $90 : 4 = 22{,}5$, also 22,5 Minuten. Das sind nur 7,5 Minuten weniger als mit 3 Pumpen.\n- Nach Lukas bräuchten 5 Pumpen $30 - 15 - 15 = 0$ Minuten. Das ist unmöglich.\n\nBei antiproportionalen Zuordnungen wird die Zeit nicht immer um denselben Betrag kleiner. Jede weitere Pumpe spart weniger Zeit.\n\n1 P Rechnung oder Gegenbeispiel, 1 P Begründung."
-        }
-      ]
-    },
-    {
-      "id": "N2",
-      "titel": "Antiproportional: Graph und Formel",
+      "id": "G3",
+      "titel": "Auffrischen: Dreisatz",
       "typ": "wahl",
       "sozialform": "einzel",
       "dauer_min": 20,
-      "hilfsmittel": "Geodreieck, ohne Taschenrechner",
+      "hilfsmittel": "ohne Taschenrechner",
       "checkliste": [
-        "c2",
-        "c1"
+        "g4",
+        "g3"
       ],
-      "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Für den Graphen brauchst du Karopapier und ein Geodreieck.",
-      "bild": "img/st_N2.svg",
-      "pdf": "pdf/N2_Graph_und_Formel.pdf",
+      "kategorie": "grundlagen",
+      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Hier frischst du den Dreisatz aus dem Thema Funktionen auf – bei proportionalen und bei antiproportionalen Funktionen. Schreibe jede Dreisatz-Tabelle mit den Rechenzeichen links und rechts in deine Notizen.",
+      "bild": "img/st_G3.svg",
+      "pdf": "pdf/G3_Dreisatz.pdf",
       "aufgaben": [
         {
-          "id": "N2-1a",
+          "id": "G3-1a",
           "label": "1a",
           "punkte": 2,
           "afb": "I",
-          "loesung": "Stühle pro Reihe = 36 geteilt durch die Anzahl der Reihen, z. B. $36 : 4 = 9$.\n\n| Anzahl der Reihen | 1 | 2 | 3 | 4 | 6 |\n|---|---|---|---|---|---|\n| Stühle pro Reihe | 36 | 18 | 12 | 9 | 6 |\n\nDie Zuordnung ist antiproportional mit $p = 36$."
+          "loesung": "- (1) **Proportional:** Doppelt so viele Bücher ergeben einen doppelt so hohen Stapel. Im Dreisatz steht rechts **dasselbe Rechenzeichen** wie links.\n- (2) **Antiproportional:** Doppelt so viele Kinder bekommen nur halb so viele Bonbons. Im Dreisatz steht rechts die **Gegenoperation** (links $\\cdot 2$, rechts $: 2$).\n\nJe Funktion 1 P."
         },
         {
-          "id": "N2-1b",
+          "id": "G3-1b",
           "label": "1b",
-          "punkte": 2,
-          "afb": "I",
-          "loesung": "Achsen beschriften: x-Achse *Anzahl der Reihen*, y-Achse *Stühle pro Reihe*.\n\nDie fünf Wertepaare $(1 \\mid 36)$, $(2 \\mid 18)$, $(3 \\mid 12)$, $(4 \\mid 9)$ und $(6 \\mid 6)$ als Kreuze eintragen. Die Punkte liegen auf einer Hyperbel, werden aber nicht verbunden.",
-          "loesung_bild": "img/N2-1b.png"
-        },
-        {
-          "id": "N2-1c",
-          "label": "1c",
           "punkte": 1,
           "afb": "II",
-          "loesung": "Es gibt nur ganze Reihen und ganze Stühle, zum Beispiel keine 2,5 Reihen. Zwischen den Punkten gibt es keine sinnvollen Werte. Deshalb bleiben es einzelne Punkte."
+          "loesung": "Die Funktion ist weder proportional noch antiproportional: Ein doppelt so altes Kind hat weder die doppelte noch die halbe Schuhgröße. Füße wachsen nicht gleichmäßig und hören irgendwann auf zu wachsen.\n\nDer Dreisatz setzt voraus, dass die Funktion proportional oder antiproportional ist."
         },
         {
-          "id": "N2-2",
+          "id": "G3-2",
           "label": "2",
-          "punkte": 3,
-          "afb": "II",
-          "loesung": "- A → Graph **2** (Punkte auf einer Hyperbel): doppelt so viele Helfer, halbe Zeit – antiproportional.\n- B → Graph **3** (Punkte auf einer Ursprungsgeraden): doppelt so viele Bänder, doppelter Preis – proportional.\n- C → Graph **1** (Punkte auf einer fallenden Geraden): Das Guthaben wird jeden Monat um 5 € kleiner.\n\nC ist nicht antiproportional: Nach 1 Monat sind noch 25 € auf der Karte, nach 2 Monaten 20 €. Die Produkte $1 \\cdot 25 = 25$ und $2 \\cdot 20 = 40$ sind verschieden. Außerdem ist die Karte nach 6 Monaten leer – der Graph erreicht die x-Achse, eine Hyperbel nie.\n\nJe Zuordnung 0,5 P, Begründung 1,5 P."
+          "punkte": 2,
+          "afb": "I",
+          "loesung": "Proportional: Doppelt so viele Packungen enthalten doppelt so viele Schrauben. Links und rechts wird gleich gerechnet.\n\n| | Packungen | Schrauben | |\n|---|---|---|---|\n|  | 4 | 600 |  |\n| $: 2$ | 2 | 300 | $: 2$ |\n| $\\cdot 5$ | 10 | 1500 | $\\cdot 5$ |\n\nIn 10 Packungen sind **1500 Schrauben**. Über 1 Packung geht es auch: $600 : 4 = 150$ und $150 \\cdot 10 = 1500$.\n\n1 P Dreisatz, 1 P Ergebnis."
         },
         {
-          "id": "N2-3",
+          "id": "G3-3",
           "label": "3",
           "punkte": 2,
           "afb": "II",
-          "loesung": "$p = x \\cdot y = 20 \\cdot 30 = 600$\n\nFormel: $y = 600 : x$ bzw. $y = \\frac{600}{x}$\n\nZur Bedeutung: In das Planschbecken passen 600 Liter Wasser (Liter pro Minute mal Minuten).\n\n1 P $p$, 1 P Formel."
+          "loesung": "Proportional: doppelt so viel Tee, doppelter Preis. Geschickter Zwischenschritt: 50 g, denn 250 und 400 sind beide Vielfache von 50.\n\n| | Tee (in g) | Preis (in €) | |\n|---|---|---|---|\n|  | 250 | 6 |  |\n| $: 5$ | 50 | 1,20 | $: 5$ |\n| $\\cdot 8$ | 400 | 9,60 | $\\cdot 8$ |\n\n400 g Früchtetee kosten **9,60 €**.\n\n1 P Dreisatz, 1 P Ergebnis."
         },
         {
-          "id": "N2-4",
+          "id": "G3-4",
           "label": "4",
           "punkte": 2,
-          "afb": "III",
-          "loesung": "Auf der x-Achse wäre $y = 0$. Bei einer antiproportionalen Zuordnung gilt aber $x \\cdot y = p$, zum Beispiel $p = 36$. Wäre $y = 0$, dann wäre auch $x \\cdot y = 0$ und nicht 36.\n\nAnders gesagt: $y = p : x$ wird immer kleiner, je größer $x$ wird, aber nie 0. Man teilt eine feste Zahl nur durch immer größere Zahlen.\n\n1 P Ansatz mit dem Produkt (oder mit $p : x$), 1 P Begründung."
+          "afb": "II",
+          "loesung": "Antiproportional: Ein Rad, das pro Umdrehung nur halb so weit rollt, muss sich doppelt so oft drehen. Rechts steht deshalb die **Gegenoperation**.\n\n| | Strecke pro Umdrehung (in m) | Anzahl der Umdrehungen | |\n|---|---|---|---|\n|  | 2 | 900 |  |\n| $: 4$ | 0,5 | 3600 | $\\cdot 4$ |\n| $\\cdot 3$ | 1,5 | 1200 | $: 3$ |\n\nDas Vorderrad des Kinderfahrrads dreht sich **1200-mal**. Probe: $2 \\cdot 900 = 1800$ und $1{,}5 \\cdot 1200 = 1800$ – der Weg ist 1800 m lang ✓\n\n1 P Dreisatz mit Gegenoperation, 1 P Ergebnis."
         }
       ]
     },
     {
-      "id": "N3",
+      "id": "N1",
       "titel": "Grundwert, Prozentwert, Prozentsatz",
       "typ": "wahl",
       "sozialform": "einzel",
       "dauer_min": 25,
       "hilfsmittel": "ohne Taschenrechner",
       "checkliste": [
-        "c6",
-        "c7",
-        "c5",
-        "c10"
+        "c2",
+        "c3",
+        "c1",
+        "c6"
       ],
       "kategorie": "neu",
       "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Schreibe immer auf, was gegeben und was gesucht ist ($G$, $W$ oder $p\\,\\%$).",
-      "bild": "img/st_N3.svg",
-      "pdf": "pdf/N3_Grundwert_Prozentwert_Prozentsatz.pdf",
+      "bild": "img/st_N1.svg",
+      "pdf": "pdf/N1_Grundwert_Prozentwert_Prozentsatz.pdf",
       "aufgaben": [
         {
-          "id": "N3-1",
+          "id": "N1-1",
           "label": "1",
           "punkte": 2,
           "afb": "I",
           "loesung": "- (1) $\\frac{3}{20} = \\frac{15}{100} = 0{,}15 = 15\\,\\%$ (mit 5 erweitern)\n- (2) $1{,}2 = \\frac{12}{10} = \\frac{6}{5}$ und $1{,}20 = 120\\,\\%$ (Komma zwei Stellen nach rechts)\n\nJe Zeile 1 P. Mehr als ein Ganzes sind mehr als 100 %.\n\n*Unsicher?* → **G2**"
         },
         {
-          "id": "N3-2",
+          "id": "N1-2",
           "label": "2",
           "punkte": 2,
           "afb": "I",
           "loesung": "- Grundwert (das Ganze): $G = 240$ Seiten\n- Prozentwert (der Teil): $W = 180$ Seiten\n\n$$p\\,\\% = \\frac{W}{G} = \\frac{180}{240} = \\frac{18}{24} = \\frac{3}{4} = 0{,}75 = 75\\,\\%$$\n\nKürzen: erst durch 10, dann durch 6.\n\nLeon hat **75 %** des Buches gelesen."
         },
         {
-          "id": "N3-3a",
+          "id": "N1-3a",
           "label": "3a",
           "punkte": 2,
           "afb": "I",
           "loesung": "Gesucht ist der **Prozentwert** $W$. Gegeben: $G = 60$ € und $p\\,\\% = 15\\,\\%$.\n\n$W = p\\,\\% \\cdot G = 0{,}15 \\cdot 60 = 9$\n\nOder im Kopf: 10 % von 60 € sind 6 €, 5 % sind 3 €, zusammen **9 €**."
         },
         {
-          "id": "N3-3b",
+          "id": "N1-3b",
           "label": "3b",
           "punkte": 2,
           "afb": "II",
-          "loesung": "Gesucht ist der **Grundwert** $G$ (die ganze Abteilung). Gegeben: $W = 18$ Kinder und $p\\,\\% = 30\\,\\%$.\n\n$G = W : p\\,\\% = 18 : 0{,}3 = 180 : 3 = 60$\n\nMit dem Dreisatz: 30 % → 18 Kinder, 10 % → 6 Kinder, 100 % → 60 Kinder.\n\nDie Jugendabteilung hat **60 Kinder**.\n\n*G und W vertauscht?* Wer $0{,}3 \\cdot 18 = 5{,}4$ rechnet, bekommt weniger als 18 Kinder. Das Ganze muss aber größer sein als der Teil. → **N6** Aufgabe 3"
+          "loesung": "Gesucht ist der **Grundwert** $G$ (die ganze Abteilung). Gegeben: $W = 18$ Kinder und $p\\,\\% = 30\\,\\%$.\n\n$G = W : p\\,\\% = 18 : 0{,}3 = 180 : 3 = 60$\n\nMit dem Dreisatz: 30 % → 18 Kinder, 10 % → 6 Kinder, 100 % → 60 Kinder.\n\nDie Jugendabteilung hat **60 Kinder**.\n\n*G und W vertauscht?* Wer $0{,}3 \\cdot 18 = 5{,}4$ rechnet, bekommt weniger als 18 Kinder. Das Ganze muss aber größer sein als der Teil. → **N4** Aufgabe 3"
         },
         {
-          "id": "N3-4",
+          "id": "N1-4",
           "label": "4",
           "punkte": 3,
           "afb": "II",
           "loesung": "Gesucht ist der Grundwert $G$. Gegeben: $W = 7$ € und $p\\,\\% = 35\\,\\%$.\n\nGrundformel: $G = W : p\\,\\% = 7 : 0{,}35 = 700 : 35 = 20$\n\nDreisatz mit dem geschickten Zwischenschritt 5 %:\n\n| | Prozent | Betrag (in €) | |\n|---|---|---|---|\n|  | 35 % | 7 |  |\n| $: 7$ | 5 % | 1 | $: 7$ |\n| $\\cdot 20$ | 100 % | 20 | $\\cdot 20$ |\n\nEmilys Taschengeld beträgt **20 €**.\n\n1 P Grundformel, 1 P Dreisatz, 1 P Ergebnis."
         },
         {
-          "id": "N3-5",
+          "id": "N1-5",
           "label": "5",
           "punkte": 2,
           "afb": "III",
@@ -479,66 +381,66 @@
       ]
     },
     {
-      "id": "N4",
+      "id": "N2",
       "titel": "Rabatte, Preiserhöhungen, Zinsen",
       "typ": "wahl",
       "sozialform": "einzel",
       "dauer_min": 25,
       "hilfsmittel": "ohne Taschenrechner",
       "checkliste": [
-        "c8",
-        "c9",
-        "c10"
+        "c4",
+        "c5",
+        "c6"
       ],
       "kategorie": "neu",
       "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Überlege immer zuerst, welcher Wert 100 % ist.",
-      "bild": "img/st_N4.svg",
-      "pdf": "pdf/N4_Rabatte_Preiserhoehungen_Zinsen.pdf",
+      "bild": "img/st_N2.svg",
+      "pdf": "pdf/N2_Rabatte_Preiserhoehungen_Zinsen.pdf",
       "aufgaben": [
         {
-          "id": "N4-1a",
+          "id": "N2-1a",
           "label": "1a",
           "punkte": 1,
           "afb": "I",
           "loesung": "Man zahlt $100\\,\\% - 25\\,\\% = 75\\,\\%$ des Preises: $0{,}75 \\cdot 80 = 60$.\n\nOder: Rabatt $0{,}25 \\cdot 80 = 20$, also 20 €, und $80 - 20 = 60$.\n\nDie Kopfhörer kosten **60 €**."
         },
         {
-          "id": "N4-1b",
+          "id": "N2-1b",
           "label": "1b",
           "punkte": 1,
           "afb": "I",
           "loesung": "$100\\,\\% + 20\\,\\% = 120\\,\\%$ und $1{,}2 \\cdot 15 = 18$.\n\nOder: Erhöhung $0{,}2 \\cdot 15 = 3$, also 3 €, und $15 + 3 = 18$.\n\nDie App kostet jetzt **18 €**."
         },
         {
-          "id": "N4-2",
+          "id": "N2-2",
           "label": "2",
           "punkte": 2,
           "afb": "II",
-          "loesung": "Der alte Preis ist der Grundwert (100 %). Der neue Preis ist $100\\,\\% - 20\\,\\% = 80\\,\\%$ davon. Also: 80 % entsprechen 36 €.\n\n| | Prozent | Preis (in €) | |\n|---|---|---|---|\n|  | 80 % | 36 |  |\n| $: 4$ | 20 % | 9 | $: 4$ |\n| $\\cdot 5$ | 100 % | 45 | $\\cdot 5$ |\n\nOder mit der Grundformel: $G = W : p\\,\\% = 36 : 0{,}8 = 45$\n\nDer alte Preis war **45 €**. Probe: 20 % von 45 € sind 9 €, und $45 - 9 = 36$ ✓\n\n*36 € + 20 % gerechnet (43,20 €)?* Die 20 % beziehen sich auf den alten Preis, nicht auf 36 €. → **N6** Aufgabe 4"
+          "loesung": "Der alte Preis ist der Grundwert (100 %). Der neue Preis ist $100\\,\\% - 20\\,\\% = 80\\,\\%$ davon. Also: 80 % entsprechen 36 €.\n\n| | Prozent | Preis (in €) | |\n|---|---|---|---|\n|  | 80 % | 36 |  |\n| $: 4$ | 20 % | 9 | $: 4$ |\n| $\\cdot 5$ | 100 % | 45 | $\\cdot 5$ |\n\nOder mit der Grundformel: $G = W : p\\,\\% = 36 : 0{,}8 = 45$\n\nDer alte Preis war **45 €**. Probe: 20 % von 45 € sind 9 €, und $45 - 9 = 36$ ✓\n\n*36 € + 20 % gerechnet (43,20 €)?* Die 20 % beziehen sich auf den alten Preis, nicht auf 36 €. → **N4** Aufgabe 4"
         },
         {
-          "id": "N4-3",
+          "id": "N2-3",
           "label": "3",
           "punkte": 2,
           "afb": "II",
-          "loesung": "Der alte Beitrag ist der Grundwert: $G = 40$ €. Die Erhöhung ist der Prozentwert: $W = 46 - 40 = 6$, also 6 €.\n\n$$p\\,\\% = \\frac{W}{G} = \\frac{6}{40} = \\frac{3}{20} = \\frac{15}{100} = 15\\,\\%$$\n\nErst durch 2 kürzen, dann mit 5 auf Hundertstel erweitern.\n\nDer Beitrag steigt um **15 %**.\n\n*Durch 46 geteilt?* Der Grundwert ist immer der alte Wert. → **N6** Aufgabe 6"
+          "loesung": "Der alte Beitrag ist der Grundwert: $G = 40$ €. Die Erhöhung ist der Prozentwert: $W = 46 - 40 = 6$, also 6 €.\n\n$$p\\,\\% = \\frac{W}{G} = \\frac{6}{40} = \\frac{3}{20} = \\frac{15}{100} = 15\\,\\%$$\n\nErst durch 2 kürzen, dann mit 5 auf Hundertstel erweitern.\n\nDer Beitrag steigt um **15 %**.\n\n*Durch 46 geteilt?* Der Grundwert ist immer der alte Wert. → **N4** Aufgabe 6"
         },
         {
-          "id": "N4-4",
+          "id": "N2-4",
           "label": "4",
           "punkte": 2,
           "afb": "I",
-          "loesung": "Gegeben: Kapital $K = 600$ € und Zinssatz $p\\,\\% = 1{,}5\\,\\%$.\n\n$Z = K \\cdot p\\,\\% = 600 \\cdot 0{,}015 = 9$\n\nOder im Kopf: 1 % von 600 € sind 6 €, 0,5 % sind 3 €, zusammen 9 €.\n\nNina bekommt **9 €** Jahreszinsen. Guthaben nach einem Jahr: $600 + 9 = 609$, also **609 €**.\n\n1 P Zinsen, 1 P Guthaben. Mehr zu Zinsen in **N5**.\n\n*900 € Zinsen herausbekommen?* Mit $1{,}5\\,\\% = 0{,}015$ rechnen, nicht mit 1,5. → **N6** Aufgabe 5"
+          "loesung": "Gegeben: Kapital $K = 600$ € und Zinssatz $p\\,\\% = 1{,}5\\,\\%$.\n\n$Z = K \\cdot p\\,\\% = 600 \\cdot 0{,}015 = 9$\n\nOder im Kopf: 1 % von 600 € sind 6 €, 0,5 % sind 3 €, zusammen 9 €.\n\nNina bekommt **9 €** Jahreszinsen. Guthaben nach einem Jahr: $600 + 9 = 609$, also **609 €**.\n\n1 P Zinsen, 1 P Guthaben. Mehr zu Zinsen in **N3**.\n\n*900 € Zinsen herausbekommen?* Mit $1{,}5\\,\\% = 0{,}015$ rechnen, nicht mit 1,5. → **N4** Aufgabe 5"
         },
         {
-          "id": "N4-5",
+          "id": "N2-5",
           "label": "5",
           "punkte": 2,
           "afb": "II",
           "loesung": "Zuerst die Zinsen: $Z = 410 - 400 = 10$, also 10 €.\n\n$$p\\,\\% = \\frac{Z}{K} = \\frac{10}{400} = 0{,}025 = 2{,}5\\,\\%$$\n\nOhne Bruch: 1 % von 400 € sind 4 €. $10 : 4 = 2{,}5$, also sind 10 € genau 2,5 %.\n\nDer Zinssatz beträgt **2,5 %**.\n\n1 P Zinsen, 1 P Zinssatz."
         },
         {
-          "id": "N4-6",
+          "id": "N2-6",
           "label": "6",
           "punkte": 2,
           "afb": "III",
@@ -547,58 +449,58 @@
       ]
     },
     {
-      "id": "N5",
+      "id": "N3",
       "titel": "Zinsen und Sparen",
       "typ": "wahl",
       "sozialform": "einzel",
       "dauer_min": 20,
       "hilfsmittel": "ohne Taschenrechner",
       "checkliste": [
-        "c9",
-        "c10"
+        "c5",
+        "c6"
       ],
       "kategorie": "neu",
       "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Rund ums Sparen: Kapital, Zinssatz, Zinsen.",
-      "bild": "img/st_N5.svg",
-      "pdf": "pdf/N5_Zinsen_und_Sparen.pdf",
+      "bild": "img/st_N3.svg",
+      "pdf": "pdf/N3_Zinsen_und_Sparen.pdf",
       "aufgaben": [
         {
-          "id": "N5-1a",
+          "id": "N3-1a",
           "label": "1a",
           "punkte": 1,
           "afb": "I",
           "loesung": "$Z = K \\cdot p\\,\\% = 800 \\cdot 0{,}015 = 12$, also **12 €** (1 % von 800 € sind 8 €, 0,5 % sind 4 €)."
         },
         {
-          "id": "N5-1b",
+          "id": "N3-1b",
           "label": "1b",
           "punkte": 2,
           "afb": "II",
           "loesung": "- (2) $K = Z : p\\,\\% = 9 : 0{,}02 = 900 : 2 = 450$, also **450 €** (Dreisatz: 2 % → 9 €, 1 % → 4,50 €, 100 % → 450 €).\n- (3) 1 % von 1200 € sind $1200 : 100 = 12$, also 12 €. $30 : 12 = 2{,}5$, also sind 30 € genau **2,5 %**. Mit der Formel: $p\\,\\% = \\frac{Z}{K} = \\frac{30}{1200} = 0{,}025 = 2{,}5\\,\\%$\n\nJe Zeile 1 P."
         },
         {
-          "id": "N5-2a",
+          "id": "N3-2a",
           "label": "2a",
           "punkte": 2,
           "afb": "II",
           "loesung": "- Bank A: $400 \\cdot 0{,}015 = 6$, also 6 € Zinsen.\n- Bank B: $400 \\cdot 0{,}025 = 10$, also 10 € Zinsen. Nach Abzug der Gebühr bleiben $10 - 5 = 5$, also 5 €.\n\nBei **Bank A** hat man 1 € mehr."
         },
         {
-          "id": "N5-2b",
+          "id": "N3-2b",
           "label": "2b",
           "punkte": 2,
           "afb": "III",
           "loesung": "Was am Jahresende dazukommt:\n\n| Guthaben | 400 € | 500 € | 600 € |\n|---|---|---|---|\n| Bank A | 6 € | 7,50 € | 9 € |\n| Bank B (Zinsen minus 5 €) | 5 € | 7,50 € | 10 € |\n\nBei **500 €** bringen beide gleich viel (7,50 €). Bei einem größeren Guthaben bringt **Bank B** mehr.\n\nGrund: Bank B zahlt 2,5 % statt 1,5 %, also 1 % des Guthabens mehr an Zinsen. Das lohnt sich erst, wenn 1 % des Guthabens mehr als 5 € ist – also bei mehr als 500 €.\n\n1 P Probieren mit Tabelle (500 €), 1 P Bank B bei größerem Guthaben."
         },
         {
-          "id": "N5-3",
+          "id": "N3-3",
           "label": "3",
           "punkte": 2,
           "afb": "II",
           "loesung": "Das Startguthaben ist der Grundwert (100 %). Mit den Zinsen sind es $100\\,\\% + 2\\,\\% = 102\\,\\%$. Also: 102 % entsprechen 510 €.\n\n| | Prozent | Guthaben (in €) | |\n|---|---|---|---|\n|  | 102 % | 510 |  |\n| $: 102$ | 1 % | 5 | $: 102$ |\n| $\\cdot 100$ | 100 % | 500 | $\\cdot 100$ |\n\n$510 : 102 = 5$, denn $102 \\cdot 5 = 510$.\n\nOles Startguthaben war **500 €**. Probe: 2 % von 500 € sind 10 €, und $500 + 10 = 510$ ✓\n\n*2 % von 510 € abgezogen (499,80 €)?* Die 2 % beziehen sich auf das Startguthaben, nicht auf 510 €."
         },
         {
-          "id": "N5-4",
+          "id": "N3-4",
           "label": "4",
           "punkte": 2,
           "afb": "II",
@@ -607,60 +509,60 @@
       ]
     },
     {
-      "id": "N6",
+      "id": "N4",
       "titel": "Fehler finden und begründen",
       "typ": "wahl",
       "sozialform": "einzel",
       "dauer_min": 20,
       "hilfsmittel": "ohne Taschenrechner",
       "checkliste": [
-        "c8",
+        "c4",
         "c3",
-        "c1",
-        "c7"
+        "c6",
+        "c5"
       ],
       "kategorie": "neu",
       "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. In jeder Lösung steckt ein typischer Fehler.",
-      "bild": "img/st_N6.svg",
-      "pdf": "pdf/N6_Fehler_finden.pdf",
+      "bild": "img/st_N4.svg",
+      "pdf": "pdf/N4_Fehler_finden.pdf",
       "aufgaben": [
         {
-          "id": "N6-1",
+          "id": "N4-1",
           "label": "1",
           "punkte": 2,
           "afb": "II",
-          "loesung": "Fehler: Finn rechnet links und rechts gleich, wie bei einer proportionalen Zuordnung. *Anzahl der Kinder → Zeit* ist aber antiproportional: Ein Kind allein braucht **länger**.\n\nRichtig:\n\n| | Kinder | Zeit (in min) | |\n|---|---|---|---|\n|  | 3 | 40 |  |\n| $: 3$ | 1 | 120 | $\\cdot 3$ |\n| $\\cdot 2$ | 2 | 60 | $: 2$ |\n\n2 Kinder brauchen **60 Minuten**."
+          "loesung": "Fehler: Noah rechnet in der zweiten Zeile links durch 3, rechts aber mal 3. Weniger Prozent sind aber auch weniger Teile: Die Funktion *Prozent → Anzahl der Teile* ist proportional. Links und rechts steht dasselbe Rechenzeichen.\n\nRichtig:\n\n| | Prozent | Anzahl der Teile | |\n|---|---|---|---|\n|  | 30 % | 300 |  |\n| $: 3$ | 10 % | 100 | $: 3$ |\n| $\\cdot 10$ | 100 % | 1000 | $\\cdot 10$ |\n\nDas Puzzle hat **1000 Teile**. Probe: 30 % von 1000 sind 300 ✓"
         },
         {
-          "id": "N6-2",
+          "id": "N4-2",
           "label": "2",
           "punkte": 2,
           "afb": "II",
-          "loesung": "Fehler: „Je mehr, desto weniger“ reicht nicht. Bei einer antiproportionalen Zuordnung müssen alle Produkte gleich sein.\n\nRichtig: $1 \\cdot 10 = 10$, $2 \\cdot 8 = 16$, $3 \\cdot 6 = 18$. Die Produkte sind verschieden, die Zuordnung **kann nicht antiproportional sein**. Zum Doppelten von 1 müsste die Hälfte von 10 gehören, also 5 und nicht 8."
+          "loesung": "Fehler: Elif addiert zwei Prozentsätze mit **verschiedenen Grundwerten** (20 Kinder und 30 Kinder). So kann es nicht stimmen: Es können nicht mehr als 30 % sein, denn in keiner Klasse sind es mehr.\n\nRichtig: 30 % von 20 sind 6 Kinder, 10 % von 30 sind 3 Kinder. Zusammen 9 von 50 Kindern:\n\n$$p\\,\\% = \\frac{9}{50} = \\frac{18}{100} = 18\\,\\%$$\n\n**18 %** der Kinder beider Klassen spielen in der Theater-AG."
         },
         {
-          "id": "N6-3",
+          "id": "N4-3",
           "label": "3",
           "punkte": 2,
           "afb": "I",
           "loesung": "Fehler: Tarek hat Grundwert und Prozentwert vertauscht. 24 € sind der Teil ($W$), gesucht ist das Ganze ($G$). Das Ganze muss größer sein als 24 €.\n\nRichtig: $G = W : p\\,\\% = 24 : 0{,}4 = 60$. Oder mit dem Dreisatz: 40 % → 24 €, 10 % → 6 €, 100 % → 60 €. Der Betrag ist **60 €**."
         },
         {
-          "id": "N6-4",
+          "id": "N4-4",
           "label": "4",
           "punkte": 2,
           "afb": "II",
           "loesung": "Fehler: Die 20 % beziehen sich auf den **alten** Preis, nicht auf 48 €. Probe: 20 % von 57,60 € sind 11,52 €, und $57{,}6 - 11{,}52 = 46{,}08$. Das sind nicht 48 €.\n\nRichtig: 48 € sind $100\\,\\% - 20\\,\\% = 80\\,\\%$ des alten Preises.\n\n| | Prozent | Preis (in €) | |\n|---|---|---|---|\n|  | 80 % | 48 |  |\n| $: 8$ | 10 % | 6 | $: 8$ |\n| $\\cdot 10$ | 100 % | 60 | $\\cdot 10$ |\n\nVorher kostete es **60 €**."
         },
         {
-          "id": "N6-5",
+          "id": "N4-5",
           "label": "5",
           "punkte": 2,
           "afb": "I",
           "loesung": "Fehler: Malte rechnet mit 2 statt mit $2\\,\\% = 0{,}02$. 600 € Zinsen wären doppelt so viel wie das ganze Guthaben – das kann nicht stimmen. Überschlag: 1 % von 300 € sind 3 €.\n\nRichtig: $Z = K \\cdot p\\,\\% = 300 \\cdot 0{,}02 = 6$. Die Zinsen betragen **6 €**."
         },
         {
-          "id": "N6-6",
+          "id": "N4-6",
           "label": "6",
           "punkte": 2,
           "afb": "II",
@@ -669,64 +571,64 @@
       ]
     },
     {
-      "id": "N7",
+      "id": "N5",
       "titel": "Tandem: Dreisatz und Prozente",
       "typ": "wahl",
       "sozialform": "tandem",
       "dauer_min": 15,
       "hilfsmittel": "ohne Taschenrechner",
       "checkliste": [
-        "c9",
+        "c5",
         "c3",
-        "c7"
+        "g4"
       ],
       "kategorie": "neu",
       "hinweis": "Zu zweit mit zwei Tablets, ohne Taschenrechner. Eine Person wählt A, die andere B. A löst die ungeraden, B die geraden Nummern laut. Die andere Person sieht die Lösung, gibt bei Bedarf den Tipp und kontrolliert. Nach jeder Nummer wird gewechselt.",
-      "bild": "img/st_N7.svg",
+      "bild": "img/st_N5.svg",
       "pdf_optional": true,
       "aufgaben": [
         {
-          "id": "N7-1",
+          "id": "N5-1",
           "label": "1",
           "partner": "A",
           "punkte": 2,
           "afb": "I",
-          "aufgabe": "Die Zuordnung *Anzahl der Flaschen → Preis (in €)* ist proportional. 6 Flaschen Wasser kosten 4,20 €. Berechne mit dem Dreisatz den Preis für 10 Flaschen.",
-          "tipp": "Rechne zuerst den Preis für 1 Flasche.",
-          "loesung": "| | Flaschen | Preis (in €) | |\n|---|---|---|---|\n|  | 6 | 4,20 |  |\n| $: 6$ | 1 | 0,70 | $: 6$ |\n| $\\cdot 10$ | 10 | 7 | $\\cdot 10$ |\n\n10 Flaschen kosten **7 €**."
+          "aufgabe": "Ein Zug hat 240 Sitzplätze, 35 % davon sind reserviert. Berechne mit dem Dreisatz, wie viele Plätze reserviert sind.",
+          "tipp": "240 Plätze sind 100 %. Rechne zuerst 5 %.",
+          "loesung": "| | Prozent | Plätze | |\n|---|---|---|---|\n|  | 100 % | 240 |  |\n| $: 20$ | 5 % | 12 | $: 20$ |\n| $\\cdot 7$ | 35 % | 84 | $\\cdot 7$ |\n\n**84 Plätze** sind reserviert. Probe: 10 % sind 24 Plätze, 30 % sind 72, dazu 5 % (12) ergibt 84 ✓"
         },
         {
-          "id": "N7-2",
+          "id": "N5-2",
           "label": "2",
           "partner": "B",
           "punkte": 2,
           "afb": "I",
-          "aufgabe": "Die Zuordnung *Anzahl der Comics → Preis (in €)* ist proportional. 4 Comics kosten 14 €. Berechne mit dem Dreisatz den Preis für 6 Comics.",
-          "tipp": "Rechne zuerst den Preis für 1 Comic.",
-          "loesung": "| | Comics | Preis (in €) | |\n|---|---|---|---|\n|  | 4 | 14 |  |\n| $: 4$ | 1 | 3,50 | $: 4$ |\n| $\\cdot 6$ | 6 | 21 | $\\cdot 6$ |\n\n6 Comics kosten **21 €**."
+          "aufgabe": "Ein Campingplatz hat 160 Stellplätze, 45 % davon sind belegt. Berechne mit dem Dreisatz, wie viele Stellplätze belegt sind.",
+          "tipp": "160 Stellplätze sind 100 %. Rechne zuerst 5 %.",
+          "loesung": "| | Prozent | Stellplätze | |\n|---|---|---|---|\n|  | 100 % | 160 |  |\n| $: 20$ | 5 % | 8 | $: 20$ |\n| $\\cdot 9$ | 45 % | 72 | $\\cdot 9$ |\n\n**72 Stellplätze** sind belegt. Probe: 50 % sind 80, davon 5 % (8) weg ergibt 72 ✓"
         },
         {
-          "id": "N7-3",
+          "id": "N5-3",
           "label": "3",
           "partner": "A",
           "punkte": 2,
           "afb": "II",
-          "aufgabe": "28 Kinder sammeln für ein Abschiedsgeschenk, jedes Kind zahlt 3 €. Es machen aber nur 21 Kinder mit, das Geschenk soll trotzdem so viel kosten wie geplant. Berechne mit dem Dreisatz, wie viel jedes Kind dann zahlen muss.",
-          "tipp": "Weniger Kinder – jedes zahlt mehr. Rechts steht die Gegenoperation.",
-          "loesung": "| | Kinder | Betrag pro Kind (in €) | |\n|---|---|---|---|\n|  | 28 | 3 |  |\n| $: 28$ | 1 | 84 | $\\cdot 28$ |\n| $\\cdot 21$ | 21 | 4 | $: 21$ |\n\nJedes Kind zahlt **4 €**. Probe: $21 \\cdot 4 = 84$ ✓"
+          "aufgabe": "Im Schulgarten blühen 80 Tulpen, 12 davon sind gelb. Berechne mit dem Dreisatz, wie viel Prozent der Tulpen gelb sind.",
+          "tipp": "80 Tulpen sind 100 %. Teile zuerst durch 20.",
+          "loesung": "| | Tulpen | Prozent | |\n|---|---|---|---|\n|  | 80 | 100 % |  |\n| $: 20$ | 4 | 5 % | $: 20$ |\n| $\\cdot 3$ | 12 | 15 % | $\\cdot 3$ |\n\n**15 %** der Tulpen sind gelb. Probe: $\\frac{12}{80} = \\frac{3}{20} = \\frac{15}{100}$ ✓"
         },
         {
-          "id": "N7-4",
+          "id": "N5-4",
           "label": "4",
           "partner": "B",
           "punkte": 2,
           "afb": "II",
-          "aufgabe": "4 Kinder rechen das Laub im Garten in 6 Stunden zusammen. Alle arbeiten gleich schnell. Berechne mit dem Dreisatz, wie lange 3 Kinder brauchen.",
-          "tipp": "Weniger Kinder – es dauert länger. Rechts steht die Gegenoperation.",
-          "loesung": "| | Kinder | Zeit (in h) | |\n|---|---|---|---|\n|  | 4 | 6 |  |\n| $: 4$ | 1 | 24 | $\\cdot 4$ |\n| $\\cdot 3$ | 3 | 8 | $: 3$ |\n\n3 Kinder brauchen **8 Stunden**. Probe: $4 \\cdot 6 = 24$ und $3 \\cdot 8 = 24$ ✓"
+          "aufgabe": "Kim hat bei einem Quiz 34 von 40 Fragen richtig beantwortet. Berechne mit dem Dreisatz, wie viel Prozent der Fragen Kim richtig beantwortet hat.",
+          "tipp": "40 Fragen sind 100 %. Teile zuerst durch 20.",
+          "loesung": "| | Fragen | Prozent | |\n|---|---|---|---|\n|  | 40 | 100 % |  |\n| $: 20$ | 2 | 5 % | $: 20$ |\n| $\\cdot 17$ | 34 | 85 % | $\\cdot 17$ |\n\nKim hat **85 %** der Fragen richtig beantwortet. Probe: $\\frac{34}{40} = \\frac{85}{100}$ ✓"
         },
         {
-          "id": "N7-5",
+          "id": "N5-5",
           "label": "5",
           "partner": "A",
           "punkte": 2,
@@ -736,7 +638,7 @@
           "loesung": "| | Prozent | Betrag (in €) | |\n|---|---|---|---|\n|  | 15 % | 6 |  |\n| $: 3$ | 5 % | 2 | $: 3$ |\n| $\\cdot 20$ | 100 % | 40 | $\\cdot 20$ |\n\nOder: $G = 6 : 0{,}15 = 600 : 15 = 40$. Der Grundwert ist **40 €**."
         },
         {
-          "id": "N7-6",
+          "id": "N5-6",
           "label": "6",
           "partner": "B",
           "punkte": 2,
@@ -746,7 +648,7 @@
           "loesung": "| | Prozent | Betrag (in €) | |\n|---|---|---|---|\n|  | 30 % | 9 |  |\n| $: 3$ | 10 % | 3 | $: 3$ |\n| $\\cdot 10$ | 100 % | 30 | $\\cdot 10$ |\n\nOder: $G = 9 : 0{,}3 = 90 : 3 = 30$. Der Grundwert ist **30 €**."
         },
         {
-          "id": "N7-7",
+          "id": "N5-7",
           "label": "7",
           "partner": "A",
           "punkte": 2,
@@ -756,7 +658,7 @@
           "loesung": "$Z = K \\cdot p\\,\\% = 1500 \\cdot 0{,}02 = 30$\n\nDie Jahreszinsen betragen **30 €** (1 % sind 15 €, 2 % sind 30 €)."
         },
         {
-          "id": "N7-8",
+          "id": "N5-8",
           "label": "8",
           "partner": "B",
           "punkte": 2,
@@ -768,66 +670,66 @@
       ]
     },
     {
-      "id": "N8",
+      "id": "N6",
       "titel": "Sachprobleme und Modellieren",
       "typ": "wahl",
       "sozialform": "einzel",
       "dauer_min": 25,
       "hilfsmittel": "Taschenrechner",
       "checkliste": [
-        "c10",
+        "c6",
         "c4",
-        "c8"
+        "c3"
       ],
       "kategorie": "neu",
       "hinweis": "Einzelarbeit, 25 Minuten. Hier darfst du den Taschenrechner benutzen. Schreibe den Rechenweg auf.",
-      "bild": "img/st_N8.svg",
-      "pdf": "pdf/N8_Sachprobleme.pdf",
+      "bild": "img/st_N6.svg",
+      "pdf": "pdf/N6_Sachprobleme.pdf",
       "aufgaben": [
         {
-          "id": "N8-1a",
+          "id": "N6-1a",
           "label": "1a",
           "punkte": 2,
           "afb": "II",
-          "loesung": "Kosten pro Person = Anteil an der Bahn + Schuhe:\n\n- 10 Personen: $60 : 10 + 5 = 6 + 5 = 11$, also 11 €.\n- 15 Personen: $60 : 15 + 5 = 4 + 5 = 9$, also 9 €."
+          "loesung": "Der alte Preis ist der Grundwert: $G = 13{,}99$ €. Die Erhöhung ist der Prozentwert: $W = 15{,}99 - 13{,}99 = 2$, also 2 €.\n\n$$p\\,\\% = \\frac{W}{G} = \\frac{2}{13{,}99} \\approx 0{,}143 = 14{,}3\\,\\%$$\n\nDer Preis steigt um etwa **14,3 %**.\n\n1 P Erhöhung und Grundwert, 1 P Prozentsatz."
         },
         {
-          "id": "N8-1b",
+          "id": "N6-1b",
           "label": "1b",
           "punkte": 2,
           "afb": "II",
-          "loesung": "Produkte: $10 \\cdot 11 = 110$ und $15 \\cdot 9 = 135$. Die Produkte sind verschieden, die Zuordnung ist **nicht antiproportional**.\n\nDas Produkt ist der Gesamtpreis. Er wächst mit jeder Person um 5 € für die Schuhe."
+          "loesung": "Zwölf Monatsbeiträge: $12 \\cdot 15{,}99 = 191{,}88$, also 191,88 €. Das ist der Grundwert.\n\nErsparnis: $191{,}88 - 159{,}90 = 31{,}98$, also 31,98 €.\n\n$$p\\,\\% = \\frac{31{,}98}{191{,}88} \\approx 0{,}167 = 16{,}7\\,\\%$$\n\nMit dem Jahresabo spart man etwa **16,7 %** (genau ein Sechstel).\n\n1 P Grundwert und Ersparnis, 1 P Prozentsatz."
         },
         {
-          "id": "N8-1c",
+          "id": "N6-1c",
           "label": "1c",
           "punkte": 2,
           "afb": "III",
-          "loesung": "Bei 20 statt 10 Personen: $60 : 20 + 5 = 3 + 5 = 8$, also 8 €. Die Hälfte von 11 € wären 5,50 €.\n\nNur der Anteil für die Bahnen halbiert sich (von 6 € auf 3 €). Die 5 € für die Schuhe zahlt jeder immer. Die Aussage stimmt also **nicht**. Richtig wäre sie nur, wenn jeder nur seinen Anteil an den Bahnen zahlen müsste (ohne Schuhe)."
+          "loesung": "Man bekommt 15 Monate und bezahlt nur 12 davon. Der Grundwert für den Rabatt ist das, was man ohne Geschenk zahlen müsste: 15 Monate.\n\n$\\frac{3}{15} = \\frac{1}{5} = 20\\,\\%$ – geschenkt sind 20 % der 15 Monate. Man zahlt $\\frac{12}{15} = 80\\,\\%$ (1 P).\n\nDie Werbung übertreibt: Die 25 % beziehen sich auf die 12 bezahlten Monate ($\\frac{3}{12} = 25\\,\\%$). Man bekommt 25 % **mehr** Laufzeit, aber nur 20 % **Rabatt** (1 P)."
         },
         {
-          "id": "N8-2",
+          "id": "N6-2",
           "label": "2",
           "punkte": 3,
           "afb": "II",
-          "loesung": "- (1) **Ja.** *Anzahl → Preis* ist proportional, solange es keinen Mengenrabatt gibt (1 Riegel kostet $2{,}10 : 3 = 0{,}70$, also 0,70 €; 5 Riegel kosten 3,50 €).\n- (2) **Eher nein.** Der Dreisatz liefert 60 Minuten. Handys laden am Ende aber langsamer, um den Akku zu schonen. Es dauert wahrscheinlich länger. Auch richtig: „Der Dreisatz gibt nur einen Schätzwert, weil er gleichmäßiges Laden voraussetzt.“\n- (3) **Nein.** Kinder wachsen nicht gleichmäßig weiter, irgendwann hört das Wachstum auf. 2,80 m sind unrealistisch.\n\nVoraussetzung für den Dreisatz: Die Zuordnung ist proportional oder antiproportional.\n\nJe Situation 1 P (Entscheidung mit Begründung)."
+          "loesung": "- Erst Rabatt, dann Gutschein: $0{,}8 \\cdot 89{,}95 = 71{,}96$ und $71{,}96 - 10 = 61{,}96$, also 61,96 € (1 P).\n- Erst Gutschein, dann Rabatt: $89{,}95 - 10 = 79{,}95$ und $0{,}8 \\cdot 79{,}95 = 63{,}96$, also 63,96 € (1 P).\n\n**Erst der Rabatt** ist 2 € günstiger. Grund: Dann werden die 20 % vom größeren Grundwert 89,95 € abgezogen. Der Unterschied ist genau 20 % des Gutscheins, also 2 € (1 P)."
         },
         {
-          "id": "N8-3a",
+          "id": "N6-3a",
           "label": "3a",
           "punkte": 1,
           "afb": "I",
           "loesung": "$12{,}99 : 10 = 1{,}299$, also etwa **1,30 €** pro GB."
         },
         {
-          "id": "N8-3b",
+          "id": "N6-3b",
           "label": "3b",
           "punkte": 2,
           "afb": "II",
           "loesung": "Tarif B:\n\n- Datenvolumen: $10 \\cdot 1{,}2 = 12$, also 12 GB.\n- Preis: $12{,}99 \\cdot 1{,}15 \\approx 14{,}94$, also 14,94 €.\n- Pro GB: $14{,}94 : 12 \\approx 1{,}25$, also etwa 1,25 € (mit dem ungerundeten Preis gerechnet 1,24 € – beides ist richtig).\n\nTarif B ist pro GB **günstiger**. Das sieht man auch ohne Rechnung: Das Datenvolumen wächst stärker (20 %) als der Preis (15 %).\n\n1 P Preis pro GB bei B, 1 P Vergleich."
         },
         {
-          "id": "N8-4",
+          "id": "N6-4",
           "label": "4",
           "punkte": 2,
           "afb": "III",
@@ -837,397 +739,319 @@
     },
     {
       "id": "V1",
-      "titel": "Smoothies für die Klassenkasse",
-      "typ": "wahl",
-      "sozialform": "einzel",
-      "dauer_min": 25,
-      "hilfsmittel": "ohne Taschenrechner",
-      "checkliste": [
-        "c1",
-        "c2",
-        "c3",
-        "c4",
-        "g1",
-        "g2",
-        "g3",
-        "g4"
-      ],
-      "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 (Antiproportional und Dreisatz) – am besten nach N1 und N2.",
-      "bild": "img/st_V1.svg",
-      "pdf": "pdf/V1_Smoothies.pdf",
-      "aufgaben": [
-        {
-          "id": "V1-1a",
-          "label": "1a",
-          "punkte": 2,
-          "afb": "I",
-          "loesung": "Anzahl der Becher = 6 l geteilt durch die Bechergröße:\n\n- $6 : 0{,}2 = 60 : 2 = 30$\n- $6 : 0{,}25 = 600 : 25 = 24$ (oder: $0{,}25$ l ist $\\frac{1}{4}$ l, also 4 Becher pro Liter, $6 \\cdot 4 = 24$)\n- $6 : 0{,}3 = 60 : 3 = 20$\n- $6 : 0{,}4 = 60 : 4 = 15$\n\n| Bechergröße (in l) | 0,2 | 0,25 | 0,3 | 0,4 |\n|---|---|---|---|---|\n| Anzahl der Becher | 30 | 24 | 20 | 15 |\n\nJe zwei richtige Werte 1 P."
-        },
-        {
-          "id": "V1-1b",
-          "label": "1b",
-          "punkte": 3,
-          "afb": "II",
-          "loesung": "Bechergröße mal Anzahl der Becher ergibt immer die ganze Menge von 6 l, in der Tabelle: $0{,}2 \\cdot 30 = 6$, $0{,}25 \\cdot 24 = 6$, $0{,}3 \\cdot 20 = 6$, $0{,}4 \\cdot 15 = 6$. Die Zuordnung ist produktgleich, also antiproportional (1 P). Auch richtig: Doppelt so große Becher (0,2 l → 0,4 l) – halb so viele Becher (30 → 15).\n\nFormel: $y = 6 : x$ bzw. $y = \\frac{6}{x}$ (1 P)\n\nBedeutung: $p = 6$ ist die **ganze Menge Smoothie in Litern**. Bechergröße mal Anzahl der Becher ergibt immer die 6 Liter (1 P)."
-        },
-        {
-          "id": "V1-2",
-          "label": "2",
-          "punkte": 2,
-          "afb": "II",
-          "loesung": "Die Zuordnung *Menge Smoothie (in l) → Mango (in kg)* ist proportional: Links und rechts wird gleich gerechnet.\n\n| | Smoothie (in l) | Mango (in kg) | |\n|---|---|---|---|\n|  | 2 | $\\frac{3}{4}$ |  |\n| $: 2$ | 1 | $\\frac{3}{8}$ | $: 2$ |\n| $\\cdot 6$ | 6 | $\\frac{18}{8}$ | $\\cdot 6$ |\n\n$\\frac{18}{8} = \\frac{9}{4} = 2\\frac{1}{4}$, also **2,25 kg** Mango.\n\nGeschickter: 6 l sind das Dreifache von 2 l, also $3 \\cdot \\frac{3}{4} = \\frac{9}{4}$ kg.\n\n1 P Dreisatz, 1 P Ergebnis."
-        },
-        {
-          "id": "V1-3a",
-          "label": "3a",
-          "punkte": 2,
-          "afb": "II",
-          "loesung": "- 0,25 l kosten 1,50 €. 1 l ist das Vierfache: $4 \\cdot 1{,}50 = 6$, also 6 € pro Liter.\n- 0,4 l kosten 2,40 €. 0,1 l kosten $2{,}40 : 4 = 0{,}60$ €, 1 l kostet $10 \\cdot 0{,}60 = 6$, also ebenfalls 6 € pro Liter.\n\nBeide Becher kosten **gleich viel pro Liter** (6 €). Der große Becher ist nicht günstiger.\n\nJe Literpreis 1 P (der Vergleich gehört dazu)."
-        },
-        {
-          "id": "V1-3b",
-          "label": "3b",
-          "punkte": 2,
-          "afb": "II",
-          "loesung": "Aus 6 l werden 24 Becher (siehe Aufgabe 1 a). Drei Viertel davon: $24 : 4 = 6$ und $6 \\cdot 3 = 18$, also 18 Becher (1 P).\n\nEinnahmen: $18 \\cdot 1{,}50 = 27$, also **27 €** (1 P). Die Einnahmen sind proportional zur Anzahl der verkauften Becher."
-        },
-        {
-          "id": "V1-4",
-          "label": "4",
-          "punkte": 2,
-          "afb": "III",
-          "loesung": "Gerechnet hat Can richtig (Dreisatz: 2 h → 30 Becher, 1 h → 15 Becher, 5 h → 75 Becher).\n\nDer Dreisatz setzt aber voraus, dass in jeder Stunde gleich viel verkauft wird. Das ist auf einem Fest unwahrscheinlich: Mittags oder bei Sonne kaufen mehr Leute, am Abend oder bei Regen weniger. 75 Becher sind also höchstens ein grober Schätzwert (1 P).\n\nAußerdem reichen 6 l Smoothie nur für 24 Becher mit 0,25 l (oder 30 kleine Becher). Für 75 Becher müsste die Klasse viel mehr Smoothie mixen (1 P)."
-        }
-      ]
-    },
-    {
-      "id": "V2",
       "titel": "Die Speicherkarte der Foto-AG",
       "typ": "wahl",
       "sozialform": "einzel",
       "dauer_min": 20,
       "hilfsmittel": "ohne Taschenrechner",
       "checkliste": [
-        "c6",
-        "c5",
-        "c7",
-        "c3",
-        "g1",
-        "g2",
-        "g3"
-      ],
-      "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 bis 2 (Antiproportional und Dreisatz, Prozentrechnung) – am besten nach N3.",
-      "bild": "img/st_V2.svg",
-      "pdf": "pdf/V2_Speicherkarte.pdf",
-      "aufgaben": [
-        {
-          "id": "V2-1",
-          "label": "1",
-          "punkte": 2,
-          "afb": "I",
-          "loesung": "$\\frac{8}{32} = \\frac{1}{4}$ (durch 8 kürzen) $= 0{,}25 = 25\\,\\%$\n\n1 P Bruch, 1 P Dezimalzahl und Prozent."
-        },
-        {
-          "id": "V2-2",
-          "label": "2",
-          "punkte": 2,
-          "afb": "II",
-          "loesung": "Antiproportional: Rechts steht immer die **Gegenoperation**.\n\n| | Größe (in MB) | Anzahl der Fotos | |\n|---|---|---|---|\n|  | 6 | 4000 |  |\n| $: 6$ | 1 | 24 000 | $\\cdot 6$ |\n| $\\cdot 5$ | 5 | 4800 | $: 5$ |\n\nEs passen **4800 Fotos** auf den freien Platz. Probe: $5 \\cdot 4800 = 24\\,000$ MB = 24 GB ✓\n\n1 P Dreisatz mit Gegenoperation, 1 P Ergebnis."
-        },
-        {
-          "id": "V2-3a",
-          "label": "3a",
-          "punkte": 2,
-          "afb": "II",
-          "loesung": "Grundwert (das Ganze): $G = 32$ GB, die ganze Karte. Prozentwert (der Teil): $W = 4{,}8$ GB.\n\n$$p\\,\\% = \\frac{W}{G} = \\frac{4{,}8}{32} = \\frac{48}{320} = \\frac{3}{20} = \\frac{15}{100} = 15\\,\\%$$\n\nOder mit dem Dreisatz: 10 % von 32 GB sind 3,2 GB, 5 % sind 1,6 GB, zusammen 15 % sind 4,8 GB.\n\n1 P $G$ und $W$, 1 P Prozentsatz."
-        },
-        {
-          "id": "V2-3b",
-          "label": "3b",
-          "punkte": 2,
-          "afb": "II",
-          "loesung": "Merle meint nicht die ganze Karte, sondern den **freien Platz** vor dem Sportfest. Merles Grundwert ist $G = 24$ GB (1 P).\n\n$p\\,\\% = \\frac{4{,}8}{24} = \\frac{48}{240} = \\frac{1}{5} = 20\\,\\%$ – Merle hat recht (1 P).\n\nBeide Angaben stimmen: Derselbe Prozentwert ergibt mit verschiedenen Grundwerten verschiedene Prozentsätze."
-        },
-        {
-          "id": "V2-4",
-          "label": "4",
-          "punkte": 2,
-          "afb": "III",
-          "loesung": "20 % kleiner als 5 MB: 20 % von 5 MB sind 1 MB, also 4 MB pro Foto.\n\nMit 4 MB passen $24\\,000 : 4 = 6000$ Fotos auf den freien Platz, mit 5 MB waren es 4800. Das sind 1200 Fotos mehr (1 P).\n\n$\\frac{1200}{4800} = \\frac{1}{4} = 25\\,\\%$. Es passen also **25 %** mehr Fotos drauf, nicht 20 %. Ellas Aussage ist falsch (1 P).\n\nGrund: Die Zuordnung ist antiproportional. Die Fotos sind nur noch $\\frac{4}{5}$ so groß, deshalb passen $\\frac{5}{4}$-mal so viele Fotos drauf. Der Grundwert für die Zunahme ist die kleinere Anzahl 4800."
-        }
-      ]
-    },
-    {
-      "id": "V3",
-      "titel": "Eine Smartwatch kaufen",
-      "typ": "wahl",
-      "sozialform": "einzel",
-      "dauer_min": 25,
-      "hilfsmittel": "ohne Taschenrechner",
-      "checkliste": [
-        "c8",
-        "c9",
-        "c10",
-        "c7",
         "c2",
-        "c4",
-        "g1",
-        "g2",
-        "g3"
-      ],
-      "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 bis 3 (Antiproportional und Dreisatz, Prozentrechnung, Prozente im Alltag und Zinsen) – am besten nach N4 bis N8.",
-      "bild": "img/st_V3.svg",
-      "pdf": "pdf/V3_Smartwatch.pdf",
-      "aufgaben": [
-        {
-          "id": "V3-1a",
-          "label": "1a",
-          "punkte": 2,
-          "afb": "I",
-          "loesung": "25 % sind ein Viertel: $220 : 4 = 55$, also 55 € Rabatt. Neuer Preis: $220 - 55 = 165$, also **165 €** (1 P Rabatt, 1 P Preis).\n\nOder: Man zahlt $100\\,\\% - 25\\,\\% = 75\\,\\%$, und $0{,}75 \\cdot 220 = 165$."
-        },
-        {
-          "id": "V3-1b",
-          "label": "1b",
-          "punkte": 1,
-          "afb": "II",
-          "loesung": "Ersparnis: $240 - 168 = 72$, also 72 €. Grundwert ist der frühere Preis 240 €:\n\n$$p\\,\\% = \\frac{72}{240} = \\frac{3}{10} = 30\\,\\%$$\n\nDie Werbung stimmt. (Auch: 10 % von 240 € sind 24 €, 30 % sind 72 €.)"
-        },
-        {
-          "id": "V3-1c",
-          "label": "1c",
-          "punkte": 2,
-          "afb": "III",
-          "loesung": "Nele hat sich nicht gut entschieden. Die Prozentsätze und die Ersparnisse beziehen sich auf **verschiedene Grundwerte**: auf 240 € im Elektronikmarkt und auf 220 € im Onlineshop. Die Ersparnis sagt deshalb nichts darüber, was die Uhr am Ende kostet (1 P).\n\nEntscheidend ist der Preis, den Nele bezahlt: Onlineshop 165 €, Elektronikmarkt 168 €. Der Onlineshop ist 3 € günstiger (1 P). (Kommen beim Onlineshop Versandkosten dazu, kann es anders aussehen.)"
-        },
-        {
-          "id": "V3-2a",
-          "label": "2a",
-          "punkte": 2,
-          "afb": "II",
-          "loesung": "Gegeben: $K = 150$ € und $p\\,\\% = 2\\,\\%$.\n\n$Z = K \\cdot p\\,\\% = 150 \\cdot 0{,}02 = 3$, also 3 € Jahreszinsen (1 % von 150 € sind 1,50 €). Guthaben nach einem Jahr: $150 + 3 = 153$, also 153 € (1 P).\n\nEs fehlen $165 - 153 = 12$, also **12 €** (1 P)."
-        },
-        {
-          "id": "V3-2b",
-          "label": "2b",
-          "punkte": 2,
-          "afb": "II",
-          "loesung": "| Sparbetrag pro Woche (in €) | 2 | 3 | 4 | 6 |\n|---|---|---|---|---|\n| Anzahl der Wochen | 6 | 4 | 3 | 2 |\n\nZum Beispiel $12 : 3 = 4$ (1 P).\n\n$p = 2 \\cdot 6 = 12$. Die Antiproportionalitätskonstante ist der **fehlende Betrag von 12 €**: Sparbetrag pro Woche mal Anzahl der Wochen ergibt immer 12 € (1 P)."
-        },
-        {
-          "id": "V3-2c",
-          "label": "2c",
-          "punkte": 2,
-          "afb": "II",
-          "loesung": "Nele spart nur ganze Wochen. Nach 2 Wochen hat sie $2 \\cdot 5 = 10$ €, das reicht nicht. Nach 3 Wochen hat sie 15 € und damit genug (1 P).\n\nNele muss also **3 Wochen** sparen. Das Ergebnis 2,4 muss man im Sachzusammenhang aufrunden (1 P)."
-        }
-      ]
-    },
-    {
-      "id": "V4",
-      "titel": "Probearbeit",
-      "typ": "wahl",
-      "sozialform": "einzel",
-      "dauer_min": 60,
-      "hilfsmittel": "keine (ohne Taschenrechner und ohne Regelheft)",
-      "checkliste": [
-        "c8",
-        "c9",
-        "c10",
-        "c5",
-        "c6",
-        "c7",
         "c1",
-        "c2",
         "c3",
-        "c4",
         "g1",
         "g2",
         "g3",
         "g4"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Wie in der Klassenarbeit: 60 Minuten, zuerst Teil A (Aufgabe 1), danach Teil B (Aufgabe 2 bis 5) – beides ohne Taschenrechner und ohne Regelheft. Lösungswege vollständig aufschreiben. Erst danach die Lösungen freischalten. Vernetzt die Grundlagen mit allen drei Phasen (Antiproportional und Dreisatz, Prozentrechnung, Prozente im Alltag und Zinsen) – am besten ganz am Ende.",
-      "bild": "img/st_V4.svg",
-      "pdf": "pdf/V4_Probearbeit.pdf",
+      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 (Prozentrechnung) – am besten nach N1.",
+      "bild": "img/st_V1.svg",
+      "pdf": "pdf/V1_Speicherkarte.pdf",
       "aufgaben": [
         {
-          "id": "V4-1a",
+          "id": "V1-1",
+          "label": "1",
+          "punkte": 2,
+          "afb": "I",
+          "loesung": "$\\frac{8}{32} = \\frac{1}{4}$ (durch 8 kürzen) $= 0{,}25 = 25\\,\\%$\n\n1 P Bruch, 1 P Dezimalzahl und Prozent."
+        },
+        {
+          "id": "V1-2",
+          "label": "2",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Doppelt so große Fotos – nur halb so viele passen drauf: Größe mal Anzahl ergibt immer den freien Platz. Rechts steht deshalb die **Gegenoperation** (wie in **G3** Aufgabe 4).\n\n| | Speicherplatz pro Foto (in MB) | Anzahl der Fotos | |\n|---|---|---|---|\n|  | 6 | 4000 |  |\n| $: 6$ | 1 | 24 000 | $\\cdot 6$ |\n| $\\cdot 5$ | 5 | 4800 | $: 5$ |\n\nEs passen **4800 Fotos** auf den freien Platz. Probe: $5 \\cdot 4800 = 24\\,000$ MB = 24 GB ✓\n\n1 P Dreisatz mit Gegenoperation, 1 P Ergebnis."
+        },
+        {
+          "id": "V1-3a",
+          "label": "3a",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Grundwert (das Ganze): $G = 32$ GB, die ganze Karte. Prozentwert (der Teil): $W = 4{,}8$ GB.\n\n$$p\\,\\% = \\frac{W}{G} = \\frac{4{,}8}{32} = \\frac{48}{320} = \\frac{3}{20} = \\frac{15}{100} = 15\\,\\%$$\n\nOder mit dem Dreisatz: 10 % von 32 GB sind 3,2 GB, 5 % sind 1,6 GB, zusammen 15 % sind 4,8 GB.\n\n1 P $G$ und $W$, 1 P Prozentsatz."
+        },
+        {
+          "id": "V1-3b",
+          "label": "3b",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Merle meint nicht die ganze Karte, sondern den **freien Platz** vor dem Schulkonzert. Merles Grundwert ist $G = 24$ GB (1 P).\n\n$p\\,\\% = \\frac{4{,}8}{24} = \\frac{48}{240} = \\frac{1}{5} = 20\\,\\%$ – Merle hat recht (1 P).\n\nBeide Angaben stimmen: Derselbe Prozentwert ergibt mit verschiedenen Grundwerten verschiedene Prozentsätze."
+        },
+        {
+          "id": "V1-4",
+          "label": "4",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "20 % kleiner als 5 MB: 20 % von 5 MB sind 1 MB, also 4 MB pro Foto.\n\nMit 4 MB passen $24\\,000 : 4 = 6000$ Fotos auf den freien Platz, mit 5 MB waren es 4800. Das sind 1200 Fotos mehr (1 P).\n\n$\\frac{1200}{4800} = \\frac{1}{4} = 25\\,\\%$. Es passen also **25 %** mehr Fotos drauf, nicht 20 %. Ellas Aussage ist falsch (1 P).\n\nGrund: Größe mal Anzahl der Fotos ergibt immer den freien Platz. Die Fotos sind nur noch $\\frac{4}{5}$ so groß, deshalb passen $\\frac{5}{4}$-mal so viele Fotos drauf. Der Grundwert für die Zunahme ist die kleinere Anzahl 4800."
+        }
+      ]
+    },
+    {
+      "id": "V2",
+      "titel": "Eine Smartwatch kaufen",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 25,
+      "hilfsmittel": "ohne Taschenrechner",
+      "checkliste": [
+        "c4",
+        "c5",
+        "c6",
+        "c3",
+        "c1",
+        "g2",
+        "g3",
+        "g4"
+      ],
+      "kategorie": "vernetzen",
+      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 bis 2 (Prozentrechnung, Prozente im Alltag und Zinsen) – am besten nach N2 bis N6.",
+      "bild": "img/st_V2.svg",
+      "pdf": "pdf/V2_Smartwatch.pdf",
+      "aufgaben": [
+        {
+          "id": "V2-1a",
+          "label": "1a",
+          "punkte": 2,
+          "afb": "I",
+          "loesung": "25 % sind ein Viertel: $220 : 4 = 55$, also 55 € Rabatt. Neuer Preis: $220 - 55 = 165$, also **165 €** (1 P Rabatt, 1 P Preis).\n\nOder: Man zahlt $100\\,\\% - 25\\,\\% = 75\\,\\%$, und $0{,}75 \\cdot 220 = 165$."
+        },
+        {
+          "id": "V2-1b",
+          "label": "1b",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Ersparnis: $240 - 168 = 72$, also 72 €. Grundwert ist der frühere Preis 240 €:\n\n$$p\\,\\% = \\frac{72}{240} = \\frac{3}{10} = 30\\,\\%$$\n\nDie Werbung stimmt. (Auch: 10 % von 240 € sind 24 €, 30 % sind 72 €.)"
+        },
+        {
+          "id": "V2-1c",
+          "label": "1c",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "Nele hat sich nicht gut entschieden. Die Prozentsätze und die Ersparnisse beziehen sich auf **verschiedene Grundwerte**: auf 240 € im Elektronikmarkt und auf 220 € im Onlineshop. Die Ersparnis sagt deshalb nichts darüber, was die Uhr am Ende kostet (1 P).\n\nEntscheidend ist der Preis, den Nele bezahlt: Onlineshop 165 €, Elektronikmarkt 168 €. Der Onlineshop ist 3 € günstiger (1 P). (Kommen beim Onlineshop Versandkosten dazu, kann es anders aussehen.)"
+        },
+        {
+          "id": "V2-2a",
+          "label": "2a",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Gegeben: $K = 150$ € und $p\\,\\% = 2\\,\\%$.\n\n$Z = K \\cdot p\\,\\% = 150 \\cdot 0{,}02 = 3$, also 3 € Jahreszinsen (1 % von 150 € sind 1,50 €). Guthaben nach einem Jahr: $150 + 3 = 153$, also 153 € (1 P).\n\nEs fehlen $165 - 153 = 12$, also **12 €** (1 P)."
+        },
+        {
+          "id": "V2-2b",
+          "label": "2b",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Doppelt so viele Prospekte – doppelt so viel Geld: Links und rechts wird gleich gerechnet. Gesucht ist die Anzahl der Prospekte, sie steht rechts.\n\n| | Lohn (in €) | Anzahl der Prospekte | |\n|---|---|---|---|\n|  | 4 | 300 |  |\n| $: 4$ | 1 | 75 | $: 4$ |\n| $\\cdot 12$ | 12 | 900 | $\\cdot 12$ |\n\nNele muss **900 Prospekte** austragen (1 P Dreisatz, 1 P Ergebnis). Geschickter: 12 € sind das Dreifache von 4 €, also $3 \\cdot 300 = 900$."
+        },
+        {
+          "id": "V2-2c",
+          "label": "2c",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Nach 2 Samstagen hat Nele $2 \\cdot 400 = 800$ Prospekte ausgetragen, das reicht nicht. Am dritten Samstag fehlen nur noch 100 Prospekte (1 P).\n\nNele muss also an **3 Samstagen** austragen. Das Ergebnis 2,25 muss man im Sachzusammenhang aufrunden (1 P)."
+        }
+      ]
+    },
+    {
+      "id": "V3",
+      "titel": "Probearbeit",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 60,
+      "hilfsmittel": "keine (ohne Taschenrechner und ohne Regelheft)",
+      "checkliste": [
+        "c4",
+        "c5",
+        "c6",
+        "c1",
+        "c2",
+        "c3",
+        "g1",
+        "g2",
+        "g3",
+        "g4"
+      ],
+      "kategorie": "vernetzen",
+      "hinweis": "Wie in der Klassenarbeit: 60 Minuten, zuerst Teil A (Aufgabe 1), danach Teil B (Aufgabe 2 bis 5) – beides ohne Taschenrechner und ohne Regelheft. Lösungswege vollständig aufschreiben. Erst danach die Lösungen freischalten. Vernetzt die Grundlagen mit beiden Phasen (Prozentrechnung, Prozente im Alltag und Zinsen) – am besten ganz am Ende.",
+      "bild": "img/st_V3.svg",
+      "pdf": "pdf/V3_Probearbeit.pdf",
+      "aufgaben": [
+        {
+          "id": "V3-1a",
           "label": "1a",
           "punkte": 1,
           "afb": "I",
           "loesung": "**C** – Mit 4 erweitern: $\\frac{9}{25} = \\frac{36}{100} = 0{,}36 = 36\\,\\%$.\n\n*A gewählt?* 0,36 ist die Dezimalzahl – für Prozent rückt das Komma zwei Stellen nach rechts. *B gewählt?* Zähler und Nenner nebeneinander geschrieben. *D gewählt?* Nur bei Hundertsteln ist der Zähler die Prozentzahl. → **G2** Aufgabe 1"
         },
         {
-          "id": "V4-1b",
+          "id": "V3-1b",
           "label": "1b",
           "punkte": 1,
           "afb": "I",
-          "loesung": "**A** – Beide Zahlen mit 10 multiplizieren: $72 : 8 = 9$. Probe: $9 \\cdot 0{,}8 = 7{,}2$.\n\n*B gewählt?* Das Ergebnis ist zehnmal zu klein – 0,8 passt ungefähr 9-mal in 7,2. *C gewählt?* Nur eine der beiden Zahlen mit 10 multipliziert. *D gewählt?* Subtrahiert statt dividiert. → **G2** Aufgabe 3 und 6"
+          "loesung": "**A** – Beide Zahlen mit 10 multiplizieren: $56 : 7 = 8$. Probe: $8 \\cdot 0{,}7 = 5{,}6$.\n\n*B gewählt?* Das Ergebnis ist zehnmal zu klein – 0,7 passt ungefähr 8-mal in 5,6. *C gewählt?* Nur eine der beiden Zahlen mit 10 multipliziert. *D gewählt?* Subtrahiert statt dividiert. → **G2** Aufgabe 3 und 6"
         },
         {
-          "id": "V4-1c",
+          "id": "V3-1c",
           "label": "1c",
           "punkte": 1,
           "afb": "I",
-          "loesung": "**D** – 24 Stunden sind 6-mal 4 Stunden, also $6 \\cdot 1{,}2 = 7{,}2$ Liter (proportional).\n\n*A gewählt?* $24 \\cdot 1{,}2$ – die 1,2 Liter gehören zu 4 Stunden, nicht zu einer. *B gewählt?* 20 Stunden mehr heißt nicht 20 Liter mehr. *C gewählt?* Das Komma ist um eine Stelle verrutscht. → **G2** Aufgabe 6"
+          "loesung": "**D** – Mit 5 erweitern: $\\frac{14}{20} = \\frac{70}{100} = 70\\,\\%$.\n\n*A gewählt?* 14 ist die Anzahl der gehaltenen Schüsse, nicht der Anteil – das Ganze sind 20 Schüsse, nicht 100. *B gewählt?* 30 % ist der Anteil der Schüsse, die sie nicht hält (6 von 20). *C gewählt?* 6 ist der Unterschied $20 - 14$, kein Anteil. → **N1** Aufgabe 2"
         },
         {
-          "id": "V4-1d",
+          "id": "V3-1d",
           "label": "1d",
           "punkte": 1,
-          "afb": "II",
-          "loesung": "**B** – Alle Produkte sind gleich: $2 \\cdot 30 = 3 \\cdot 20 = 5 \\cdot 12 = 60$ (produktgleich).\n\n*A gewählt?* $y$ wird immer um 5 kleiner – „je mehr, desto weniger“ reicht nicht: $3 \\cdot 25 = 75$. *C gewählt?* Zum Doppelten von $x$ gehört das Doppelte von $y$: Das ist proportional. *D gewählt?* $5 \\cdot 10 = 50$ und nicht 60 – ein Gegenbeispiel genügt. → **N1** Aufgabe 1 und **N6** Aufgabe 2"
+          "afb": "I",
+          "loesung": "**C** – Der Grundwert ist das Ganze, von dem die Prozente berechnet werden: „25 % **von 40 €**“.\n\n*A gewählt?* Dort sind 40 € der Teil (Prozentwert), das Ganze sind 160 €. *B gewählt?* Dort sind 40 % der Prozentsatz und 25 € der Grundwert. *D gewählt?* Der Rabatt ist ein Teil des Preises, also ein Prozentwert. → **N1** Aufgabe 3"
         },
         {
-          "id": "V4-1e",
+          "id": "V3-1e",
           "label": "1e",
           "punkte": 1,
           "afb": "II",
-          "loesung": "**A** – Antiproportional: $8 \\cdot 15 = 120$ und $12 \\cdot 10 = 120$. Mehr Vokabeln pro Tag – weniger Tage.\n\n*B gewählt?* Proportional gerechnet – dann würde es mit mehr Vokabeln pro Tag länger dauern. *C gewählt?* 4 Vokabeln mehr heißt nicht 4 Tage weniger. *D gewählt?* Die Tage werden weniger, nicht mehr. → **N1** Aufgabe 4 und **N6** Aufgabe 1"
+          "loesung": "**D** – 10 % von 80 € sind 8 €, 40 % sind 32 €, 5 % sind 4 €. Zusammen: $32 + 4 = 36$, also 36 €. Oder: $0{,}45 \\cdot 80 = 36$.\n\n*A gewählt?* Mit 4,5 % gerechnet – das Komma ist verrutscht. *B gewählt?* Das sind 55 %, also der Rest. *C gewählt?* 45 € statt 45 % abgezogen. → **N1** Aufgabe 3"
         },
         {
-          "id": "V4-1f",
+          "id": "V3-1f",
           "label": "1f",
           "punkte": 1,
-          "afb": "I",
-          "loesung": "**C** – Der Grundwert ist das Ganze, von dem die Prozente berechnet werden: „25 % **von 40 €**“.\n\n*A gewählt?* Dort sind 40 € der Teil (Prozentwert), das Ganze sind 160 €. *B gewählt?* Dort sind 40 % der Prozentsatz und 25 € der Grundwert. *D gewählt?* Der Rabatt ist ein Teil des Preises, also ein Prozentwert. → **N3** Aufgabe 3"
+          "afb": "II",
+          "loesung": "**B** – 15 % → 60 €, 5 % → 20 €, 100 % → 400 €. Oder: $60 : 0{,}15 = 6000 : 15 = 400$.\n\n*A gewählt?* 15 % von 60 € berechnet – 60 € sind aber der Teil, gesucht ist das Ganze. *C gewählt?* 15 % von 60 € dazugezählt. *D gewählt?* Mit 15 statt mit 15 % gerechnet. → **N4** Aufgabe 3"
         },
         {
-          "id": "V4-1g",
+          "id": "V3-1g",
           "label": "1g",
           "punkte": 1,
           "afb": "II",
-          "loesung": "**D** – 10 % von 80 € sind 8 €, 40 % sind 32 €, 5 % sind 4 €. Zusammen: $32 + 4 = 36$, also 36 €. Oder: $0{,}45 \\cdot 80 = 36$.\n\n*A gewählt?* Mit 4,5 % gerechnet – das Komma ist verrutscht. *B gewählt?* Das sind 55 %, also der Rest. *C gewählt?* 45 € statt 45 % abgezogen. → **N3** Aufgabe 3"
+          "loesung": "**A** – Zunahme: $300 - 240 = 60$. Grundwert ist der alte Wert 240: $\\frac{60}{240} = \\frac{1}{4} = 25\\,\\%$.\n\n*B gewählt?* Durch den neuen Wert 300 geteilt – der Grundwert ist der alte Wert. *C gewählt?* Die Zunahme 60 ist eine Anzahl, kein Prozentsatz. *D gewählt?* 300 sind 125 % von 240 – gestiegen ist die Zahl aber nur um 25 %. → **N2** Aufgabe 3 und **N4** Aufgabe 6"
         },
         {
-          "id": "V4-1h",
+          "id": "V3-1h",
           "label": "1h",
           "punkte": 1,
           "afb": "II",
-          "loesung": "**B** – 15 % → 60 €, 5 % → 20 €, 100 % → 400 €. Oder: $60 : 0{,}15 = 6000 : 15 = 400$.\n\n*A gewählt?* 15 % von 60 € berechnet – 60 € sind aber der Teil, gesucht ist das Ganze. *C gewählt?* 15 % von 60 € dazugezählt. *D gewählt?* Mit 15 statt mit 15 % gerechnet. → **N6** Aufgabe 3"
+          "loesung": "**C** – Der neue Preis ist $100\\,\\% + 25\\,\\% = 125\\,\\%$ des alten: $24 \\cdot 1{,}25 = 30$, also 30 €.\n\n*A gewählt?* So erhält man nur die Erhöhung (6 €). *B gewählt?* 25 € statt 25 % dazugezählt. *D gewählt?* So rechnet man rückwärts vom neuen zum alten Preis. → **N2** Aufgabe 1"
         },
         {
-          "id": "V4-1i",
+          "id": "V3-1i",
           "label": "1i",
           "punkte": 1,
           "afb": "II",
-          "loesung": "**C** – Der neue Preis ist $100\\,\\% + 25\\,\\% = 125\\,\\%$ des alten: $24 \\cdot 1{,}25 = 30$, also 30 €.\n\n*A gewählt?* So erhält man nur die Erhöhung (6 €). *B gewählt?* 25 € statt 25 % dazugezählt. *D gewählt?* So rechnet man rückwärts vom neuen zum alten Preis. → **N4** Aufgabe 1"
+          "loesung": "**B** – 1 % von 2000 € sind 20 €. 30 € sind das Anderthalbfache, also 1,5 %. Oder: $\\frac{30}{2000} = \\frac{15}{1000} = 0{,}015 = 1{,}5\\,\\%$.\n\n*A gewählt?* Das Komma ist verrutscht – 15 % von 2000 € wären 300 €. *C gewählt?* 0,015 ist die Dezimalzahl – für Prozent rückt das Komma zwei Stellen nach rechts. *D gewählt?* Die 30 € Zinsen sind ein Betrag, kein Prozentsatz. → **N2** Aufgabe 5 und **N3** Aufgabe 1"
         },
         {
-          "id": "V4-1j",
+          "id": "V3-1j",
           "label": "1j",
           "punkte": 1,
           "afb": "I",
-          "loesung": "**A** – 1 % von 1800 € sind 18 €, 0,5 % sind 9 €. Guthaben nach einem Jahr: $1800 + 9 = 1809$, also 1809 €.\n\n*B gewählt?* Das sind nur die Jahreszinsen. *C gewählt?* Mit 5 % statt 0,5 % gerechnet. *D gewählt?* 0,50 € statt 0,5 % dazugezählt. → **N4** Aufgabe 4"
+          "loesung": "**A** – 1 % von 1800 € sind 18 €, 0,5 % sind 9 €. Guthaben nach einem Jahr: $1800 + 9 = 1809$, also 1809 €.\n\n*B gewählt?* Das sind nur die Jahreszinsen. *C gewählt?* Mit 5 % statt 0,5 % gerechnet. *D gewählt?* 0,50 € statt 0,5 % dazugezählt. → **N2** Aufgabe 4"
         },
         {
-          "id": "V4-2a",
+          "id": "V3-2a",
           "label": "2a",
           "punkte": 2,
           "afb": "II",
-          "loesung": "Produkte $x \\cdot y$: $0{,}8 \\cdot 450 = 360$, $1 \\cdot 360 = 360$, $1{,}2 \\cdot 300 = 360$, $2 \\cdot 180 = 360$ (1 P).\n\nAlle Produkte sind gleich: Die Zuordnung ist produktgleich und **kann antiproportional sein** (1 P). Auch zu sehen: doppelte Geschwindigkeit (1 → 2), halbe Hördauer (360 → 180).\n\n*Nur „je schneller, desto kürzer“ geschrieben?* Das reicht nicht – alle Produkte müssen gleich sein. → **N1** Aufgabe 1"
+          "loesung": "Der alte Wert ist der Grundwert: $G = 20$ Stunden. Die Zunahme ist der Prozentwert: $W = 28 - 20 = 8$ Stunden (1 P).\n\n$$p\\,\\% = \\frac{W}{G} = \\frac{8}{20} = \\frac{40}{100} = 40\\,\\%$$\n\nDie Bildschirmzeit ist um **40 %** gestiegen (1 P).\n\n*Durch 28 geteilt?* Der Grundwert ist immer der alte Wert. → **N2** Aufgabe 3"
         },
         {
-          "id": "V4-2b",
+          "id": "V3-2b",
           "label": "2b",
           "punkte": 2,
           "afb": "II",
-          "loesung": "$p = 360$, Formel $y = 360 : x$ bzw. $y = \\frac{360}{x}$ (1 P).\n\nBedeutung: $p$ ist die Hördauer bei normaler Geschwindigkeit (1-fach), also 360 Minuten oder 6 Stunden (1 P). → **N2** Aufgabe 3"
+          "loesung": "Die ganze Bildschirmzeit (28 Stunden) sind 100 %. *Prozent → Zeit* ist proportional: Links und rechts wird gleich gerechnet.\n\n| | Prozent | Zeit (in h) | |\n|---|---|---|---|\n|  | 100 % | 28 |  |\n| $: 20$ | 5 % | 1,4 | $: 20$ |\n| $\\cdot 7$ | 35 % | 9,8 | $\\cdot 7$ |\n\nLina hat **9,8 Stunden** Videos geschaut, das sind 9 Stunden und 48 Minuten (1 P Dreisatz, 1 P Ergebnis). Oder: 10 % sind 2,8 h, 30 % sind 8,4 h, 5 % sind 1,4 h, zusammen 9,8 h."
         },
         {
-          "id": "V4-2c",
+          "id": "V3-2c",
           "label": "2c",
           "punkte": 2,
-          "afb": "I",
-          "loesung": "Antiproportional: Rechts steht immer die **Gegenoperation**.\n\n| | Geschwindigkeit | Hördauer (in min) | |\n|---|---|---|---|\n|  | 2 | 180 |  |\n| $: 4$ | 0,5 | 720 | $\\cdot 4$ |\n| $\\cdot 3$ | 1,5 | 240 | $: 3$ |\n\nBei 1,5-facher Geschwindigkeit dauert das Hörbuch **240 Minuten**, also 4 Stunden. Probe: $1{,}5 \\cdot 240 = 360$ ✓\n\nAuch richtig: über 1-fach ($360 : 1{,}5 = 3600 : 15 = 240$) oder mit der Formel.\n\n1 P Dreisatz mit Gegenoperation, 1 P Ergebnis. → **N1** Aufgabe 4"
-        },
-        {
-          "id": "V4-2d",
-          "label": "2d",
-          "punkte": 1,
           "afb": "II",
-          "loesung": "Gerechnet ist es richtig ($360 : 10 = 36$). Sinnvoll ist es nicht: Bei 10-facher Geschwindigkeit versteht man kein Wort mehr, Apps bieten meist höchstens etwa 3-fache Geschwindigkeit an. Die Formel beschreibt die Situation nur für Geschwindigkeiten, bei denen man noch zuhören kann (1 P). → **N8** Aufgabe 2"
+          "loesung": "Erlaubt: 30 % von 70 Stunden, also $0{,}3 \\cdot 70 = 21$ Stunden. Senken um $28 - 21 = 7$ Stunden (1 P).\n\nGrundwert ist die Bildschirmzeit der zweiten Woche (28 Stunden):\n\n$$p\\,\\% = \\frac{7}{28} = \\frac{1}{4} = 25\\,\\%$$\n\nLina muss um mindestens **7 Stunden**, also um **25 %**, senken (1 P)."
         },
         {
-          "id": "V4-2e",
-          "label": "2e",
-          "punkte": 2,
+          "id": "V3-2d",
+          "label": "2d",
+          "punkte": 3,
           "afb": "III",
-          "loesung": "Mats: Die erste Hälfte dauert mit 1-facher Geschwindigkeit $360 : 2 = 180$ Minuten. Die zweite Hälfte dauert mit 2-facher Geschwindigkeit nur halb so lange: $180 : 2 = 90$ Minuten. Zusammen $180 + 90 = 270$ Minuten (1 P).\n\nPia braucht 240 Minuten (Aufgabe c). Mats braucht 30 Minuten länger, seine Aussage ist **falsch** (1 P). Der Grund: Mats hört viel länger langsam (180 Minuten) als schnell (90 Minuten). Deshalb darf man aus 1-fach und 2-fach nicht einfach den Mittelwert 1,5-fach bilden."
+          "loesung": "Der erste Teil stimmt: 30 % von 21 Stunden sind $0{,}3 \\cdot 21 = 6{,}3$ Stunden. 6 Stunden sind etwas weniger, nämlich $\\frac{6}{21} = \\frac{2}{7}$ (1 P).\n\nAber von der Woche sind auch schon 2 von 7 Tagen vorbei, also ebenfalls $\\frac{2}{7}$. Hochgerechnet mit dem Dreisatz: 2 Tage → 6 Stunden, 1 Tag → 3 Stunden, 7 Tage → 21 Stunden. Lina liegt also **genau auf der Grenze** (1 P).\n\n„Locker“ stimmt deshalb nicht. Benutzt Lina das Handy an den übrigen Tagen, zum Beispiel am Wochenende, mehr als an den ersten beiden Tagen, überschreitet sie ihr Ziel (1 P)."
         },
         {
-          "id": "V4-3a",
+          "id": "V3-3a",
           "label": "3a",
           "punkte": 2,
           "afb": "I",
           "loesung": "- Grundwert (alle Stimmen): $G = 200$\n- Prozentwert (Stimmen für Tilda): $W = 70$\n\n$$p\\,\\% = \\frac{W}{G} = \\frac{70}{200} = \\frac{35}{100} = 35\\,\\%$$\n\nDurch 2 kürzen. 1 P $G$ und $W$, 1 P Prozentsatz."
         },
         {
-          "id": "V4-3b",
+          "id": "V3-3b",
           "label": "3b",
           "punkte": 2,
           "afb": "I",
           "loesung": "- Emil: 10 % von 200 sind 20, also sind 30 % genau $3 \\cdot 20 = 60$ Stimmen (1 P). Oder: $0{,}3 \\cdot 200 = 60$.\n- Smilla: $\\frac{30}{200} = \\frac{3}{20} = \\frac{15}{100} = 15\\,\\%$ (durch 10 kürzen, mit 5 erweitern) (1 P)."
         },
         {
-          "id": "V4-3c",
+          "id": "V3-3c",
           "label": "3c",
           "punkte": 2,
           "afb": "II",
-          "loesung": "Gesucht ist der Grundwert $G$, die ganze Klasse. Gegeben: $W = 12$ und $p\\,\\% = 40\\,\\%$.\n\n| | Prozent | Kinder | |\n|---|---|---|---|\n|  | 40 % | 12 |  |\n| $: 4$ | 10 % | 3 | $: 4$ |\n| $\\cdot 10$ | 100 % | 30 | $\\cdot 10$ |\n\nOder: $G = W : p\\,\\% = 12 : 0{,}4 = 120 : 4 = 30$\n\nIn der 7c sind **30 Kinder** (1 P Ansatz, 1 P Ergebnis). Probe: $0{,}4 \\cdot 30 = 12$ ✓\n\n*40 % von 12 gerechnet (4,8)?* Das Ganze muss größer sein als der Teil. → **N6** Aufgabe 3"
+          "loesung": "Gesucht ist der Grundwert $G$, die ganze Klasse. Gegeben: $W = 12$ und $p\\,\\% = 40\\,\\%$.\n\n| | Prozent | Kinder | |\n|---|---|---|---|\n|  | 40 % | 12 |  |\n| $: 4$ | 10 % | 3 | $: 4$ |\n| $\\cdot 10$ | 100 % | 30 | $\\cdot 10$ |\n\nOder: $G = W : p\\,\\% = 12 : 0{,}4 = 120 : 4 = 30$\n\nIn der 7c sind **30 Kinder** (1 P Ansatz, 1 P Ergebnis). Probe: $0{,}4 \\cdot 30 = 12$ ✓\n\n*40 % von 12 gerechnet (4,8)?* Das Ganze muss größer sein als der Teil. → **N4** Aufgabe 3"
         },
         {
-          "id": "V4-3d",
+          "id": "V3-3d",
           "label": "3d",
           "punkte": 2,
           "afb": "III",
           "loesung": "Smilla und Jonte haben zusammen $100\\,\\% - 35\\,\\% - 30\\,\\% = 35\\,\\%$, das sind $200 - 70 - 60 = 70$ Stimmen. Diese Kinder entscheiden sich neu (1 P).\n\nWählen sie alle Emil, hat er $60 + 70 = 130$ Stimmen (65 %) und gewinnt. Jules Aussage ist **falsch**: Tilda gewinnt nur mit mehr als der Hälfte, also mit mindestens 101 Stimmen. Dafür braucht sie mindestens 31 der 70 neuen Stimmen (1 P)."
         },
         {
-          "id": "V4-4a",
+          "id": "V3-4a",
           "label": "4a",
           "punkte": 2,
           "afb": "I",
           "loesung": "10 % von 360 € sind 36 €, 5 % sind 18 €. Rabatt: $36 + 18 = 54$, also 54 € (1 P).\n\nNeuer Preis: $360 - 54 = 306$, also **306 €** (1 P). Oder: Man zahlt 85 %, und $0{,}85 \\cdot 360 = 306$."
         },
         {
-          "id": "V4-4b",
+          "id": "V3-4b",
           "label": "4b",
           "punkte": 2,
           "afb": "II",
-          "loesung": "Der alte Preis ist der Grundwert (100 %). 324 € sind $100\\,\\% - 10\\,\\% = 90\\,\\%$ davon (1 P).\n\n| | Prozent | Preis (in €) | |\n|---|---|---|---|\n|  | 90 % | 324 |  |\n| $: 9$ | 10 % | 36 | $: 9$ |\n| $\\cdot 10$ | 100 % | 360 | $\\cdot 10$ |\n\nVorher kostete die Gitarre **360 €** (1 P). Probe: 10 % von 360 € sind 36 €, und $360 - 36 = 324$ ✓\n\n*324 € + 10 % gerechnet (356,40 €)?* Die 10 % beziehen sich auf den alten Preis, nicht auf 324 €. → **N4** Aufgabe 2"
+          "loesung": "Der alte Preis ist der Grundwert (100 %). 324 € sind $100\\,\\% - 10\\,\\% = 90\\,\\%$ davon (1 P).\n\n| | Prozent | Preis (in €) | |\n|---|---|---|---|\n|  | 90 % | 324 |  |\n| $: 9$ | 10 % | 36 | $: 9$ |\n| $\\cdot 10$ | 100 % | 360 | $\\cdot 10$ |\n\nVorher kostete die Gitarre **360 €** (1 P). Probe: 10 % von 360 € sind 36 €, und $360 - 36 = 324$ ✓\n\n*324 € + 10 % gerechnet (356,40 €)?* Die 10 % beziehen sich auf den alten Preis, nicht auf 324 €. → **N2** Aufgabe 2"
         },
         {
-          "id": "V4-4c",
+          "id": "V3-4c",
           "label": "4c",
           "punkte": 2,
           "afb": "III",
           "loesung": "Zweiter Rabatt: 10 % von 324 € sind 32,40 €. Die Gitarre kostet $324 - 32{,}40 = 291{,}60$, also 291,60 € (1 P).\n\n20 % weniger als 360 € wären $360 - 72 = 288$, also 288 €. Ronjas Aussage ist **falsch**: Der zweite Rabatt bezieht sich auf den **kleineren Grundwert** 324 €, nicht auf 360 €. Insgesamt spart sie $360 - 291{,}60 = 68{,}40$, also 68,40 €. Das sind nur 19 % (1 P)."
         },
         {
-          "id": "V4-5a",
+          "id": "V3-5a",
           "label": "5a",
           "punkte": 1,
           "afb": "I",
           "loesung": "1 % von 2400 € sind 24 €. $48 : 24 = 2$, also beträgt der Zinssatz **2 %**.\n\nMit der Formel: $p\\,\\% = \\frac{Z}{K} = \\frac{48}{2400} = \\frac{2}{100} = 2\\,\\%$"
         },
         {
-          "id": "V4-5b",
+          "id": "V3-5b",
           "label": "5b",
           "punkte": 2,
           "afb": "II",
           "loesung": "Gesucht ist das Kapital $K$. Gegeben: $Z = 60$ € und $p\\,\\% = 2\\,\\%$.\n\n$K = Z : p\\,\\% = 60 : 0{,}02 = 6000 : 2 = 3000$, also 3000 € (1 P). Mit dem Dreisatz: 2 % → 60 €, 1 % → 30 €, 100 % → 3000 €.\n\nEs fehlen $3000 - 2400 = 600$, also **600 €** (1 P)."
         },
         {
-          "id": "V4-5c",
+          "id": "V3-5c",
           "label": "5c",
           "punkte": 2,
           "afb": "II",
-          "loesung": "Zinsen vorher: 48 € (2 %). Zinsen jetzt: 3 % von 2400 € sind $3 \\cdot 24 = 72$, also 72 €. Der Verein bekommt 24 € mehr (1 P).\n\nBezogen auf die alten Zinsen sind das $\\frac{24}{48} = \\frac{1}{2} = 50\\,\\%$ mehr – nicht 1 %. Die Aussage ist **falsch**: Der Zinssatz steigt zwar um 1 von 2 auf 3, aber diese 1 % beziehen sich auf das Kapital von 2400 €, nicht auf die bisherigen Zinsen (1 P). → **N5**"
+          "loesung": "Zinsen vorher: 48 € (2 %). Zinsen jetzt: 3 % von 2400 € sind $3 \\cdot 24 = 72$, also 72 €. Der Verein bekommt 24 € mehr (1 P).\n\nBezogen auf die alten Zinsen sind das $\\frac{24}{48} = \\frac{1}{2} = 50\\,\\%$ mehr – nicht 1 %. Die Aussage ist **falsch**: Der Zinssatz steigt zwar um 1 von 2 auf 3, aber diese 1 % beziehen sich auf das Kapital von 2400 €, nicht auf die bisherigen Zinsen (1 P). → **N3**"
         }
       ]
     }

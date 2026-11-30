@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 70" width="160" height="70"
-     role="img" aria-label="Drei Becher verschiedener Größe">
+     role="img" aria-label="Speicherkarte zu einem Viertel belegt">
   <style>
     .akzent { fill: none; stroke: #B61E33; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
     .marke  { fill: #B61E33; }
@@ -17,8 +17,8 @@
       .text   { fill: #9aa1a9; }
     }
   </style>
-  <path class="grau" d="M24 30 l4 32 h16 l4 -32 Z"/>
-  <path class="akzent" d="M64 22 l5 40 h20 l5 -40 Z"/>
-  <path class="grau" d="M110 14 l6 48 h24 l6 -48 Z"/>
-  <path class="hilfs" d="M128 14 v-8"/>
+  <path class="grau" d="M40 8 h56 l12 12 v42 h-68 Z"/>
+  <rect class="fuell" x="46" y="44" width="56" height="12"/>
+  <text class="text" x="58" y="34">25 %</text>
+  <text class="text" x="118" y="50">GB</text>
 </svg>

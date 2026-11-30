@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 70" width="160" height="70"
-     role="img" aria-label="Klassenarbeitsblatt mit Uhr">
+     role="img" aria-label="Drei Becher verschiedener Größe">
   <style>
     .akzent { fill: none; stroke: #B61E33; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
     .marke  { fill: #B61E33; }
@@ -17,9 +17,8 @@
       .text   { fill: #9aa1a9; }
     }
   </style>
-  <rect class="fuell" x="40" y="8" width="44" height="56"/>
-  <rect class="grau" x="40" y="8" width="44" height="56"/>
-  <path class="grau" d="M48 20 H76 M48 30 H76 M48 40 H70 M48 50 H74"/>
-  <circle class="akzent" cx="114" cy="38" r="18"/>
-  <path class="akzent" d="M114 38 V26 M114 38 L123 43"/>
+  <path class="grau" d="M24 30 l4 32 h16 l4 -32 Z"/>
+  <path class="akzent" d="M64 22 l5 40 h20 l5 -40 Z"/>
+  <path class="grau" d="M110 14 l6 48 h24 l6 -48 Z"/>
+  <path class="hilfs" d="M128 14 v-8"/>
 </svg>

@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "titel": "Zuordnungen",
+  "titel": "Proportionale und antiproportionale Funktionen",
   "fach": "mathe",
   "anrede": "du",
-  "hinweis": "Alle Stationen sind wichtig für die Klassenarbeit. Bist du bei Kommazahlen, im Koordinatensystem oder bei Größen aus Klasse 5 und 6 unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt Zahlen, Koordinaten, Größen und Rechtecke auf. Die **neuen Themen** beginnen mit N1 und folgen dem Lernweg bis N8. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N1 (Diagramme und Graphen), V2 nach N2 (Formeln), V3 nach N3 bis N8 (proportionale Zuordnungen). Ohne Taschenrechner – nur in N7 und N8 darfst du ihn benutzen. Geodreieck bereitlegen; dein Regelheft darfst du benutzen. Ganz zum Schluss kannst du mit V4 (Probearbeit, 60 Minuten) wie in der Klassenarbeit üben – dort ohne Regelheft.",
+  "hinweis": "Alle Stationen sind wichtig für die Klassenarbeit. Bist du bei Kommazahlen, im Koordinatensystem oder bei Größen aus Klasse 5 und 6 unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt Zahlen, Koordinaten, Größen und Rechtecke auf. Die **neuen Themen** beginnen mit N1 und folgen dem Lernweg bis N12. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N1 (Diagramme und Graphen), V2 nach N2 (Funktionsgleichungen), V3 nach N3 bis N8 (proportionale Funktionen), V4 nach N9 bis N12 (antiproportionale Funktionen und Dreisatz). Ganz zum Schluss kannst du mit V5 (Probearbeit, 60 Minuten) wie in der Klassenarbeit üben – dort ohne Regelheft. Ohne Taschenrechner – nur in N7 und N8 darfst du ihn benutzen. Geodreieck bereitlegen; dein Regelheft darfst du benutzen.",
   "checkliste": [
     {
       "id": "g1",
@@ -39,27 +39,43 @@
     },
     {
       "id": "c5",
-      "text": "Mit einer Formel eine Wertetabelle anlegen und den Graphen zeichnen"
+      "text": "Mit einer Funktionsgleichung eine Wertetabelle anlegen und den Graphen zeichnen"
     },
     {
       "id": "c6",
-      "text": "Eine Sachsituation mit einer Formel beschreiben und die Zahlen in der Formel erklären"
+      "text": "Eine Sachsituation mit einer Funktionsgleichung beschreiben und die Zahlen darin erklären"
     },
     {
       "id": "c7",
-      "text": "Prüfen und begründen, ob eine Zuordnung proportional ist (Vervielfachen, Quotient, Ursprungsgerade)"
+      "text": "Prüfen und begründen, ob eine Funktion proportional ist (Vervielfachen, Quotientengleichheit, Ursprungsgerade)"
     },
     {
       "id": "c8",
-      "text": "Den Proportionalitätsfaktor $q$ bestimmen, die Formel $y = q \\cdot x$ angeben und $q$ im Sachzusammenhang erklären"
+      "text": "Den Proportionalitätsfaktor $q$ bestimmen, die Funktionsgleichung $y = q \\cdot x$ angeben und $q$ im Sachzusammenhang erklären"
     },
     {
       "id": "c9",
-      "text": "Fehlende Werte proportionaler Zuordnungen berechnen und Sachaufgaben lösen"
+      "text": "Fehlende Werte proportionaler Funktionen berechnen und Sachaufgaben lösen"
     },
     {
       "id": "c10",
-      "text": "Beurteilen, ob eine proportionale Zuordnung eine echte Situation gut beschreibt"
+      "text": "Beurteilen, ob eine proportionale Funktion eine echte Situation gut beschreibt"
+    },
+    {
+      "id": "c11",
+      "text": "Prüfen und begründen, ob eine Funktion antiproportional sein kann (Vervielfachen, Produktgleichheit)"
+    },
+    {
+      "id": "c12",
+      "text": "Die Antiproportionalitätskonstante $p$ bestimmen, die Funktionsgleichung $y = p : x$ angeben, $p$ im Sachzusammenhang beschreiben und den Graphen (Hyperbel) zeichnen"
+    },
+    {
+      "id": "c13",
+      "text": "Fehlende Werte mit dem Dreisatz berechnen – bei proportionalen und bei antiproportionalen Funktionen"
+    },
+    {
+      "id": "c14",
+      "text": "Entscheiden, ob ein Dreisatz in einer Sachsituation sinnvoll ist, und beurteilen, ob das Ergebnis realistisch ist"
     }
   ],
   "phasen": [
@@ -89,7 +105,7 @@
     },
     {
       "id": "p2",
-      "name": "Formeln (Funktionsterme)",
+      "name": "Funktionsgleichungen",
       "untertitel": "Tabelle, Graph, Sachsituation",
       "farbe": "orange",
       "checkliste": [
@@ -99,14 +115,26 @@
     },
     {
       "id": "p3",
-      "name": "Proportionale Zuordnungen",
-      "untertitel": "Prüfen, Faktor, Formel, Sachaufgaben",
+      "name": "Proportionale Funktionen",
+      "untertitel": "Prüfen, Faktor, Funktionsgleichung, Sachaufgaben",
       "farbe": "gruen",
       "checkliste": [
         "c7",
         "c8",
         "c9",
         "c10"
+      ]
+    },
+    {
+      "id": "p4",
+      "name": "Antiproportionale Funktionen und Dreisatz",
+      "untertitel": "Prüfen, Konstante, Hyperbel, Dreisatz",
+      "farbe": "rot",
+      "checkliste": [
+        "c11",
+        "c12",
+        "c13",
+        "c14"
       ]
     }
   ],
@@ -196,6 +224,13 @@
           "loesung": "15 min sind eine Viertelstunde ($\\frac{1}{4}$ h). $16 : 4 = 4$, also **4 km**.\n\nÜben: **G2** Aufgabe 4."
         },
         {
+          "id": "G1-4c",
+          "label": "4c",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "$2 : 0{,}4 = 20 : 4 = 5$, also **5 Runden** (beide Zahlen mit 10 multiplizieren, das Ergebnis bleibt gleich). Probe: $5 \\cdot 0{,}4 = 2$ ✓\n\nAuch richtig: 0,4 h sind 24 min, und $120 : 24 = 5$.\n\n*0,5 Runden gerechnet?* Eine Runde dauert weniger als eine Stunde, also schafft er mehr als 2 Runden. Üben: **G2** Aufgabe 7."
+        },
+        {
           "id": "G1-5a",
           "label": "5a",
           "punkte": 2,
@@ -226,7 +261,7 @@
         "g5"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Hier übst du die Grundlagen aus Klasse 5 und 6. Wähle die Aufgaben, die zu deinen Lücken passen: 1 und 2 Koordinaten, 3 Größen umwandeln, 4 mit Größen rechnen, 5 Kommazahlen und Brüche, 6 Rechtecke.",
+      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Hier übst du die Grundlagen aus Klasse 5 und 6. Wähle die Aufgaben, die zu deinen Lücken passen: 1 und 2 Koordinaten, 3 Größen umwandeln, 4 mit Größen rechnen, 5 Kommazahlen und Brüche, 6 Rechtecke, 7 durch Kommazahlen teilen.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Startklar.pdf",
       "aufgaben": [
@@ -272,6 +307,13 @@
           "punkte": 2,
           "afb": "II",
           "loesung": "Erst in dieselbe Einheit umwandeln: 0,9 m = 90 cm.\n\n- Umfang: $2 \\cdot 60 + 2 \\cdot 90 = 120 + 180 = 300$, also **300 cm** (1 P)\n- Flächeninhalt: $60 \\cdot 90 = 5400$, also **5400 cm²** (1 P)"
+        },
+        {
+          "id": "G2-7",
+          "label": "7",
+          "punkte": 2,
+          "afb": "I",
+          "loesung": "Trick: Beide Zahlen mit 10 (oder 100) multiplizieren, bis man durch eine ganze Zahl teilt. Das Ergebnis bleibt gleich.\n\n- $4{,}8 : 0{,}6 = 48 : 6 = 8$\n- $9 : 0{,}3 = 90 : 3 = 30$\n- $1{,}5 : 0{,}25 = 150 : 25 = 6$\n- $0{,}72 : 0{,}8 = 7{,}2 : 8 = 0{,}9$\n\nProbe durch Multiplizieren, z. B. $6 \\cdot 0{,}25 = 1{,}5$ ✓ Je Ergebnis 0,5 P."
         }
       ]
     },
@@ -333,7 +375,7 @@
           "label": "3",
           "punkte": 3,
           "afb": "II",
-          "loesung": "- A → Graph **4**\n- B → Graph **3**\n- C → Graph **1**\n\nGraph 2 bleibt übrig.\n\nMögliche Begründungen (eine genügt):\n\n- A: Der Wasserstand steigt beim Einlassen gleichmäßig. Beim Einsteigen steigt er kurz steil an, beim Aussteigen fällt er wieder. Am Ende läuft das Wasser ab, der Wasserstand fällt auf 0.\n- B: Die Höhe steigt und fällt immer wieder – zwei Runden, zwei Berge.\n- C: An der Ampel ist die Geschwindigkeit 0 – nur Graph 1 liegt in der Mitte ein Stück auf der x-Achse.\n\nPunkte: alle drei Zuordnungen richtig 2 P (zwei richtig: 1 P), Begründung 1 P."
+          "loesung": "- A → Graph **4**\n- B → Graph **3**\n- C → Graph **1**\n\nGraph 2 bleibt übrig.\n\nMögliche Begründungen (eine genügt):\n\n- A: Der Wasserstand steigt beim Einlassen gleichmäßig. Beim Einsteigen steigt er kurz steil an, beim Aussteigen fällt er wieder. Am Ende läuft das Wasser ab, der Wasserstand fällt auf 0.\n- B: Die Höhe steigt und fällt immer wieder – zwei Runden, zwei Berge.\n- C: An der Ampel ist die Geschwindigkeit 0 – nur Graph 1 liegt in der Mitte ein Stück auf der x-Achse.\n\nPunkte: alle drei Situationen richtig 2 P (zwei richtig: 1 P), Begründung 1 P."
         },
         {
           "id": "N1-4",
@@ -347,7 +389,7 @@
     },
     {
       "id": "N2",
-      "titel": "Formel, Tabelle, Graph",
+      "titel": "Funktionsgleichung, Tabelle, Graph",
       "typ": "wahl",
       "sozialform": "einzel",
       "dauer_min": 20,
@@ -359,7 +401,7 @@
       "kategorie": "neu",
       "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Tabellen und Graphen in deine Notizen.",
       "bild": "img/st_N2.svg",
-      "pdf": "pdf/N2_Formel_Tabelle_Graph.pdf",
+      "pdf": "pdf/N2_Funktionsgleichung_Tabelle_Graph.pdf",
       "aufgaben": [
         {
           "id": "N2-1a",
@@ -373,7 +415,7 @@
           "label": "1b",
           "punkte": 2,
           "afb": "I",
-          "loesung": "Die Wertepaare aus a) eintragen und mit dem Lineal verbinden. Graph (1) steigt, Graph (2) fällt. Beide schneiden sich im Punkt $(3 \\mid 8)$ – dort liefern beide Formeln denselben Wert.",
+          "loesung": "Die Wertepaare aus a) eintragen und mit dem Lineal verbinden. Graph (1) steigt, Graph (2) fällt. Beide schneiden sich im Punkt $(3 \\mid 8)$ – dort liefern beide Funktionsgleichungen denselben Wert.",
           "loesung_bild": "img/N2-1b.png"
         },
         {
@@ -381,7 +423,7 @@
           "label": "2",
           "punkte": 3,
           "afb": "I",
-          "loesung": "Am besten zwei Werte einsetzen und vergleichen:\n\n- Formel (1) $y = x + 4$ ergibt bei $x = 0$ den Wert 4, bei $x = 4$ den Wert 8 → **Tabelle C**\n- Formel (2) $y = x : 2$ ergibt bei $x = 1$ den Wert 0,5, bei $x = 4$ den Wert 2 → **Tabelle D**\n- Formel (3) $y = 8 - x$ ergibt bei $x = 0$ den Wert 8, bei $x = 4$ den Wert 4 → **Tabelle A**\n\nTabelle B bleibt übrig (sie gehört zu $y = 2 \\cdot x$).\n\n*A und C verwechselt?* Beide haben die Werte 4 bis 8 – aber in umgekehrter Reihenfolge. Immer prüfen, welcher y-Wert zu $x = 0$ gehört."
+          "loesung": "Am besten zwei Werte einsetzen und vergleichen:\n\n- Funktionsgleichung (1) $y = x + 4$ ergibt bei $x = 0$ den Wert 4, bei $x = 4$ den Wert 8 → **Tabelle C**\n- Funktionsgleichung (2) $y = x : 2$ ergibt bei $x = 1$ den Wert 0,5, bei $x = 4$ den Wert 2 → **Tabelle D**\n- Funktionsgleichung (3) $y = 8 - x$ ergibt bei $x = 0$ den Wert 8, bei $x = 4$ den Wert 4 → **Tabelle A**\n\nTabelle B bleibt übrig (sie gehört zu $y = 2 \\cdot x$).\n\n*A und C verwechselt?* Beide haben die Werte 4 bis 8 – aber in umgekehrter Reihenfolge. Immer prüfen, welcher y-Wert zu $x = 0$ gehört."
         },
         {
           "id": "N2-3a",
@@ -409,13 +451,13 @@
           "label": "4",
           "punkte": 2,
           "afb": "II",
-          "loesung": "- Zur Zahl 2,5: $x$ ist die Anzahl der Essen. Ein halbes Essen kann man nicht kaufen – es kommen nur ganze Zahlen in Frage.\n- Zur Zahl 12: 12 Essen kosten $12 \\cdot 3 = 36$ €, auf der Karte sind aber nur 30 €. Nach 10 Essen ist die Karte leer ($30 - 3 \\cdot 10 = 0$). Die Formel würde für 12 sogar $-6$ € ergeben – ein solches Guthaben gibt es nicht.\n\nSinnvoll sind nur die ganzen Zahlen von 0 bis 10."
+          "loesung": "- Zur Zahl 2,5: $x$ ist die Anzahl der Essen. Ein halbes Essen kann man nicht kaufen – es kommen nur ganze Zahlen in Frage.\n- Zur Zahl 12: 12 Essen kosten $12 \\cdot 3 = 36$ €, auf der Karte sind aber nur 30 €. Nach 10 Essen ist die Karte leer ($30 - 3 \\cdot 10 = 0$). Die Funktionsgleichung würde für 12 sogar $-6$ € ergeben – ein solches Guthaben gibt es nicht.\n\nSinnvoll sind nur die ganzen Zahlen von 0 bis 10."
         }
       ]
     },
     {
       "id": "N3",
-      "titel": "Proportionale Zuordnungen",
+      "titel": "Proportionale Funktionen",
       "typ": "wahl",
       "sozialform": "einzel",
       "dauer_min": 30,
@@ -426,30 +468,30 @@
         "c9"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 30 Minuten, ohne Taschenrechner. Schreibe bei jeder Begründung den Quotienten oder das Gegenbeispiel auf. Proportionale Zuordnungen heißen auch proportionale Funktionen.",
+      "hinweis": "Einzelarbeit, 30 Minuten, ohne Taschenrechner. Schreibe bei jeder Begründung den Quotienten oder das Gegenbeispiel auf.",
       "bild": "img/st_N3.svg",
-      "pdf": "pdf/N3_Proportionale_Zuordnungen.pdf",
+      "pdf": "pdf/N3_Proportionale_Funktionen.pdf",
       "aufgaben": [
         {
           "id": "N3-1a",
           "label": "1a",
           "punkte": 2,
           "afb": "I",
-          "loesung": "Quotienten $\\frac{y}{x}$ berechnen: $\\frac{4}{1} = 4$, $\\frac{8}{2} = 4$, $\\frac{16}{4} = 4$, $\\frac{20}{5} = 4$, $\\frac{40}{10} = 4$.\n\nDie Zuordnung **kann proportional sein**, denn sie ist quotientengleich: Der Quotient ist für alle Wertepaare gleich 4. Also $q = 4$ und $y = 4 \\cdot x$."
+          "loesung": "Quotienten $\\frac{y}{x}$ berechnen: $\\frac{4}{1} = 4$, $\\frac{8}{2} = 4$, $\\frac{16}{4} = 4$, $\\frac{20}{5} = 4$, $\\frac{40}{10} = 4$.\n\nDie Funktion **kann proportional sein**, denn sie ist quotientengleich: Der Quotient ist für alle Wertepaare gleich 4. Also $q = 4$ und $y = 4 \\cdot x$."
         },
         {
           "id": "N3-1b",
           "label": "1b",
           "punkte": 2,
           "afb": "II",
-          "loesung": "$\\frac{3}{1} = 3$, aber $\\frac{5}{2} = 2{,}5$. Die Quotienten sind verschieden.\n\nDie Zuordnung **kann nicht proportional sein**. Ein Gegenbeispiel reicht.\n\nAnders gesehen: Zum Doppelten von $x = 1$ gehört nicht das Doppelte von 3, sondern 5.\n\n*Gedacht: „y wird größer, wenn x größer wird – also proportional“?* Das reicht nicht. → **N6** Aufgabe 1"
+          "loesung": "$\\frac{3}{1} = 3$, aber $\\frac{5}{2} = 2{,}5$. Die Quotienten sind verschieden.\n\nDie Funktion **kann nicht proportional sein**. Ein Gegenbeispiel reicht.\n\nAnders gesehen: Zum Doppelten von $x = 1$ gehört nicht das Doppelte von 3, sondern 5.\n\n*Gedacht: „y wird größer, wenn x größer wird – also proportional“?* Das reicht nicht. → **N6** Aufgabe 1"
         },
         {
           "id": "N3-1c",
           "label": "1c",
           "punkte": 2,
           "afb": "II",
-          "loesung": "$\\frac{1{,}5}{1} = 1{,}5$, $\\frac{3}{2} = 1{,}5$, $\\frac{6}{4} = 1{,}5$, aber $\\frac{7}{5} = 1{,}4$.\n\nDie Zuordnung **kann nicht proportional sein**: Bei $x = 5$ müsste $y = 7{,}5$ stehen. Ein einziges Wertepaar, das nicht passt, genügt.\n\n*Nur die ersten Paare geprüft?* Man muss **alle** Wertepaare prüfen. → **N5** (Tandem)"
+          "loesung": "$\\frac{1{,}5}{1} = 1{,}5$, $\\frac{3}{2} = 1{,}5$, $\\frac{6}{4} = 1{,}5$, aber $\\frac{7}{5} = 1{,}4$.\n\nDie Funktion **kann nicht proportional sein**: Bei $x = 5$ müsste $y = 7{,}5$ stehen. Ein einziges Wertepaar, das nicht passt, genügt.\n\n*Nur die ersten Paare geprüft?* Man muss **alle** Wertepaare prüfen. → **N5** (Tandem)"
         },
         {
           "id": "N3-2a",
@@ -484,7 +526,7 @@
           "label": "3b",
           "punkte": 2,
           "afb": "II",
-          "loesung": "Markierter Punkt $(4 \\mid 60)$: $q = \\frac{60}{4} = 15$. Pro Sekunde werden 15 MB geladen.\n\nFormel: $d = 15 \\cdot t$ (auch richtig: $y = 15 \\cdot x$)"
+          "loesung": "Markierter Punkt $(4 \\mid 60)$: $q = \\frac{60}{4} = 15$. Pro Sekunde werden 15 MB geladen.\n\nFunktionsgleichung: $d = 15 \\cdot t$ (auch richtig: $y = 15 \\cdot x$)"
         },
         {
           "id": "N3-3c",
@@ -498,7 +540,7 @@
           "label": "4",
           "punkte": 2,
           "afb": "III",
-          "loesung": "Die beiden Quotienten sind gleich: $\\frac{3}{2} = 1{,}5$ und $\\frac{9}{6} = 1{,}5$. Die Zuordnung **kann** also proportional sein (1 P).\n\nSicher ist das aber nicht: Zwei Wertepaare reichen nicht. Vielleicht kosten 10 Packs im Angebot nur 12 €. Proportional ist die Zuordnung nur, wenn **jedes** Pack gleich viel kostet, also 1,50 € (1 P).\n\nToms Aussage ist also zu schnell. Ein Gegenbeispiel würde dagegen schon reichen, um zu zeigen, dass sie **nicht** proportional ist."
+          "loesung": "Die beiden Quotienten sind gleich: $\\frac{3}{2} = 1{,}5$ und $\\frac{9}{6} = 1{,}5$. Die Funktion **kann** also proportional sein (1 P).\n\nSicher ist das aber nicht: Zwei Wertepaare reichen nicht. Vielleicht kosten 10 Packs im Angebot nur 12 €. Proportional ist die Funktion nur, wenn **jedes** Pack gleich viel kostet, also 1,50 € (1 P).\n\nToms Aussage ist also zu schnell. Ein Gegenbeispiel würde dagegen schon reichen, um zu zeigen, dass sie **nicht** proportional ist."
         }
       ]
     },
@@ -516,7 +558,7 @@
         "c6"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Zu jeder Zuordnung ergänzt du die fehlenden Darstellungen.",
+      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Zu jeder Funktion ergänzt du die fehlenden Darstellungen.",
       "bild": "img/st_N4.svg",
       "pdf": "pdf/N4_Darstellungen_wechseln.pdf",
       "aufgaben": [
@@ -525,7 +567,7 @@
           "label": "1a",
           "punkte": 2,
           "afb": "I",
-          "loesung": "| Becher | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|\n| Preis (in €) | 4 | 8 | 12 | 16 |\n\nFormel: $y = 4 \\cdot x$"
+          "loesung": "| Becher | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|\n| Preis (in €) | 4 | 8 | 12 | 16 |\n\nFunktionsgleichung: $y = 4 \\cdot x$"
         },
         {
           "id": "N4-1b",
@@ -540,7 +582,7 @@
           "label": "2",
           "punkte": 2,
           "afb": "II",
-          "loesung": "Wenn $x$ um 1 größer wird, kommen bei $y$ immer 3 dazu: also $3 \\cdot x$.\n\nBei $x = 0$ ist $y$ schon 2: Dieser Startwert wird addiert (wie die Schuhe in der Kletterhalle, N2).\n\nFormel: $y = 3 \\cdot x + 2$. Probe mit $x = 3$ ergibt $3 \\cdot 3 + 2 = 11$ ✓\n\nDer Graph ist eine Gerade durch $(0 \\mid 2)$ und $(3 \\mid 11)$ – keine Ursprungsgerade.",
+          "loesung": "Wenn $x$ um 1 größer wird, kommen bei $y$ immer 3 dazu: also $3 \\cdot x$.\n\nBei $x = 0$ ist $y$ schon 2: Dieser Startwert wird addiert (wie die Schuhe in der Kletterhalle, N2).\n\nFunktionsgleichung: $y = 3 \\cdot x + 2$. Probe mit $x = 3$ ergibt $3 \\cdot 3 + 2 = 11$ ✓\n\nDer Graph ist eine Gerade durch $(0 \\mid 2)$ und $(3 \\mid 11)$ – keine Ursprungsgerade.",
           "loesung_bild": "img/N4-2.png"
         },
         {
@@ -548,7 +590,7 @@
           "label": "3",
           "punkte": 2,
           "afb": "II",
-          "loesung": "Ablesen: $(2 \\mid 5)$, also $q = \\frac{5}{2} = 2{,}5$.\n\n| $x$ | 0 | 2 | 4 | 6 |\n|---|---|---|---|---|\n| $y$ | 0 | 5 | 10 | 15 |\n\nFormel: $y = 2{,}5 \\cdot x$"
+          "loesung": "Ablesen: $(2 \\mid 5)$, also $q = \\frac{5}{2} = 2{,}5$.\n\n| $x$ | 0 | 2 | 4 | 6 |\n|---|---|---|---|---|\n| $y$ | 0 | 5 | 10 | 15 |\n\nFunktionsgleichung: $y = 2{,}5 \\cdot x$"
         },
         {
           "id": "N4-4",
@@ -569,7 +611,7 @@
           "label": "6",
           "punkte": 2,
           "afb": "III",
-          "loesung": "Hier: $q = \\frac{6}{2} = 3$ und $3 \\cdot 5 = 15$ ✓ (1 P)\n\nAllgemein: Bei einer proportionalen Zuordnung ist jeder y-Wert das $q$-Fache seines x-Werts. Zu 2 gehört $q \\cdot 2$, zu 3 gehört $q \\cdot 3$. Zusammen sind das $q \\cdot 2 + q \\cdot 3 = q \\cdot 5$ – genau der y-Wert zu $2 + 3 = 5$. Das klappt mit allen Zahlen: Ob man erst die x-Werte addiert und dann mit $q$ multipliziert oder erst multipliziert und dann addiert, ergibt dasselbe (Distributivgesetz) (1 P)."
+          "loesung": "Hier: $q = \\frac{6}{2} = 3$ und $3 \\cdot 5 = 15$ ✓ (1 P)\n\nAllgemein: Bei einer proportionalen Funktion ist jeder y-Wert das $q$-Fache seines x-Werts. Zu 2 gehört $q \\cdot 2$, zu 3 gehört $q \\cdot 3$. Zusammen sind das $q \\cdot 2 + q \\cdot 3 = q \\cdot 5$ – genau der y-Wert zu $2 + 3 = 5$. Das klappt mit allen Zahlen: Ob man erst die x-Werte addiert und dann mit $q$ multipliziert oder erst multipliziert und dann addiert, ergibt dasselbe (Distributivgesetz) (1 P)."
         }
       ]
     },
@@ -595,9 +637,9 @@
           "partner": "A",
           "punkte": 2,
           "afb": "I",
-          "aufgabe": "Die Zuordnung *Anzahl der Hefte → Preis (in €)* ist proportional. 3 Hefte kosten 6 €. Bestimme $q$ und gib die Formel an.",
+          "aufgabe": "Die Funktion *Anzahl der Hefte → Preis (in €)* ist proportional. 3 Hefte kosten 6 €. Bestimme $q$ und gib die Funktionsgleichung an.",
           "tipp": "Wie viel kostet **ein** Heft?",
-          "loesung": "$q = \\frac{6}{3} = 2$, ein Heft kostet 2 €.\n\nFormel: $y = 2 \\cdot x$"
+          "loesung": "$q = \\frac{6}{3} = 2$, ein Heft kostet 2 €.\n\nFunktionsgleichung: $y = 2 \\cdot x$"
         },
         {
           "id": "N5-2",
@@ -605,9 +647,9 @@
           "partner": "B",
           "punkte": 2,
           "afb": "I",
-          "aufgabe": "Die Zuordnung *Anzahl der Brezeln → Preis (in €)* ist proportional. 4 Brezeln kosten 2 €. Bestimme $q$ und gib die Formel an.",
+          "aufgabe": "Die Funktion *Anzahl der Brezeln → Preis (in €)* ist proportional. 4 Brezeln kosten 2 €. Bestimme $q$ und gib die Funktionsgleichung an.",
           "tipp": "Wie viel kostet **eine** Brezel? Denke an 200 ct : 4.",
-          "loesung": "$q = \\frac{2}{4} = 0{,}5$, eine Brezel kostet 0,50 € (50 ct).\n\nFormel: $y = 0{,}5 \\cdot x$"
+          "loesung": "$q = \\frac{2}{4} = 0{,}5$, eine Brezel kostet 0,50 € (50 ct).\n\nFunktionsgleichung: $y = 0{,}5 \\cdot x$"
         },
         {
           "id": "N5-3",
@@ -615,9 +657,9 @@
           "partner": "A",
           "punkte": 2,
           "afb": "I",
-          "aufgabe": "Eine proportionale Zuordnung enthält die Wertepaare $(2 \\mid 5)$ und $(6 \\mid 15)$. Gib die Formel an.",
+          "aufgabe": "Eine proportionale Funktion enthält die Wertepaare $(2 \\mid 5)$ und $(6 \\mid 15)$. Gib die Funktionsgleichung an.",
           "tipp": "Teile den y-Wert durch den x-Wert.",
-          "loesung": "$q = \\frac{5}{2} = 2{,}5$ (Kontrolle: $\\frac{15}{6} = 2{,}5$)\n\nFormel: $y = 2{,}5 \\cdot x$"
+          "loesung": "$q = \\frac{5}{2} = 2{,}5$ (Kontrolle: $\\frac{15}{6} = 2{,}5$)\n\nFunktionsgleichung: $y = 2{,}5 \\cdot x$"
         },
         {
           "id": "N5-4",
@@ -625,9 +667,9 @@
           "partner": "B",
           "punkte": 2,
           "afb": "I",
-          "aufgabe": "Eine proportionale Zuordnung enthält die Wertepaare $(4 \\mid 6)$ und $(8 \\mid 12)$. Gib die Formel an.",
+          "aufgabe": "Eine proportionale Funktion enthält die Wertepaare $(4 \\mid 6)$ und $(8 \\mid 12)$. Gib die Funktionsgleichung an.",
           "tipp": "Teile den y-Wert durch den x-Wert.",
-          "loesung": "$q = \\frac{6}{4} = 1{,}5$ (Kontrolle: $\\frac{12}{8} = 1{,}5$)\n\nFormel: $y = 1{,}5 \\cdot x$"
+          "loesung": "$q = \\frac{6}{4} = 1{,}5$ (Kontrolle: $\\frac{12}{8} = 1{,}5$)\n\nFunktionsgleichung: $y = 1{,}5 \\cdot x$"
         },
         {
           "id": "N5-5",
@@ -635,7 +677,7 @@
           "partner": "A",
           "punkte": 2,
           "afb": "II",
-          "aufgabe": "Die Zuordnung *Anzahl der Pizzen → Preis (in €)* ist proportional. 3 Pizzen kosten 21 €. Berechne den Preis für 5 Pizzen.",
+          "aufgabe": "Die Funktion *Anzahl der Pizzen → Preis (in €)* ist proportional. 3 Pizzen kosten 21 €. Berechne den Preis für 5 Pizzen.",
           "tipp": "Erst den Preis für eine Pizza, dann mal 5.",
           "loesung": "Eine Pizza: $21 : 3 = 7$, also 7 €.\n\n5 Pizzen: $5 \\cdot 7 = 35$, also **35 €**."
         },
@@ -645,7 +687,7 @@
           "partner": "B",
           "punkte": 2,
           "afb": "II",
-          "aufgabe": "Die Zuordnung *Anzahl der Busfahrten → Preis (in €)* ist proportional. 4 Fahrten kosten 12 €. Berechne den Preis für 6 Fahrten.",
+          "aufgabe": "Die Funktion *Anzahl der Busfahrten → Preis (in €)* ist proportional. 4 Fahrten kosten 12 €. Berechne den Preis für 6 Fahrten.",
           "tipp": "Erst den Preis für eine Fahrt, dann mal 6.",
           "loesung": "Eine Fahrt: $12 : 4 = 3$, also 3 €.\n\n6 Fahrten: $6 \\cdot 3 = 18$, also **18 €**."
         },
@@ -655,7 +697,7 @@
           "partner": "A",
           "punkte": 2,
           "afb": "II",
-          "aufgabe": "Kann die Zuordnung proportional sein? $x$: 2, 4, 6 und $y$: 7, 14, 20. Begründe.",
+          "aufgabe": "Kann die Funktion proportional sein? $x$: 2, 4, 6 und $y$: 7, 14, 20. Begründe.",
           "tipp": "Vergleiche $x = 2$ und $x = 6$: Was müsste zum Dreifachen gehören?",
           "loesung": "**Kann nicht proportional sein.** $\\frac{7}{2} = 3{,}5$ und $\\frac{14}{4} = 3{,}5$, aber zum Dreifachen von 2 müsste das Dreifache von 7 gehören, also 21 – in der Tabelle steht 20."
         },
@@ -665,9 +707,9 @@
           "partner": "B",
           "punkte": 2,
           "afb": "II",
-          "aufgabe": "Kann die Zuordnung proportional sein? $x$: 3, 6, 9 und $y$: 12, 24, 36. Begründe.",
+          "aufgabe": "Kann die Funktion proportional sein? $x$: 3, 6, 9 und $y$: 12, 24, 36. Begründe.",
           "tipp": "Berechne für alle drei Wertepaare $y : x$.",
-          "loesung": "**Kann proportional sein.** $\\frac{12}{3} = \\frac{24}{6} = \\frac{36}{9} = 4$ – die Zuordnung ist quotientengleich mit $q = 4$, also $y = 4 \\cdot x$."
+          "loesung": "**Kann proportional sein.** $\\frac{12}{3} = \\frac{24}{6} = \\frac{36}{9} = 4$ – die Funktion ist quotientengleich mit $q = 4$, also $y = 4 \\cdot x$."
         }
       ]
     },
@@ -694,7 +736,7 @@
           "label": "1",
           "punkte": 2,
           "afb": "II",
-          "loesung": "Fehler: „$y$ wird größer, wenn $x$ größer wird“ reicht nicht. Bei proportionalen Zuordnungen gehört zum **Doppelten** von $x$ das **Doppelte** von $y$.\n\nGegenbeispiel: $x = 1 \\to y = 6$, aber $x = 2 \\to y = 7$ (nicht 12). Die Quotienten $\\frac{6}{1} = 6$ und $\\frac{7}{2} = 3{,}5$ sind verschieden."
+          "loesung": "Fehler: „$y$ wird größer, wenn $x$ größer wird“ reicht nicht. Bei proportionalen Funktionen gehört zum **Doppelten** von $x$ das **Doppelte** von $y$.\n\nGegenbeispiel: $x = 1 \\to y = 6$, aber $x = 2 \\to y = 7$ (nicht 12). Die Quotienten $\\frac{6}{1} = 6$ und $\\frac{7}{2} = 3{,}5$ sind verschieden."
         },
         {
           "id": "N6-2",
@@ -715,7 +757,7 @@
           "label": "4",
           "punkte": 2,
           "afb": "II",
-          "loesung": "Der Graph einer proportionalen Zuordnung ist eine **Ursprungsgerade**. Diese Gerade beginnt aber bei $(0 \\mid 2)$, nicht im Ursprung $(0 \\mid 0)$.\n\nPrüfung mit Wertepaaren: Zu $x = 2$ gehört $y = 3$. Zu $x = 4$ (dem Doppelten) gehört $y = 4$ – nicht das Doppelte 6. Die Zuordnung ist nicht proportional."
+          "loesung": "Der Graph einer proportionalen Funktion ist eine **Ursprungsgerade**. Diese Gerade beginnt aber bei $(0 \\mid 2)$, nicht im Ursprung $(0 \\mid 0)$.\n\nPrüfung mit Wertepaaren: Zu $x = 2$ gehört $y = 3$. Zu $x = 4$ (dem Doppelten) gehört $y = 4$ – nicht das Doppelte 6. Die Funktion ist nicht proportional."
         },
         {
           "id": "N6-5",
@@ -762,14 +804,14 @@
           "label": "1b",
           "punkte": 1,
           "afb": "III",
-          "loesung": "Nein. Beim Markieren von Hand drückt man nicht genau im richtigen Moment, und das Volumen wird gerundet abgelesen. Das sind **Messfehler**. Das Wasser fließt gleichmäßig, die Zuordnung ist proportional – die Messwerte sind annähernd quotientengleich."
+          "loesung": "Nein. Beim Markieren von Hand drückt man nicht genau im richtigen Moment, und das Volumen wird gerundet abgelesen. Das sind **Messfehler**. Das Wasser fließt gleichmäßig, die Funktion ist proportional – die Messwerte sind annähernd quotientengleich."
         },
         {
           "id": "N7-2",
           "label": "2",
           "punkte": 2,
           "afb": "II",
-          "loesung": "Beispiel: nach 5 s 30 ml, nach 10 s 60 ml → $q = 30 : 5 = 6$ (1 P).\n\nFormel $V = 6 \\cdot t$, also Stufe 2 (1 P). A kontrolliert mit der eingestellten Stufe."
+          "loesung": "Beispiel: nach 5 s 30 ml, nach 10 s 60 ml → $q = 30 : 5 = 6$ (1 P).\n\nFunktionsgleichung $V = 6 \\cdot t$, also Stufe 2 (1 P). A kontrolliert mit der eingestellten Stufe."
         },
         {
           "id": "N7-3",
@@ -809,7 +851,7 @@
           "label": "1b",
           "punkte": 1,
           "afb": "II",
-          "loesung": "Die Quotienten liegen alle nahe bei 0,6. Die Zuordnung ist **annähernd quotientengleich**, also annähernd proportional. Ein Schritt ist etwa 0,6 m lang. Die kleinen Abweichungen kommen von unterschiedlich langen Schritten."
+          "loesung": "Die Quotienten liegen alle nahe bei 0,6. Die Funktion ist **annähernd quotientengleich**, also annähernd proportional. Ein Schritt ist etwa 0,6 m lang. Die kleinen Abweichungen kommen von unterschiedlich langen Schritten."
         },
         {
           "id": "N8-1c",
@@ -823,7 +865,7 @@
           "label": "1d",
           "punkte": 2,
           "afb": "III",
-          "loesung": "Eher nicht: Beim Joggen sind die Schritte **länger** als beim Wandern. Pro Schritt schafft Noah mehr als 0,6 m, mit $q = 0{,}6$ wäre die Strecke zu kurz berechnet (1 P).\n\nDie Zuordnung ist nur proportional, solange die Schrittlänge gleich bleibt. Für das Joggen bräuchte Noah eine eigene Messung und einen eigenen Faktor (1 P)."
+          "loesung": "Eher nicht: Beim Joggen sind die Schritte **länger** als beim Wandern. Pro Schritt schafft Noah mehr als 0,6 m, mit $q = 0{,}6$ wäre die Strecke zu kurz berechnet (1 P).\n\nDie Funktion ist nur proportional, solange die Schrittlänge gleich bleibt. Für das Joggen bräuchte Noah eine eigene Messung und einen eigenen Faktor (1 P)."
         },
         {
           "id": "N8-2a",
@@ -866,6 +908,289 @@
           "punkte": 2,
           "afb": "II",
           "loesung": "Die Rechnung stimmt: $365 \\cdot 0{,}2 = 73$, also 73 kg (1 P).\n\nDie Annahme stimmt nur ungefähr: Ein junger Hund wächst und frisst nach und nach mehr, ein alter Hund oft weniger, Leckerli kommen dazu. Für eine grobe Planung (wie viele Säcke Futter?) ist die proportionale Rechnung aber gut geeignet (1 P für eine Grenze mit Grund)."
+        }
+      ]
+    },
+    {
+      "id": "N9",
+      "titel": "Antiproportionale Funktionen und Dreisatz",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 25,
+      "hilfsmittel": "ohne Taschenrechner",
+      "checkliste": [
+        "c11",
+        "c12",
+        "c13",
+        "c14"
+      ],
+      "kategorie": "neu",
+      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Schreibe beim Dreisatz die Tabelle mit den Rechenzeichen links und rechts auf.",
+      "bild": "img/st_N9.svg",
+      "pdf": "pdf/N9_Antiproportional_Dreisatz.pdf",
+      "aufgaben": [
+        {
+          "id": "N9-1",
+          "label": "1",
+          "punkte": 2,
+          "afb": "I",
+          "loesung": "Produkte berechnen: $2 \\cdot 16 = 32$ und $4 \\cdot 12 = 48$. Schon die ersten beiden Produkte sind verschieden. Die Funktion **kann nicht antiproportional sein**.\n\nAuch zu sehen: Zum Doppelten von 2 gehört 12. Die Hälfte von 16 wäre aber 8.\n\n1 P Produkte (oder Doppeltes/Hälfte), 1 P Entscheidung.\n\n*„Je mehr, desto weniger“ gedacht?* Das reicht nicht. Die y-Werte werden zwar kleiner, aber nicht im richtigen Verhältnis. → **N11** Aufgabe 2 und **N10**"
+        },
+        {
+          "id": "N9-2a",
+          "label": "2a",
+          "punkte": 2,
+          "afb": "I",
+          "loesung": "Strecke pro Tag = 90 km geteilt durch die Anzahl der Tage: $90 : 5 = 18$, $90 : 6 = 15$, $90 : 9 = 10$, $90 : 10 = 9$.\n\n| Anzahl der Tage | 5 | 6 | 9 | 10 |\n|---|---|---|---|---|\n| Strecke pro Tag (in km) | 18 | 15 | 10 | 9 |\n\nJe zwei richtige Werte 1 P."
+        },
+        {
+          "id": "N9-2b",
+          "label": "2b",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "$p = x \\cdot y$, zum Beispiel $5 \\cdot 18 = 90$ (ebenso $9 \\cdot 10 = 90$). Die Antiproportionalitätskonstante ist $p = 90$ (1 P).\n\nBedeutung: $p$ ist die **Länge des ganzen Wanderwegs** (90 km). Anzahl der Tage mal Strecke pro Tag ergibt immer die ganze Strecke (1 P)."
+        },
+        {
+          "id": "N9-3",
+          "label": "3",
+          "punkte": 2,
+          "afb": "I",
+          "loesung": "Die Funktion *Anzahl der Karten → Preis (in €)* ist proportional: Doppelt so viele Karten kosten doppelt so viel. Links und rechts wird gleich gerechnet.\n\n| | Anzahl der Karten | Preis (in €) | |\n|---|---|---|---|\n|  | 4 | 14 |  |\n| $: 4$ | 1 | 3,50 | $: 4$ |\n| $\\cdot 7$ | 7 | 24,50 | $\\cdot 7$ |\n\n7 Karten kosten **24,50 €**."
+        },
+        {
+          "id": "N9-4",
+          "label": "4",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Die Funktion *Anzahl der Pumpen → Zeit (in min)* ist antiproportional: Doppelt so viele Pumpen brauchen nur halb so lange. Rechts steht deshalb immer die **Gegenoperation**.\n\n| | Anzahl der Pumpen | Zeit (in min) | |\n|---|---|---|---|\n|  | 2 | 45 |  |\n| $: 2$ | 1 | 90 | $\\cdot 2$ |\n| $\\cdot 3$ | 3 | 30 | $: 3$ |\n\nMit 3 Pumpen dauert es **30 Minuten**. Probe: $2 \\cdot 45 = 90$ und $3 \\cdot 30 = 90$ ✓\n\n*Rechts auch durch 2 geteilt?* Eine Pumpe allein braucht länger, nicht kürzer. → **N11** Aufgabe 1"
+        },
+        {
+          "id": "N9-5",
+          "label": "5",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "Die Aussage ist **falsch**.\n\nDie Funktion ist antiproportional, das Produkt bleibt $p = 90$ (eine Pumpe braucht 90 Minuten):\n\n- 4 Pumpen: $90 : 4 = 22{,}5$, also 22,5 Minuten. Das sind nur 7,5 Minuten weniger als mit 3 Pumpen.\n- Nach Lukas bräuchten 5 Pumpen $30 - 15 - 15 = 0$ Minuten. Das ist unmöglich.\n\nBei antiproportionalen Funktionen wird die Zeit nicht immer um denselben Betrag kleiner. Jede weitere Pumpe spart weniger Zeit.\n\n1 P Rechnung oder Gegenbeispiel, 1 P Begründung."
+        }
+      ]
+    },
+    {
+      "id": "N10",
+      "titel": "Antiproportional: Graph und Funktionsgleichung",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 20,
+      "hilfsmittel": "Geodreieck, ohne Taschenrechner",
+      "checkliste": [
+        "c12",
+        "c11"
+      ],
+      "kategorie": "neu",
+      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Für den Graphen brauchst du Karopapier und ein Geodreieck.",
+      "bild": "img/st_N10.svg",
+      "pdf": "pdf/N10_Graph_und_Funktionsgleichung.pdf",
+      "aufgaben": [
+        {
+          "id": "N10-1a",
+          "label": "1a",
+          "punkte": 2,
+          "afb": "I",
+          "loesung": "Stühle pro Reihe = 36 geteilt durch die Anzahl der Reihen, z. B. $36 : 4 = 9$.\n\n| Anzahl der Reihen | 1 | 2 | 3 | 4 | 6 |\n|---|---|---|---|---|---|\n| Stühle pro Reihe | 36 | 18 | 12 | 9 | 6 |\n\nDie Funktion ist antiproportional mit $p = 36$."
+        },
+        {
+          "id": "N10-1b",
+          "label": "1b",
+          "punkte": 2,
+          "afb": "I",
+          "loesung": "Achsen beschriften: x-Achse *Anzahl der Reihen*, y-Achse *Stühle pro Reihe*.\n\nDie fünf Wertepaare $(1 \\mid 36)$, $(2 \\mid 18)$, $(3 \\mid 12)$, $(4 \\mid 9)$ und $(6 \\mid 6)$ als Kreuze eintragen. Die Punkte liegen auf einer Hyperbel, werden aber nicht verbunden.",
+          "loesung_bild": "img/N10-1b.png"
+        },
+        {
+          "id": "N10-1c",
+          "label": "1c",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Es gibt nur ganze Reihen und ganze Stühle, zum Beispiel keine 2,5 Reihen. Zwischen den Punkten gibt es keine sinnvollen Werte. Deshalb bleiben es einzelne Punkte."
+        },
+        {
+          "id": "N10-2",
+          "label": "2",
+          "punkte": 3,
+          "afb": "II",
+          "loesung": "- A → Graph **2** (Punkte auf einer Hyperbel): doppelt so viele Helfer, halbe Zeit – antiproportional.\n- B → Graph **3** (Punkte auf einer Ursprungsgeraden): doppelt so viele Bänder, doppelter Preis – proportional.\n- C → Graph **1** (Punkte auf einer fallenden Geraden): Das Guthaben wird jeden Monat um 5 € kleiner.\n\nC ist nicht antiproportional: Nach 1 Monat sind noch 25 € auf der Karte, nach 2 Monaten 20 €. Die Produkte $1 \\cdot 25 = 25$ und $2 \\cdot 20 = 40$ sind verschieden. Außerdem ist die Karte nach 6 Monaten leer – der Graph erreicht die x-Achse, eine Hyperbel nie.\n\nJe Situation 0,5 P, Begründung 1,5 P."
+        },
+        {
+          "id": "N10-3",
+          "label": "3",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "$p = x \\cdot y = 20 \\cdot 30 = 600$\n\nFunktionsgleichung: $y = 600 : x$ bzw. $y = \\frac{600}{x}$\n\nZur Bedeutung: In das Planschbecken passen 600 Liter Wasser (Liter pro Minute mal Minuten).\n\n1 P $p$, 1 P Funktionsgleichung."
+        },
+        {
+          "id": "N10-4",
+          "label": "4",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "Auf der x-Achse wäre $y = 0$. Bei einer antiproportionalen Funktion gilt aber $x \\cdot y = p$, zum Beispiel $p = 36$. Wäre $y = 0$, dann wäre auch $x \\cdot y = 0$ und nicht 36.\n\nAnders gesagt: $y = p : x$ wird immer kleiner, je größer $x$ wird, aber nie 0. Man teilt eine feste Zahl nur durch immer größere Zahlen.\n\n1 P Ansatz mit dem Produkt (oder mit $p : x$), 1 P Begründung."
+        }
+      ]
+    },
+    {
+      "id": "N11",
+      "titel": "Fehler finden: antiproportional und Dreisatz",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 20,
+      "hilfsmittel": "ohne Taschenrechner",
+      "checkliste": [
+        "c13",
+        "c11",
+        "c12",
+        "c14"
+      ],
+      "kategorie": "neu",
+      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. In jeder Lösung steckt ein typischer Fehler – oft werden proportional und antiproportional verwechselt.",
+      "bild": "img/st_N11.svg",
+      "pdf": "pdf/N11_Fehler_finden_Dreisatz.pdf",
+      "aufgaben": [
+        {
+          "id": "N11-1",
+          "label": "1",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Fehler: Finn rechnet links und rechts gleich, wie bei einer proportionalen Funktion. *Anzahl der Kinder → Zeit* ist aber antiproportional: Ein Kind allein braucht **länger**.\n\nRichtig:\n\n| | Kinder | Zeit (in min) | |\n|---|---|---|---|\n|  | 3 | 40 |  |\n| $: 3$ | 1 | 120 | $\\cdot 3$ |\n| $\\cdot 2$ | 2 | 60 | $: 2$ |\n\n2 Kinder brauchen **60 Minuten**."
+        },
+        {
+          "id": "N11-2",
+          "label": "2",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Fehler: „Je mehr, desto weniger“ reicht nicht. Bei einer antiproportionalen Funktion müssen alle Produkte gleich sein.\n\nRichtig: $1 \\cdot 10 = 10$, $2 \\cdot 8 = 16$, $3 \\cdot 6 = 18$. Die Produkte sind verschieden, die Funktion **kann nicht antiproportional sein**. Zum Doppelten von 1 müsste die Hälfte von 10 gehören, also 5 und nicht 8."
+        },
+        {
+          "id": "N11-3",
+          "label": "3",
+          "punkte": 2,
+          "afb": "I",
+          "loesung": "Fehler: Kim rechnet rechts mit der Gegenoperation, wie bei einer antiproportionalen Funktion. *Anzahl der Postkarten → Preis* ist aber proportional: Eine Karte kostet weniger als fünf Karten. Links und rechts wird gleich gerechnet.\n\nRichtig:\n\n| | Anzahl der Postkarten | Preis (in €) | |\n|---|---|---|---|\n|  | 5 | 4 |  |\n| $: 5$ | 1 | 0,80 | $: 5$ |\n| $\\cdot 8$ | 8 | 6,40 | $\\cdot 8$ |\n\n8 Postkarten kosten **6,40 €**. Kontrolle: 8 Karten müssen mehr kosten als 5 Karten."
+        },
+        {
+          "id": "N11-4",
+          "label": "4",
+          "punkte": 2,
+          "afb": "I",
+          "loesung": "Fehler: $p = 18$ stimmt ($2 \\cdot 9 = 3 \\cdot 6 = 6 \\cdot 3 = 18$), aber die Funktionsgleichung ist falsch. $y = 18 \\cdot x$ gehört zu einer **proportionalen** Funktion: Zu $x = 2$ gehörte dann $y = 36$ und nicht 9.\n\nRichtig: Bei einer antiproportionalen Funktion gilt $y = p : x$, hier $y = 18 : x$ bzw. $y = \\frac{18}{x}$. Probe: $18 : 2 = 9$ und $18 : 6 = 3$ ✓"
+        },
+        {
+          "id": "N11-5",
+          "label": "5",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Fehler: Lina prüft die Quotienten. Gleiche Quotienten gehören zu einer **proportionalen** Funktion. Ob eine Funktion antiproportional sein kann, prüft man mit den **Produkten**.\n\nRichtig: $2 \\cdot 20 = 40$, $4 \\cdot 10 = 40$, $8 \\cdot 5 = 40$. Alle Produkte sind gleich, die Funktion **kann antiproportional sein** ($p = 40$). Auch zu sehen: Zum Doppelten von $x$ gehört die Hälfte von $y$."
+        },
+        {
+          "id": "N11-6",
+          "label": "6",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "Fehler: Paul nimmt an, dass die Funktion *Anzahl der Kinder → Dauer des Lieds* antiproportional ist. Mehr Kinder singen aber nicht schneller: Das Lied dauert auch mit 60 Kindern etwa **3 Minuten** (1 P).\n\nDie Dauer bleibt gleich, die Funktion ist weder proportional noch antiproportional. Deshalb ist der Dreisatz hier **nicht sinnvoll**. Den Dreisatz darf man nur benutzen, wenn die Funktion proportional oder antiproportional ist (1 P)."
+        }
+      ]
+    },
+    {
+      "id": "N12",
+      "titel": "Tandem: Dreisatz",
+      "typ": "wahl",
+      "sozialform": "tandem",
+      "dauer_min": 15,
+      "hilfsmittel": "ohne Taschenrechner",
+      "checkliste": [
+        "c13",
+        "c11"
+      ],
+      "kategorie": "neu",
+      "hinweis": "Zu zweit mit zwei Tablets, ohne Taschenrechner. Eine Person wählt A, die andere B. A löst die ungeraden, B die geraden Nummern laut. Die andere Person sieht die Lösung, gibt bei Bedarf den Tipp und kontrolliert. Nach jeder Nummer wird gewechselt.",
+      "bild": "img/st_N12.svg",
+      "pdf_optional": true,
+      "aufgaben": [
+        {
+          "id": "N12-1",
+          "label": "1",
+          "partner": "A",
+          "punkte": 2,
+          "afb": "I",
+          "aufgabe": "Kann die Funktion antiproportional sein? $x$: 2, 5, 10 und $y$: 15, 6, 3. Begründe.",
+          "tipp": "Berechne für alle Wertepaare das Produkt $x \\cdot y$.",
+          "loesung": "**Kann antiproportional sein.** $2 \\cdot 15 = 5 \\cdot 6 = 10 \\cdot 3 = 30$ – die Funktion ist produktgleich mit $p = 30$, also $y = 30 : x$."
+        },
+        {
+          "id": "N12-2",
+          "label": "2",
+          "partner": "B",
+          "punkte": 2,
+          "afb": "I",
+          "aufgabe": "Kann die Funktion antiproportional sein? $x$: 1, 2, 4 und $y$: 12, 6, 4. Begründe.",
+          "tipp": "Berechne für alle Wertepaare das Produkt $x \\cdot y$.",
+          "loesung": "**Kann nicht antiproportional sein.** $1 \\cdot 12 = 12$ und $2 \\cdot 6 = 12$, aber $4 \\cdot 4 = 16$. Zum Doppelten von 2 müsste die Hälfte von 6 gehören, also 3 – in der Tabelle steht 4."
+        },
+        {
+          "id": "N12-3",
+          "label": "3",
+          "partner": "A",
+          "punkte": 2,
+          "afb": "I",
+          "aufgabe": "Die Funktion *Anzahl der Flaschen → Preis (in €)* ist proportional. 6 Flaschen Wasser kosten 4,20 €. Berechne mit dem Dreisatz den Preis für 10 Flaschen.",
+          "tipp": "Rechne zuerst den Preis für 1 Flasche.",
+          "loesung": "| | Flaschen | Preis (in €) | |\n|---|---|---|---|\n|  | 6 | 4,20 |  |\n| $: 6$ | 1 | 0,70 | $: 6$ |\n| $\\cdot 10$ | 10 | 7 | $\\cdot 10$ |\n\n10 Flaschen kosten **7 €**."
+        },
+        {
+          "id": "N12-4",
+          "label": "4",
+          "partner": "B",
+          "punkte": 2,
+          "afb": "I",
+          "aufgabe": "Die Funktion *Anzahl der Comics → Preis (in €)* ist proportional. 4 Comics kosten 14 €. Berechne mit dem Dreisatz den Preis für 6 Comics.",
+          "tipp": "Rechne zuerst den Preis für 1 Comic.",
+          "loesung": "| | Comics | Preis (in €) | |\n|---|---|---|---|\n|  | 4 | 14 |  |\n| $: 4$ | 1 | 3,50 | $: 4$ |\n| $\\cdot 6$ | 6 | 21 | $\\cdot 6$ |\n\n6 Comics kosten **21 €**."
+        },
+        {
+          "id": "N12-5",
+          "label": "5",
+          "partner": "A",
+          "punkte": 2,
+          "afb": "II",
+          "aufgabe": "28 Kinder sammeln für ein Abschiedsgeschenk, jedes Kind zahlt 3 €. Es machen aber nur 21 Kinder mit, das Geschenk soll trotzdem so viel kosten wie geplant. Berechne mit dem Dreisatz, wie viel jedes Kind dann zahlen muss.",
+          "tipp": "Weniger Kinder – jedes zahlt mehr. Rechts steht die Gegenoperation.",
+          "loesung": "| | Kinder | Betrag pro Kind (in €) | |\n|---|---|---|---|\n|  | 28 | 3 |  |\n| $: 28$ | 1 | 84 | $\\cdot 28$ |\n| $\\cdot 21$ | 21 | 4 | $: 21$ |\n\nJedes Kind zahlt **4 €**. Probe: $21 \\cdot 4 = 84$ ✓"
+        },
+        {
+          "id": "N12-6",
+          "label": "6",
+          "partner": "B",
+          "punkte": 2,
+          "afb": "II",
+          "aufgabe": "4 Kinder rechen das Laub im Garten in 6 Stunden zusammen. Alle arbeiten gleich schnell. Berechne mit dem Dreisatz, wie lange 3 Kinder brauchen.",
+          "tipp": "Weniger Kinder – es dauert länger. Rechts steht die Gegenoperation.",
+          "loesung": "| | Kinder | Zeit (in h) | |\n|---|---|---|---|\n|  | 4 | 6 |  |\n| $: 4$ | 1 | 24 | $\\cdot 4$ |\n| $\\cdot 3$ | 3 | 8 | $: 3$ |\n\n3 Kinder brauchen **8 Stunden**. Probe: $4 \\cdot 6 = 24$ und $3 \\cdot 8 = 24$ ✓"
+        },
+        {
+          "id": "N12-7",
+          "label": "7",
+          "partner": "A",
+          "punkte": 2,
+          "afb": "II",
+          "aufgabe": "3 gleiche Drucker drucken die Flyer für das Schulfest in 40 Minuten. Entscheide, ob die Funktion *Anzahl der Drucker → Zeit (in min)* proportional oder antiproportional ist, und berechne mit dem Dreisatz, wie lange 5 Drucker brauchen.",
+          "tipp": "Mehr Drucker – mehr oder weniger Zeit?",
+          "loesung": "Antiproportional: Mehr Drucker brauchen weniger Zeit. Rechts steht die Gegenoperation.\n\n| | Drucker | Zeit (in min) | |\n|---|---|---|---|\n|  | 3 | 40 |  |\n| $: 3$ | 1 | 120 | $\\cdot 3$ |\n| $\\cdot 5$ | 5 | 24 | $: 5$ |\n\n5 Drucker brauchen **24 Minuten**. Probe: $3 \\cdot 40 = 5 \\cdot 24 = 120$ ✓"
+        },
+        {
+          "id": "N12-8",
+          "label": "8",
+          "partner": "B",
+          "punkte": 2,
+          "afb": "II",
+          "aufgabe": "5 m Stoff kosten 32 €. Entscheide, ob die Funktion *Länge (in m) → Preis (in €)* proportional oder antiproportional ist, und berechne mit dem Dreisatz den Preis für 8 m.",
+          "tipp": "Mehr Stoff – mehr oder weniger Geld?",
+          "loesung": "Proportional: Mehr Stoff kostet mehr. Links und rechts wird gleich gerechnet.\n\n| | Länge (in m) | Preis (in €) | |\n|---|---|---|---|\n|  | 5 | 32 |  |\n| $: 5$ | 1 | 6,40 | $: 5$ |\n| $\\cdot 8$ | 8 | 51,20 | $\\cdot 8$ |\n\n8 m Stoff kosten **51,20 €**."
         }
       ]
     },
@@ -952,7 +1277,7 @@
         "g4"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 bis 2 (Diagramme und Graphen, Formeln) – am besten nach N2.",
+      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 bis 2 (Diagramme und Graphen, Funktionsgleichungen) – am besten nach N2.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Sponsorenlauf.pdf",
       "aufgaben": [
@@ -961,7 +1286,7 @@
           "label": "1a",
           "punkte": 2,
           "afb": "II",
-          "loesung": "Tante: $y = 2 \\cdot x$;  Opa: $y = x + 10$ (auch richtig: $y = 1 \\cdot x + 10$) (1 P)\n\nIn der Formel des Opas: Die **10** ist der feste Betrag, den er auf jeden Fall gibt – sie wird nur einmal addiert. Das $x$ (also $1 \\cdot x$) steht für **1 € pro Runde** (1 P)."
+          "loesung": "Tante: $y = 2 \\cdot x$;  Opa: $y = x + 10$ (auch richtig: $y = 1 \\cdot x + 10$) (1 P)\n\nIn der Funktionsgleichung des Opas: Die **10** ist der feste Betrag, den er auf jeden Fall gibt – sie wird nur einmal addiert. Das $x$ (also $1 \\cdot x$) steht für **1 € pro Runde** (1 P)."
         },
         {
           "id": "V2-1b",
@@ -1027,7 +1352,7 @@
         "g1"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 bis 3 (Diagramme und Graphen, Formeln, proportionale Zuordnungen) – am besten nach N3 bis N8.",
+      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 bis 3 (Diagramme und Graphen, Funktionsgleichungen, proportionale Funktionen) – am besten nach N3 bis N8.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Rasen.pdf",
       "aufgaben": [
@@ -1057,7 +1382,7 @@
           "label": "1d",
           "punkte": 2,
           "afb": "III",
-          "loesung": "Gegenbeispiel: Die Hälfte von 500 g, also 250 g, kostet nicht die Hälfte von 6 €. Man muss eine ganze Packung für 6 € kaufen. Die Zuordnung *Samen → Preis* ist also **nicht** proportional (1 P).\n\nIdas Rechnung ($6 : 500 = 0{,}012$ € pro g, $675 \\cdot 0{,}012 = 8{,}10$ €) passt nicht zur Wirklichkeit: Im Laden gibt es nur ganze Packungen, für 675 g zahlt die Familie 12 €. Proportional ist nur *Anzahl der Packungen → Preis* (1 P)."
+          "loesung": "Gegenbeispiel: Die Hälfte von 500 g, also 250 g, kostet nicht die Hälfte von 6 €. Man muss eine ganze Packung für 6 € kaufen. Die Funktion *Samen → Preis* ist also **nicht** proportional (1 P).\n\nIdas Rechnung ($6 : 500 = 0{,}012$ € pro g, $675 \\cdot 0{,}012 = 8{,}10$ €) passt nicht zur Wirklichkeit: Im Laden gibt es nur ganze Packungen, für 675 g zahlt die Familie 12 €. Proportional ist nur *Anzahl der Packungen → Preis* (1 P)."
         },
         {
           "id": "V3-2a",
@@ -1077,12 +1402,87 @@
     },
     {
       "id": "V4",
+      "titel": "Smoothies für die Klassenkasse",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 25,
+      "hilfsmittel": "Geodreieck, ohne Taschenrechner",
+      "checkliste": [
+        "c11",
+        "c12",
+        "c13",
+        "c14",
+        "c8",
+        "c9",
+        "c5",
+        "c6",
+        "c3",
+        "g1",
+        "g2",
+        "g3"
+      ],
+      "kategorie": "vernetzen",
+      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 bis 4 (Diagramme und Graphen, Funktionsgleichungen, proportionale Funktionen, antiproportionale Funktionen und Dreisatz) – am besten nach N9 bis N12.",
+      "bild": "img/st_V4.svg",
+      "pdf": "pdf/V4_Smoothies.pdf",
+      "aufgaben": [
+        {
+          "id": "V4-1a",
+          "label": "1a",
+          "punkte": 2,
+          "afb": "I",
+          "loesung": "Anzahl der Becher = 6 l geteilt durch die Bechergröße:\n\n- $6 : 0{,}2 = 60 : 2 = 30$\n- $6 : 0{,}25 = 600 : 25 = 24$ (oder: $0{,}25$ l ist $\\frac{1}{4}$ l, also 4 Becher pro Liter, $6 \\cdot 4 = 24$)\n- $6 : 0{,}3 = 60 : 3 = 20$\n- $6 : 0{,}4 = 60 : 4 = 15$\n\n| Bechergröße (in l) | 0,2 | 0,25 | 0,3 | 0,4 |\n|---|---|---|---|---|\n| Anzahl der Becher | 30 | 24 | 20 | 15 |\n\nJe zwei richtige Werte 1 P."
+        },
+        {
+          "id": "V4-1b",
+          "label": "1b",
+          "punkte": 3,
+          "afb": "II",
+          "loesung": "Bechergröße mal Anzahl der Becher ergibt immer die ganze Menge von 6 l, in der Tabelle: $0{,}2 \\cdot 30 = 6$, $0{,}25 \\cdot 24 = 6$, $0{,}3 \\cdot 20 = 6$, $0{,}4 \\cdot 15 = 6$. Die Funktion ist produktgleich, also antiproportional (1 P). Auch richtig: Doppelt so große Becher (0,2 l → 0,4 l) – halb so viele Becher (30 → 15).\n\nFunktionsgleichung: $y = 6 : x$ bzw. $y = \\frac{6}{x}$ (1 P)\n\nBedeutung: $p = 6$ ist die **ganze Menge Smoothie in Litern**. Bechergröße mal Anzahl der Becher ergibt immer die 6 Liter (1 P)."
+        },
+        {
+          "id": "V4-2",
+          "label": "2",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Die Funktion *Menge Smoothie (in l) → Mango (in kg)* ist proportional: Links und rechts wird gleich gerechnet.\n\n| | Smoothie (in l) | Mango (in kg) | |\n|---|---|---|---|\n|  | 2 | $\\frac{3}{4}$ |  |\n| $: 2$ | 1 | $\\frac{3}{8}$ | $: 2$ |\n| $\\cdot 6$ | 6 | $\\frac{18}{8}$ | $\\cdot 6$ |\n\n$\\frac{18}{8} = \\frac{9}{4} = 2\\frac{1}{4}$, also 2,25 kg = **2250 g** Mango.\n\nGeschickter: 6 l sind das Dreifache von 2 l, also $3 \\cdot \\frac{3}{4} = \\frac{9}{4}$ kg.\n\n1 P Dreisatz, 1 P Ergebnis in Gramm."
+        },
+        {
+          "id": "V4-3a",
+          "label": "3a",
+          "punkte": 2,
+          "afb": "I",
+          "loesung": "Für jeden Becher kommen 1,50 € dazu, ohne Grundbetrag: $y = 1{,}5 \\cdot x$ (1 P). Die Funktion ist proportional mit $q = 1{,}5$.\n\nPunkte: $(0 \\mid 0)$, $(6 \\mid 9)$, $(12 \\mid 18)$, $(18 \\mid 27)$, $(24 \\mid 36)$. Die Punkte liegen auf einer Ursprungsgeraden (in der Lösungsskizze nur gepunktet angedeutet). Man verbindet sie nicht, weil es nur ganze Becher gibt (1 P).",
+          "loesung_bild": "img/V4-3a.png"
+        },
+        {
+          "id": "V4-3b",
+          "label": "3b",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Aus 6 l werden 24 Becher (siehe Aufgabe 1 a). Drei Viertel davon: $24 : 4 = 6$ und $6 \\cdot 3 = 18$, also 18 Becher (1 P).\n\nEinnahmen: $y = 1{,}5 \\cdot 18 = 27$, also **27 €** (1 P). Am Graphen: Punkt $(18 \\mid 27)$."
+        },
+        {
+          "id": "V4-4",
+          "label": "4",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "Gerechnet hat Can richtig (Dreisatz: 2 h → 30 Becher, 1 h → 15 Becher, 5 h → 75 Becher).\n\nDer Dreisatz setzt aber voraus, dass in jeder Stunde gleich viel verkauft wird. Das ist auf einem Fest unwahrscheinlich: Mittags oder bei Sonne kaufen mehr Leute, am Abend oder bei Regen weniger. 75 Becher sind also höchstens ein grober Schätzwert (1 P).\n\nAußerdem reichen 6 l Smoothie nur für 24 Becher mit 0,25 l (oder 30 kleine Becher). Für 75 Becher müsste die Klasse viel mehr Smoothie mixen (1 P)."
+        }
+      ]
+    },
+    {
+      "id": "V5",
       "titel": "Probearbeit",
       "typ": "wahl",
       "sozialform": "einzel",
       "dauer_min": 60,
       "hilfsmittel": "Teil A keine, Teil B Geodreieck (ohne Taschenrechner)",
       "checkliste": [
+        "c14",
+        "c13",
+        "c12",
+        "c11",
         "c10",
         "c9",
         "c8",
@@ -1099,178 +1499,185 @@
         "g1"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Wie in der Klassenarbeit: 60 Minuten, zuerst Teil A (Aufgabe 1) ohne Hilfsmittel, danach Teil B (Aufgabe 2 bis 4) mit Geodreieck, aber ohne Taschenrechner. Lösungswege vollständig aufschreiben. Erst danach die Lösungen freischalten. Vernetzt die Grundlagen mit allen drei Phasen (Diagramme und Graphen, Formeln, proportionale Zuordnungen) – am besten ganz am Ende.",
-      "bild": "img/st_V4.svg",
-      "pdf": "pdf/V4_Probearbeit.pdf",
+      "hinweis": "Wie in der Klassenarbeit: 60 Minuten, zuerst Teil A (Aufgabe 1) ohne Hilfsmittel, danach Teil B (Aufgabe 2 bis 5) mit Geodreieck, aber ohne Taschenrechner. Lösungswege vollständig aufschreiben. Erst danach die Lösungen freischalten. Vernetzt die Grundlagen mit allen vier Phasen (Diagramme und Graphen, Funktionsgleichungen, proportionale Funktionen, antiproportionale Funktionen und Dreisatz) – am besten ganz am Ende.",
+      "bild": "img/st_V5.svg",
+      "pdf": "pdf/V5_Probearbeit.pdf",
       "aufgaben": [
         {
-          "id": "V4-1a",
+          "id": "V5-1a",
           "label": "1a",
           "punkte": 1,
           "afb": "I",
           "loesung": "**B** – $12 \\cdot 5 = 60$, zusammen eine Nachkommastelle in $1{,}2$ und eine in $0{,}5$: $0{,}60 = 0{,}6$.\n\n*A gewählt?* Das Komma vergessen. *C gewählt?* Eine Nachkommastelle zu viel. *D gewählt?* Addiert statt multipliziert. → **G2** Aufgabe 5"
         },
         {
-          "id": "V4-1b",
+          "id": "V5-1b",
           "label": "1b",
           "punkte": 1,
           "afb": "I",
           "loesung": "**D** – 1 h = 60 min, dazu 20 min: 80 min.\n\n*A gewählt?* „1 h 20 min“ wie die Kommazahl 1,20 gelesen. *B gewählt?* Eine Stunde hat 60, nicht 100 Minuten. *C gewählt?* Stunden und Minuten vermischt. → **G2** Aufgabe 3"
         },
         {
-          "id": "V4-1c",
+          "id": "V5-1c",
           "label": "1c",
           "punkte": 1,
           "afb": "I",
           "loesung": "**A** – 2 nach links: x-Wert $-2$; 3 nach unten: y-Wert $-3$.\n\n*B gewählt?* x- und y-Wert vertauscht – der x-Wert steht zuerst. *C oder D gewählt?* Ein Vorzeichen falsch: Links und unten sind die Werte negativ. → **G2** Aufgabe 1"
         },
         {
-          "id": "V4-1d",
+          "id": "V5-1d",
           "label": "1d",
           "punkte": 1,
           "afb": "II",
           "loesung": "**C** – Während der Pause bleibt die zurückgelegte Strecke gleich: waagerechtes Stück. Danach fährt er schneller und schafft pro Minute mehr Strecke: Der Graph steigt steiler als vorher.\n\n*A gewählt?* A steigt danach flacher – das hieße langsamer. *B gewählt?* B zeigt die Geschwindigkeit, nicht die Strecke. *D gewählt?* Bei D nimmt die Strecke wieder ab – eine schon gefahrene Strecke kann nicht kleiner werden. → **N1** Aufgabe 3"
         },
         {
-          "id": "V4-1e",
+          "id": "V5-1e",
           "label": "1e",
-          "punkte": 1,
-          "afb": "I",
-          "loesung": "**D** – Es gibt nur ganze Kisten: Zwischen 2 und 3 Kisten gibt es keine Werte. Man zeichnet einzelne Punkte.\n\n*A, B oder C gewählt?* Die Zeit läuft ohne Lücken weiter; auch zwischen zwei Messungen gibt es Werte. Dort darf man verbinden. → **N1** Aufgabe 2"
-        },
-        {
-          "id": "V4-1f",
-          "label": "1f",
           "punkte": 1,
           "afb": "I",
           "loesung": "**B** – $15 - 1{,}5 \\cdot 4 = 15 - 6 = 9$ (Punkt vor Strich).\n\n*A gewählt?* Erst $15 - 1{,}5$ gerechnet. *C gewählt?* Addiert statt subtrahiert. *D gewählt?* Nur $1{,}5 \\cdot 4$ gerechnet. → **N6** Aufgabe 3"
         },
         {
-          "id": "V4-1g",
-          "label": "1g",
-          "punkte": 1,
-          "afb": "II",
-          "loesung": "**A** – Pro Kilometer kommen 2 € dazu (mal $x$), die Grundgebühr von 4 € zahlt man einmal (plus 4).\n\n*B gewählt?* Die Zahlen vertauscht – dann kostete jeder Kilometer 4 €. *C oder D gewählt?* Die Grundgebühr zählt nur einmal, nicht bei jedem Kilometer. → **N2** Aufgabe 3"
-        },
-        {
-          "id": "V4-1h",
-          "label": "1h",
+          "id": "V5-1f",
+          "label": "1f",
           "punkte": 1,
           "afb": "II",
           "loesung": "**C** – $\\frac{3}{2} = \\frac{6}{4} = \\frac{15}{10} = 1{,}5$ – die Wertepaare sind quotientengleich.\n\n*A gewählt?* $y$ ist immer um 3 größer als $x$, das reicht nicht: $\\frac{4}{1} = 4$, aber $\\frac{5}{2} = 2{,}5$. *B gewählt?* Zu $x = 0$ müsste $y = 0$ gehören. *D gewählt?* $\\frac{16}{10} = 1{,}6$ passt nicht – ein Gegenbeispiel genügt. → **N3** Aufgabe 1"
         },
         {
-          "id": "V4-1i",
+          "id": "V5-1g",
+          "label": "1g",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "**D** – $q = \\frac{y}{x} = \\frac{4}{5} = 0{,}8$, also $y = 0{,}8 \\cdot x$.\n\n*A gewählt?* $x : y$ statt $y : x$ gerechnet. *B gewählt?* Die Differenz statt des Quotienten benutzt. *C gewählt?* Den y-Wert als Faktor genommen. → **N4**"
+        },
+        {
+          "id": "V5-1h",
+          "label": "1h",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "**A** – Für 2 Pfannkuchen braucht man 150 ml, für 6 Pfannkuchen dreimal so viel: $3 \\cdot 150 = 450$, also 450 ml.\n\n*B gewählt?* 2 Pfannkuchen mehr heißt nicht 2 ml mehr. *C gewählt?* 300 ml reichen schon für 4 Pfannkuchen, nicht nur für einen. *D gewählt?* 6 ist nicht das Doppelte von 4. → **N5** (Tandem) und **N9** Aufgabe 3"
+        },
+        {
+          "id": "V5-1i",
           "label": "1i",
           "punkte": 1,
           "afb": "II",
-          "loesung": "**B** – $q = \\frac{y}{x} = \\frac{4}{5} = 0{,}8$, also $y = 0{,}8 \\cdot x$.\n\n*A gewählt?* $x : y$ statt $y : x$ gerechnet. *C gewählt?* Die Differenz statt des Quotienten benutzt. *D gewählt?* Den y-Wert als Faktor genommen. → **N4**"
+          "loesung": "**B** – Alle Produkte sind gleich: $2 \\cdot 30 = 3 \\cdot 20 = 5 \\cdot 12 = 60$ (produktgleich).\n\n*A gewählt?* $y$ wird immer um 5 kleiner – „je mehr, desto weniger“ reicht nicht: $3 \\cdot 25 = 75$. *C gewählt?* Zum Doppelten von $x$ gehört das Doppelte von $y$: Das ist proportional. *D gewählt?* $5 \\cdot 10 = 50$ und nicht 60 – ein Gegenbeispiel genügt. → **N9** Aufgabe 1 und **N11** Aufgabe 2"
         },
         {
-          "id": "V4-1j",
+          "id": "V5-1j",
           "label": "1j",
           "punkte": 1,
-          "afb": "I",
-          "loesung": "**D** – Für 2 Pfannkuchen braucht man 150 ml, für 6 Pfannkuchen dreimal so viel: $3 \\cdot 150 = 450$, also 450 ml.\n\n*A gewählt?* 2 Pfannkuchen mehr heißt nicht 2 ml mehr. *B gewählt?* 300 ml reichen schon für 4 Pfannkuchen, nicht nur für einen. *C gewählt?* 6 ist nicht das Doppelte von 4. → **N5** (Tandem)"
+          "afb": "II",
+          "loesung": "**A** – Antiproportional: $8 \\cdot 15 = 120$ und $12 \\cdot 10 = 120$. Mehr Vokabeln pro Tag – weniger Tage.\n\n*B gewählt?* Proportional gerechnet – dann würde es mit mehr Vokabeln pro Tag länger dauern. *C gewählt?* 4 Vokabeln mehr heißt nicht 4 Tage weniger. *D gewählt?* Die Tage werden weniger, nicht mehr. → **N9** Aufgabe 4 und **N11** Aufgabe 1"
         },
         {
-          "id": "V4-2a",
+          "id": "V5-2a",
           "label": "2a",
           "punkte": 2,
           "afb": "I",
           "loesung": "Startplatz 1200 m (bei 0 min), Landeplatz 400 m (1 P).\n\nDer Flug dauerte 45 Minuten (1 P)."
         },
         {
-          "id": "V4-2b",
+          "id": "V5-2b",
           "label": "2b",
-          "punkte": 2,
-          "afb": "I",
-          "loesung": "Höchstens 1500 m (1 P).\n\nDiese Höhe hält er von Minute 10 bis Minute 15, also 5 Minuten (1 P)."
-        },
-        {
-          "id": "V4-2c",
-          "label": "2c",
           "punkte": 2,
           "afb": "II",
           "loesung": "Eine waagerechte Hilfslinie bei 1200 m trifft den Graphen am Start, also bei 0 min (1 P), und noch einmal beim Sinkflug nach 30 Minuten (1 P).\n\n*Nur einen Zeitpunkt gefunden?* Eine Hilfslinie kann den Graphen mehrmals treffen. → **N1** Aufgabe 1"
         },
         {
-          "id": "V4-2d",
-          "label": "2d",
+          "id": "V5-2c",
+          "label": "2c",
           "punkte": 3,
           "afb": "II",
           "loesung": "- 0 bis 10 min: Er steigt um 300 m (im Aufwind).\n- 10 bis 15 min: Die Höhe bleibt gleich.\n- 15 bis 35 min: Er sinkt langsam, um 400 m in 20 Minuten.\n- 35 bis 45 min: Er sinkt schnell, um 700 m in 10 Minuten, bis zur Landung.\n\nFür die Beschreibung 2 P. Am schnellsten sinkt er von Minute 35 bis 45: Dort fällt der Graph am steilsten – 70 m pro Minute statt 20 m pro Minute (1 P)."
         },
         {
-          "id": "V4-2e",
-          "label": "2e",
+          "id": "V5-2d",
+          "label": "2d",
           "punkte": 2,
           "afb": "III",
           "loesung": "Der Graph zeigt nur die **Höhe**, nicht den Ort. Waagerecht heißt: Die Höhe bleibt gleich (1 P).\n\nOb sich der Gleitschirm dabei bewegt, kann man am Graphen nicht ablesen. Ein Gleitschirm fliegt immer vorwärts – in dieser Zeit fliegt er in gleicher Höhe weiter, zum Beispiel im Kreis. Ole hat nicht recht (1 P)."
         },
         {
-          "id": "V4-3a",
+          "id": "V5-3a",
           "label": "3a",
           "punkte": 1,
           "afb": "II",
           "loesung": "$y = 0{,}5 \\cdot x + 1$ (auch richtig: $y = 1 + 0{,}5 \\cdot x$)"
         },
         {
-          "id": "V4-3b",
+          "id": "V5-3b",
           "label": "3b",
           "punkte": 2,
           "afb": "I",
           "loesung": "Zum Beispiel für 4 Tage: $0{,}5 \\cdot 4 + 1 = 2 + 1 = 3$.\n\n| $x$ (Tage) | 1 | 2 | 4 | 6 |\n|---|---|---|---|---|\n| $y$ (in €) | 1,50 | 2,00 | 3,00 | 4,00 |"
         },
         {
-          "id": "V4-3c",
+          "id": "V5-3c",
           "label": "3c",
           "punkte": 2,
           "afb": "II",
           "loesung": "Punkte $(1 \\mid 1{,}5)$, $(2 \\mid 2)$, $(3 \\mid 2{,}5)$, $(4 \\mid 3)$, $(5 \\mid 3{,}5)$, $(6 \\mid 4)$ eintragen (1 P).\n\nDie Punkte werden **nicht** verbunden: Gezählt werden nur ganze Tage, eine Gebühr für 2,5 Tage gibt es nicht (1 P).",
-          "loesung_bild": "img/V4-3c.png"
+          "loesung_bild": "img/V5-3c.png"
         },
         {
-          "id": "V4-3d",
-          "label": "3d",
-          "punkte": 2,
-          "afb": "II",
-          "loesung": "Rückwärts rechnen: Erst die Bearbeitungsgebühr abziehen: $5{,}50 - 1 = 4{,}50$, es bleiben 4,50 € (1 P).\n\nJeder Tag kostet 0,50 €: $4{,}50 : 0{,}5 = 9$. Tim war **9 Tage** zu spät (1 P). Probe: $0{,}5 \\cdot 9 + 1 = 5{,}5$ ✓"
-        },
-        {
-          "id": "V4-3e",
-          "label": "3e",
-          "punkte": 2,
-          "afb": "III",
-          "loesung": "Mia hat nicht recht: 2 Tage kosten 2 €, 4 Tage (das Doppelte) aber 3 € und nicht 4 €. Die Bearbeitungsgebühr kommt nur einmal dazu; der Graph liegt nicht auf einer Ursprungsgeraden (1 P).\n\nDamit Mia recht hat, dürfte es keine Bearbeitungsgebühr geben, nur einen festen Betrag pro Tag, z. B. 0,50 € pro Tag: $y = 0{,}5 \\cdot x$ (1 P)."
-        },
-        {
-          "id": "V4-4a",
+          "id": "V5-4a",
           "label": "4a",
           "punkte": 2,
           "afb": "II",
-          "loesung": "Quotienten Preis : Masse: $\\frac{0{,}6}{0{,}2} = 3$, $\\frac{1{,}5}{0{,}5} = 3$, $\\frac{2{,}4}{0{,}8} = 3$, $\\frac{4{,}5}{1{,}5} = 3$ (1 P).\n\nAlle Quotienten sind gleich: Die Zuordnung ist quotientengleich und **kann proportional sein** (1 P)."
+          "loesung": "Quotienten Preis : Masse: $\\frac{0{,}6}{0{,}2} = 3$, $\\frac{1{,}5}{0{,}5} = 3$, $\\frac{2{,}4}{0{,}8} = 3$, $\\frac{4{,}5}{1{,}5} = 3$ (1 P).\n\nAlle Quotienten sind gleich: Die Funktion ist quotientengleich und **kann proportional sein** (1 P)."
         },
         {
-          "id": "V4-4b",
+          "id": "V5-4b",
           "label": "4b",
           "punkte": 2,
           "afb": "I",
-          "loesung": "$q = 3$, Formel $y = 3 \\cdot x$ (1 P).\n\nBedeutung: 1 kg Haferflocken kostet 3 € (1 P)."
+          "loesung": "$q = 3$, Funktionsgleichung $y = 3 \\cdot x$ (1 P).\n\nBedeutung: 1 kg Haferflocken kostet 3 € (1 P)."
         },
         {
-          "id": "V4-4c",
+          "id": "V5-4c",
           "label": "4c",
           "punkte": 2,
-          "afb": "II",
-          "loesung": "$3 \\cdot 2{,}5 = 7{,}5$: 2,5 kg kosten **7,50 €** (1 P).\n\n$6{,}30 : 3 = 2{,}1$: Für 6,30 € bekommt man **2,1 kg** (1 P)."
+          "afb": "III",
+          "loesung": "Die Waage berechnet den Preis für Haferflocken **und** Glas. Das Glas kostet zusätzlich $3 \\cdot 0{,}3 = 0{,}9$, also 0,90 € – bei jedem Einkauf gleich viel. Die Verkäuferin hat recht (1 P).\n\nBeispiel 1 kg Haferflocken: Die Waage zeigt 1,3 kg und berechnet $3 \\cdot 1{,}3 = 3{,}9$, also 3,90 € statt 3 €. Die Funktion *Haferflocken-Masse → Preis* ist dann nicht mehr proportional: Schon zu 0 kg Haferflocken gehören 0,90 € (1 P)."
         },
         {
-          "id": "V4-4d",
-          "label": "4d",
+          "id": "V5-5a",
+          "label": "5a",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Produkte $x \\cdot y$: $0{,}8 \\cdot 450 = 360$, $1 \\cdot 360 = 360$, $1{,}2 \\cdot 300 = 360$, $2 \\cdot 180 = 360$ (1 P).\n\nAlle Produkte sind gleich: Die Funktion ist produktgleich und **kann antiproportional sein** (1 P). Auch zu sehen: doppelte Geschwindigkeit (1 → 2), halbe Hördauer (360 → 180).\n\n*Nur „je schneller, desto kürzer“ geschrieben?* Das reicht nicht – alle Produkte müssen gleich sein. → **N9** Aufgabe 1"
+        },
+        {
+          "id": "V5-5b",
+          "label": "5b",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "$p = 360$, Funktionsgleichung $y = 360 : x$ bzw. $y = \\frac{360}{x}$ (1 P).\n\nBedeutung: $p$ ist die Hördauer bei normaler Geschwindigkeit (1-fach), also 360 Minuten oder 6 Stunden (1 P). → **N10** Aufgabe 3"
+        },
+        {
+          "id": "V5-5c",
+          "label": "5c",
+          "punkte": 2,
+          "afb": "I",
+          "loesung": "Antiproportional: Rechts steht immer die **Gegenoperation**.\n\n| | Geschwindigkeit | Hördauer (in min) | |\n|---|---|---|---|\n|  | 2 | 180 |  |\n| $: 4$ | 0,5 | 720 | $\\cdot 4$ |\n| $\\cdot 3$ | 1,5 | 240 | $: 3$ |\n\nBei 1,5-facher Geschwindigkeit dauert das Hörbuch **240 Minuten**, also 4 Stunden. Probe: $1{,}5 \\cdot 240 = 360$ ✓\n\nAuch richtig: über 1-fach ($360 : 1{,}5 = 3600 : 15 = 240$) oder mit der Funktionsgleichung.\n\n1 P Dreisatz mit Gegenoperation, 1 P Ergebnis. → **N9** Aufgabe 4"
+        },
+        {
+          "id": "V5-5d",
+          "label": "5d",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Gerechnet ist es richtig ($360 : 10 = 36$). Sinnvoll ist es nicht: Bei 10-facher Geschwindigkeit versteht man kein Wort mehr, Apps bieten meist höchstens etwa 3-fache Geschwindigkeit an. Die Funktionsgleichung beschreibt die Situation nur für Geschwindigkeiten, bei denen man noch zuhören kann (1 P). → **N11** Aufgabe 6"
+        },
+        {
+          "id": "V5-5e",
+          "label": "5e",
           "punkte": 2,
           "afb": "III",
-          "loesung": "Die Waage berechnet den Preis für Haferflocken **und** Glas. Das Glas kostet zusätzlich $3 \\cdot 0{,}3 = 0{,}9$, also 0,90 € – bei jedem Einkauf gleich viel. Die Verkäuferin hat recht (1 P).\n\nBeispiel 1 kg Haferflocken: Die Waage zeigt 1,3 kg und berechnet $3 \\cdot 1{,}3 = 3{,}9$, also 3,90 € statt 3 €. Die Zuordnung *Haferflocken-Masse → Preis* ist dann nicht mehr proportional: Schon zu 0 kg Haferflocken gehören 0,90 € (1 P)."
+          "loesung": "Mats: Die erste Hälfte dauert mit 1-facher Geschwindigkeit $360 : 2 = 180$ Minuten. Die zweite Hälfte dauert mit 2-facher Geschwindigkeit nur halb so lange: $180 : 2 = 90$ Minuten. Zusammen $180 + 90 = 270$ Minuten (1 P).\n\nPia braucht 240 Minuten (Aufgabe c). Mats braucht 30 Minuten länger, seine Aussage ist **falsch** (1 P). Der Grund: Mats hört viel länger langsam (180 Minuten) als schnell (90 Minuten). Deshalb darf man aus 1-fach und 2-fach nicht einfach den Mittelwert 1,5-fach bilden."
         }
       ]
     }
