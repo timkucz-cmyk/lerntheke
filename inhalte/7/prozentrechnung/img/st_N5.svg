@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 70" width="160" height="70"
-     role="img" aria-label="Sparschwein mit Münze">
+     role="img" aria-label="Zwei Personen im Tandem">
   <style>
     .akzent { fill: none; stroke: #B61E33; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
     .marke  { fill: #B61E33; }
@@ -17,9 +17,9 @@
       .text   { fill: #9aa1a9; }
     }
   </style>
-  <ellipse class="grau" cx="78" cy="42" rx="34" ry="20"/>
-  <path class="grau" d="M56 60 v6 M98 60 v6 M112 38 h8"/>
-  <path class="akzent" d="M68 24 h20"/>
-  <circle class="akzent" cx="78" cy="12" r="7"/>
-  <text class="text" x="126" y="30">%</text>
+  <circle class="grau" cx="44" cy="24" r="10"/>
+  <path class="grau" d="M26 64 q18 -26 36 0"/>
+  <circle class="akzent" cx="116" cy="24" r="10"/>
+  <path class="akzent" d="M98 64 q18 -26 36 0"/>
+  <text class="text gross" x="70" y="42">%</text>
 </svg>

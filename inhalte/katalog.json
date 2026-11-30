@@ -6,18 +6,25 @@
       "name": "Klasse 7",
       "themen": [
         {
-          "id": "prozentrechnung",
-          "name": "Dreisatz, Prozent- und Zinsrechnung",
+          "id": "rationale-zahlen",
+          "name": "Rationale Zahlen – Lerntheke",
           "fach": "mathe",
           "aktiv": true,
-          "beschreibung": "Antiproportionale Zuordnung, Dreisatz, Grundwert/Prozentwert/Prozentsatz, Rabatte, Zinsen"
+          "beschreibung": "Negative Zahlen, Zahlengerade, Betrag, Zahlenmengen, Grundrechenarten mit rationalen Zahlen, Minusklammer, Rechengesetze, Sachaufgaben"
         },
         {
           "id": "zuordnungen",
-          "name": "Zuordnungen",
+          "name": "Proportionale und antiproportionale Funktionen",
           "fach": "mathe",
           "aktiv": true,
-          "beschreibung": "Diagramme lesen, Formeln und Wertetabellen, proportionale Zuordnungen"
+          "beschreibung": "Graphen, Funktionsgleichungen und Wertetabellen, proportionale und antiproportionale Funktionen, Dreisatz"
+        },
+        {
+          "id": "prozentrechnung",
+          "name": "Prozent- und Zinsrechnung",
+          "fach": "mathe",
+          "aktiv": true,
+          "beschreibung": "Grundwert, Prozentwert, Prozentsatz, Rabatte, Preiserhöhungen und Zinsen – mit dem Dreisatz als Grundlage"
         },
         {
           "id": "geometrie",
@@ -25,13 +32,6 @@
           "fach": "mathe",
           "aktiv": true,
           "beschreibung": "Neben-, Scheitel-, Stufen- und Wechselwinkel, Winkelsummen, Basiswinkelsatz, Satz des Thales, Grundkonstruktionen, besondere Linien, Umkreis und Inkreis"
-        },
-        {
-          "id": "rationale-zahlen",
-          "name": "Rationale Zahlen – Lerntheke",
-          "fach": "mathe",
-          "aktiv": true,
-          "beschreibung": "Negative Zahlen, Zahlengerade, Betrag, Zahlenmengen, Grundrechenarten mit rationalen Zahlen, Minusklammer, Rechengesetze, Sachaufgaben"
         }
       ]
     },

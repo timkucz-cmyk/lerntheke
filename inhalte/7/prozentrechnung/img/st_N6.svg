@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 70" width="160" height="70"
-     role="img" aria-label="Durchgestrichene Rechnung">
+     role="img" aria-label="Zwei Angebote und ein Fragezeichen">
   <style>
     .akzent { fill: none; stroke: #B61E33; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
     .marke  { fill: #B61E33; }
@@ -17,6 +17,9 @@
       .text   { fill: #9aa1a9; }
     }
   </style>
-  <text class="text gross" x="22" y="44">300 · 2 = 600</text>
-  <path class="akzent" d="M18 54 L144 22"/>
+  <rect class="grau" x="14" y="16" width="44" height="34" rx="4"/>
+  <text class="text" x="20" y="38">3 für 2</text>
+  <rect class="akzent" x="96" y="16" width="44" height="34" rx="4"/>
+  <text class="text" x="102" y="38">−30 %</text>
+  <text class="text gross" x="70" y="42">?</text>
 </svg>
