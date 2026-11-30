@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "titel": "Trigonometrie – Training vor der Klassenarbeit",
+  "titel": "Trigonometrie",
   "fach": "mathe",
   "anrede": "du",
-  "hinweis": "Alle Stationen sind arbeitsrelevant. Bist du bei Pythagoras, der Innenwinkelsumme, ähnlichen Dreiecken oder beim Umformen unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt Pythagoras, Winkelsumme und Umformen auf. Die **neuen Themen** beginnen mit N1 und folgen dem Lernweg bis N8. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N1 und N2 (Einheitskreis), V2 nach N3 und N4 (rechtwinklige Dreiecke), V3 nach N5 bis N8 (beliebige Dreiecke). Ganz zum Schluss kannst du mit V4 (Probearbeit, 60 Minuten) wie in der Klassenarbeit üben – dort ohne Regelheft. Im Training schaffst du nicht alles – den Rest kannst du zu Hause bearbeiten. Taschenrechner (Gradmodus D) und Geodreieck sind erlaubt, außer im Tandem N6 (ohne Taschenrechner). Dein Regelheft mit den Checklists darfst du benutzen.",
+  "hinweis": "Alle Stationen sind arbeitsrelevant. Bist du bei Pythagoras, der Innenwinkelsumme, ähnlichen Dreiecken oder beim Umformen unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt Pythagoras, Winkelsumme und Umformen auf. Die **neuen Themen** beginnen mit N1 und folgen dem Lernweg bis N8. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N1 und N2 (Einheitskreis), V2 nach N3 und N4 (rechtwinklige Dreiecke), V3 nach N5 bis N8 (beliebige Dreiecke). Ganz zum Schluss kannst du mit V4 (Probearbeit, 60 Minuten) wie in der Klassenarbeit üben – dort ohne Regelheft. Du musst nicht alles bearbeiten – wähle nach deiner Selbsteinschätzung. Taschenrechner (Gradmodus D) und Geodreieck sind erlaubt, außer im Tandem N6 (ohne Taschenrechner). Dein Regelheft mit den Checklists darfst du benutzen.",
   "checkliste": [
     {
       "id": "g1",

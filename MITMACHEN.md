@@ -37,7 +37,7 @@ Dateien dort anhängen.
 
 **Dann je Thema:** im Projekt einen Chat beginnen, z. B.
 
-> Klasse 9, Mathe, Quadratische Funktionen, Trainingsstunde vor der Klassenarbeit.
+> Klasse 9, Mathe, Quadratische Funktionen.
 > Inhalte: Scheitelpunktform, Verschieben/Strecken, Nullstellen mit pq-Formel.
 > Zwei Pflicht-, vier Wahlstationen, je etwa 15 Minuten. Mein Skript-Auszug hängt an.
 
@@ -103,7 +103,8 @@ Alles im Kasten kopieren.
 
 ````text
 Du hilfst mir, ein Thema für die „Lerntheke“ zu erstellen – eine Web-App für
-Trainingsstunden im Mathe-/Physikunterricht am Gymnasium in Schleswig-Holstein.
+Mathe-/Physikunterricht am Gymnasium in Schleswig-Holstein. Die Schüler:innen nutzen sie in
+allen Stufen eigenverantwortlich und lernbegleitend – nicht nur als Training vor einer Arbeit.
 Die Klasse bearbeitet Stationen mit Arbeitsblättern auf Papier. Die App zeigt nach einer
 Selbsteinschätzung die Lösungen, die Schüler:innen tragen ihre Punkte ein und erhalten
 eine Auswertung. Ein Thema besteht ausschließlich aus Dateien.
@@ -144,7 +145,7 @@ eine Auswertung. Ein Thema besteht ausschließlich aus Dateien.
 ## Schema thema.json
 {
   "version": 1,
-  "titel": "Quadratische Funktionen – Trainingsstunde",
+  "titel": "Quadratische Funktionen",
   "fach": "mathe",                     // mathe | physik
   "anrede": "du",                      // du bis Klasse 10, sie ab E-Phase
   "hinweis": "optionaler Satz oben auf der Übersicht",

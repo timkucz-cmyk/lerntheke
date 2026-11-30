@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "titel": "Differenzialrechnung – Lerntheke vor der Klausur",
+  "titel": "Differenzialrechnung",
   "fach": "mathe",
   "anrede": "sie",
   "hinweis": "Alle Stationen sind klausurrelevant (Klausur 2). Sind Sie bei Grenzverhalten, Symmetrie, Nullstellen, Ableiten, Tangenten oder Änderungsraten unsicher, beginnen Sie mit den **Grundlagen**: G1 (Check-in) zeigt Ihnen, welcher Block noch fehlt, G2 frischt Ableiten und Tangenten auf. Die **neuen Themen** beginnen mit N1 (Diagnose) – die Lösungen von N1 empfehlen Ihnen passende Stationen – und folgen dem Lernweg bis N9. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N2 (Ableitung und Graph), V2 nach N3 (Funktionen untersuchen), V3 nach N4 bis N6 (Funktionen bestimmen), V4 nach N7 bis N9 (Anwenden) als Komplexaufgabe. N10 (Check-out) bearbeiten Sie am Ende – vergleichen Sie dann Ihre Punkte in N1 und N10. Ganz zum Schluss können Sie mit V5 (Probeklausur, 90 Minuten) unter Klausurbedingungen üben.",
@@ -935,7 +935,7 @@
         "c9"
       ],
       "kategorie": "neu",
-      "hinweis": "Am Ende der dritten Stunde bearbeiten. Ohne Hilfsmittel, 8 Minuten. Jede Aufgabe gehört zur gleich nummerierten Aufgabe aus N1 – vergleichen Sie in der Auswertung Ihre Punkte in N1 und N10.",
+      "hinweis": "Am Ende der Lerntheke bearbeiten. Ohne Hilfsmittel, 8 Minuten. Jede Aufgabe gehört zur gleich nummerierten Aufgabe aus N1 – vergleichen Sie in der Auswertung Ihre Punkte in N1 und N10.",
       "bild": "img/st_N10.svg",
       "pdf": "pdf/N10_Check-out.pdf",
       "aufgaben": [

@@ -11,8 +11,9 @@ aussieht, wie sie aussieht. Die **Anleitung zum Anlegen neuer Themen** steht in 
 
 ## 1. Worum es geht
 
-Eine statische Web-App für Lerntheken und Trainingsphasen im Mathe- und Physikunterricht
-der Oberstufe. Die Klasse arbeitet an Stationen mit Arbeitsblättern auf Papier; die App
+Eine statische Web-App für Lerntheken im Mathe- und Physikunterricht aller Stufen. Die
+Schüler:innen nutzen sie eigenverantwortlich und lernbegleitend. Die Klasse arbeitet an
+Stationen mit Arbeitsblättern auf Papier; die App
 führt durch den Ablauf, gibt die Lösungen erst nach der Selbsteinschätzung frei, sammelt
 die Punkte und wertet am Ende aus.
 
@@ -136,7 +137,7 @@ Vorher/Nachher-Vergleich als Gesichter von Rot über Gelb nach Grün auf.
 
 ## 6. Inhalte
 
-**Q1 Integralrechnung – Trainingswoche** (echtes Material):
+**Q1 Integralrechnung** (echtes Material):
 9 Stationen, 62 Aufgaben, 115 Punkte, Checkliste mit 11 Kompetenzen (3 davon als *später*
 markiert), drei Phasen im Lernweg.
 

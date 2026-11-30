@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "titel": "Quantenphysik – Trainingswoche",
+  "titel": "Quantenphysik",
   "fach": "physik",
   "anrede": "sie",
-  "hinweis": "Alle Stationen sind klausurrelevant (Klausur 1). Sind Sie bei Wellen und Interferenz, Energien in Elektronenvolt, Elektronen im elektrischen Feld, Impuls oder Wahrscheinlichkeiten unsicher, beginnen Sie mit den **Grundlagen**: G1 (Check-in) zeigt Ihnen, welcher Block noch fehlt, G2 frischt dieses Vorwissen auf. Die **neuen Themen** beginnen mit N1 (Photoeffekt) und folgen dem Lernweg bis N8. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N1 bis N3 (Licht als Teilchen), V2 nach N4 und N5 (Quantenobjekte und Wahrscheinlichkeit), V3 nach N6 und N7 (Deutung), V4 nach N8 (Elektronen) – V4 ist die Probeklausur (90 Minuten unter Klausurbedingungen, gut für die letzte Trainingsstunde oder zu Hause).",
+  "hinweis": "Alle Stationen sind klausurrelevant (Klausur 1). Sind Sie bei Wellen und Interferenz, Energien in Elektronenvolt, Elektronen im elektrischen Feld, Impuls oder Wahrscheinlichkeiten unsicher, beginnen Sie mit den **Grundlagen**: G1 (Check-in) zeigt Ihnen, welcher Block noch fehlt, G2 frischt dieses Vorwissen auf. Die **neuen Themen** beginnen mit N1 (Photoeffekt) und folgen dem Lernweg bis N8. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N1 bis N3 (Licht als Teilchen), V2 nach N4 und N5 (Quantenobjekte und Wahrscheinlichkeit), V3 nach N6 und N7 (Deutung), V4 nach N8 (Elektronen) – V4 ist die Probeklausur (90 Minuten unter Klausurbedingungen).",
   "checkliste": [
     {
       "id": "g1",

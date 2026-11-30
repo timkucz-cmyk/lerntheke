@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "titel": "Potenzen – Training vor dem Test",
+  "titel": "Potenzen",
   "fach": "mathe",
   "anrede": "du",
-  "hinweis": "Alle Stationen sind testrelevant. Bist du bei Potenzen, Brüchen, Quadratwurzeln oder Einheiten unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt genau diese Lücken auf. Die **neuen Themen** beginnen mit N1 und folgen dem Lernweg bis N9. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N1 bis N3 (Die Potenz), V2 nach N4 bis N7 (Potenzgesetze), V3 nach N8 und N9 (Wissenschaftliche Schreibweise). Im Training schaffst du nicht alles – wähle nach deiner Selbsteinschätzung. Der Test wird ohne Hilfsmittel geschrieben – rechne deshalb ohne Taschenrechner; nur in V1 bis V3 ist er erlaubt. Dein Regelheft darfst du in der Lerntheke benutzen. Ganz zum Schluss kannst du mit V4 (Probearbeit, 60 Minuten) wie im Test ganz ohne Hilfsmittel üben.",
+  "hinweis": "Alle Stationen sind testrelevant. Bist du bei Potenzen, Brüchen, Quadratwurzeln oder Einheiten unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt genau diese Lücken auf. Die **neuen Themen** beginnen mit N1 und folgen dem Lernweg bis N9. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N1 bis N3 (Die Potenz), V2 nach N4 bis N7 (Potenzgesetze), V3 nach N8 und N9 (Wissenschaftliche Schreibweise). Du musst nicht alles bearbeiten – wähle nach deiner Selbsteinschätzung. Der Test wird ohne Hilfsmittel geschrieben – rechne deshalb ohne Taschenrechner; nur in V1 bis V3 ist er erlaubt. Dein Regelheft darfst du in der Lerntheke benutzen. Ganz zum Schluss kannst du mit V4 (Probearbeit, 60 Minuten) wie im Test ganz ohne Hilfsmittel üben.",
   "checkliste": [
     {
       "id": "g1",
