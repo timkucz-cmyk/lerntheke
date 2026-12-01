@@ -15,7 +15,7 @@
     },
     {
       "id": "g3",
-      "text": "Proportionale und lineare Zuordnungen erkennen und die Steigung mit einem Steigungsdreieck sowie den y-Achsenabschnitt bestimmen"
+      "text": "Proportionale und lineare Funktionen erkennen und die Steigung mit einem Steigungsdreieck sowie den y-Achsenabschnitt bestimmen"
     },
     {
       "id": "g4",
@@ -164,7 +164,7 @@
           "label": "3a",
           "punkte": 1,
           "afb": "I",
-          "loesung": "Quotienten: $\\frac{5}{2} = \\frac{10}{4} = \\frac{15}{6} = \\frac{20}{8} = 2{,}5$.\n\nAlle Quotienten sind gleich: Die Zuordnung ist proportional (Graph: Gerade durch den Ursprung)."
+          "loesung": "Quotienten: $\\frac{5}{2} = \\frac{10}{4} = \\frac{15}{6} = \\frac{20}{8} = 2{,}5$.\n\nAlle Quotienten sind gleich: Die Funktion ist proportional (Graph: Gerade durch den Ursprung)."
         },
         {
           "id": "G1-3b",
@@ -397,7 +397,7 @@
           "label": "2",
           "punkte": 2,
           "afb": "I",
-          "loesung": "- (1) geradlinig gleichförmig\n- (2) krummlinig gleichförmig (das Tempo bleibt gleich)\n- (3) geradlinig beschleunigt\n- (4) geradlinig beschleunigt\n\nJe zwei richtige Zuordnungen 1 P. Hinweis: In der Oberstufe zählt auch eine Richtungsänderung als Beschleunigung – dann wäre (2) beschleunigt."
+          "loesung": "- (1) geradlinig gleichförmig\n- (2) krummlinig gleichförmig (das Tempo bleibt gleich)\n- (3) geradlinig beschleunigt\n- (4) geradlinig beschleunigt\n\nJe zwei richtige Angaben 1 P. Hinweis: In der Oberstufe zählt auch eine Richtungsänderung als Beschleunigung – dann wäre (2) beschleunigt."
         },
         {
           "id": "N2-3",
