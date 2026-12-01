@@ -339,7 +339,7 @@
           "label": "1a",
           "punkte": 3,
           "afb": "I",
-          "loesung": "Streifenbreite $\\Delta x=\\frac{4}{4}=1$.\n\nWeil f steigt, liegt der kleinste Wert jedes Streifens am linken, der größte am rechten Rand.\n\n$U_4=1\\cdot(1+1{,}5+3+5{,}5)=11$ (linke Randwerte)\n\n$O_4=1\\cdot(1{,}5+3+5{,}5+9)=19$ (rechte Randwerte)\n\nBewertung: je 1 P für $U_4$ und $O_4$, 1 P für die richtige Zuordnung der Randwerte."
+          "loesung": "Streifenbreite $\\Delta x=\\frac{4}{4}=1$.\n\nWeil f steigt, liegt der kleinste Wert jedes Streifens am linken, der größte am rechten Rand.\n\n$U_4=1\\cdot(1+1{,}5+3+5{,}5)=11$ (linke Randwerte)\n\n$O_4=1\\cdot(1{,}5+3+5{,}5+9)=19$ (rechte Randwerte)\n\nBewertung: je 1 P für $U_4$ und $O_4$, 1 P für die richtige Wahl der Randwerte."
         },
         {
           "id": "N1-1b",

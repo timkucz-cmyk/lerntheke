@@ -3,15 +3,15 @@
   "titel": "Lineare Funktionen",
   "fach": "mathe",
   "anrede": "du",
-  "hinweis": "Alle Stationen sind wichtig für die Klassenarbeit. Bist du bei Zuordnungen, im Koordinatensystem, bei Termen oder Gleichungen unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt genau diese Lücken auf. Die **neuen Themen** beginnen mit N1 und folgen dem Lernweg bis N8. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N1 bis N2 (Funktionen und Steigung), V2 nach N3 (Funktionsgleichung), V3 nach N4 bis N8 (Nullstellen und Schnittpunkte). Ohne Taschenrechner. Geodreieck bereitlegen; dein Regelheft darfst du benutzen. Ganz zum Schluss kannst du mit V4 (Probearbeit, 60 Minuten) wie in der Klassenarbeit üben – dort ohne Regelheft, Teil B mit Taschenrechner.",
+  "hinweis": "Alle Stationen sind wichtig für die Klassenarbeit. Bist du bei Funktionen aus Klasse 7, im Koordinatensystem, bei Termen oder Gleichungen unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt genau diese Lücken auf. Die **neuen Themen** beginnen mit N1 und folgen dem Lernweg bis N8. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N1 bis N2 (Funktionen und Steigung), V2 nach N3 (Funktionsgleichung), V3 nach N4 bis N8 (Nullstellen und Schnittpunkte). Ohne Taschenrechner. Geodreieck bereitlegen; dein Regelheft darfst du benutzen. Ganz zum Schluss kannst du mit V4 (Probearbeit, 60 Minuten) wie in der Klassenarbeit üben – dort ohne Regelheft, Teil B mit Taschenrechner.",
   "checkliste": [
     {
       "id": "g1",
-      "text": "Zuordnungen mit einer Wertetabelle und einer Formel beschreiben"
+      "text": "Funktionen mit einer Wertetabelle und einer Funktionsgleichung beschreiben"
     },
     {
       "id": "g2",
-      "text": "Punkte im Koordinatensystem ablesen und eintragen und Zuordnungen als Graph darstellen"
+      "text": "Punkte im Koordinatensystem ablesen und eintragen und Funktionen als Graph darstellen"
     },
     {
       "id": "g3",
@@ -27,7 +27,7 @@
     },
     {
       "id": "c1",
-      "text": "Eine Zuordnung als Funktion erkennen (jedem x-Wert genau ein y-Wert)"
+      "text": "Erkennen, ob ein Zusammenhang eine Funktion ist (zu jedem x-Wert genau ein y-Wert)"
     },
     {
       "id": "c2",
@@ -163,7 +163,7 @@
           "label": "2b",
           "punkte": 1,
           "afb": "II",
-          "loesung": "Punkte aus der Tabelle eintragen, z. B. $(2 \\mid 5)$, $(4 \\mid 10)$ und $(10 \\mid 25)$; dazu $(0 \\mid 0)$. Alle Punkte liegen auf einer Geraden durch den Ursprung (proportionale Zuordnung).\n\nAchtung: 25 kg liegen bei 5 cm, nicht bei 25 cm. Weil es nur ganze Pakete gibt, sind genau genommen nur die Punkte sinnvoll; die Gerade zeigt, dass sie auf einer Linie liegen.\n\nÜben: **G2** Aufgabe 2.",
+          "loesung": "Punkte aus der Tabelle eintragen, z. B. $(2 \\mid 5)$, $(4 \\mid 10)$ und $(10 \\mid 25)$; dazu $(0 \\mid 0)$. Alle Punkte liegen auf einer Geraden durch den Ursprung (proportionale Funktion).\n\nAchtung: 25 kg liegen bei 5 cm, nicht bei 25 cm. Weil es nur ganze Pakete gibt, sind genau genommen nur die Punkte sinnvoll; die Gerade zeigt, dass sie auf einer Linie liegen.\n\nÜben: **G2** Aufgabe 2.",
           "loesung_bild": "img/G1-2b.png"
         },
         {
@@ -239,7 +239,7 @@
         "g5"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Hier übst du das Vorwissen aus Klasse 7 und aus „Terme und Gleichungen“. Wähle die Aufgaben, die zu deinen Lücken aus G1 passen: 1 Zuordnungen mit Formeln, 2 Koordinaten, 3 Terme, 4 Termwerte, 5 Gleichungen.",
+      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Hier übst du das Vorwissen aus Klasse 7 und aus „Terme und Gleichungen“. Wähle die Aufgaben, die zu deinen Lücken aus G1 passen: 1 Funktionen mit Formeln, 2 Koordinaten, 3 Terme, 4 Termwerte, 5 Gleichungen.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Auffrischen_Koordinaten_Terme.pdf",
       "aufgaben": [
@@ -317,14 +317,14 @@
           "label": "1a",
           "punkte": 1,
           "afb": "I",
-          "loesung": "**A** und **C** sind Funktionen: Jeder Sorte ist genau ein Preis zugeordnet, und jeder Anzahl Kugeln genau ein Gesamtpreis (z. B. 2 Kugeln → 3,60 €).\n\nB ist keine Funktion."
+          "loesung": "**A** und **C** sind Funktionen: Zu jeder Sorte gehört genau ein Preis und zu jeder Anzahl Kugeln genau ein Gesamtpreis (z. B. 2 Kugeln → 3,60 €).\n\nB ist keine Funktion."
         },
         {
           "id": "N1-1b",
           "label": "1b",
           "punkte": 1,
           "afb": "II",
-          "loesung": "Bei B gehören zum Preis 1,80 € **zwei** Sorten: Vanille und Schokolade. Bei einer Funktion muss jedem Wert der ersten Größe **genau ein** Wert der zweiten Größe zugeordnet sein. Deshalb ist B keine Funktion."
+          "loesung": "Bei B gehören zum Preis 1,80 € **zwei** Sorten: Vanille und Schokolade. Bei einer Funktion muss zu jedem Wert der ersten Größe **genau ein** Wert der zweiten Größe gehören. Deshalb ist B keine Funktion."
         },
         {
           "id": "N1-2a",
@@ -407,7 +407,7 @@
           "label": "1c",
           "punkte": 2,
           "afb": "II",
-          "loesung": "Bei einer Funktion gehört zu jedem Wert der ersten Größe **genau ein** Wert der zweiten Größe (1 P).\n\nZum Wasserstand 2 m gehören aber vier Uhrzeiten (5, 11, 17 und 23 Uhr). Also ist die Zuordnung keine Funktion (1 P)."
+          "loesung": "Bei einer Funktion gehört zu jedem Wert der ersten Größe **genau ein** Wert der zweiten Größe (1 P).\n\nZum Wasserstand 2 m gehören aber vier Uhrzeiten (5, 11, 17 und 23 Uhr). Also ist dieser Zusammenhang keine Funktion (1 P)."
         },
         {
           "id": "N2-2a",
@@ -812,7 +812,7 @@
           "label": "5",
           "punkte": 2,
           "afb": "III",
-          "loesung": "Nina hat **nicht recht**.\n\n$m = \\frac{4 - 4}{3 - 0} = \\frac{0}{3} = 0$. Die Gerade hat die Steigung 0, sie verläuft waagerecht (1 P).\n\nMit $b = 4$ lautet die Funktionsgleichung $f(x) = 0 \\cdot x + 4$, also $f(x) = 4$. Jeder Stelle wird genau der Wert 4 zugeordnet – das ist eine lineare Funktion (1 P).\n\nMerke: $m = 0$ bedeutet eine waagerechte Gerade mit $f(x) = b$."
+          "loesung": "Nina hat **nicht recht**.\n\n$m = \\frac{4 - 4}{3 - 0} = \\frac{0}{3} = 0$. Die Gerade hat die Steigung 0, sie verläuft waagerecht (1 P).\n\nMit $b = 4$ lautet die Funktionsgleichung $f(x) = 0 \\cdot x + 4$, also $f(x) = 4$. Zu jeder Stelle gehört genau der Wert 4 – das ist eine lineare Funktion (1 P).\n\nMerke: $m = 0$ bedeutet eine waagerechte Gerade mit $f(x) = b$."
         }
       ]
     },

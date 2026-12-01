@@ -3,7 +3,7 @@
   "titel": "Kräfte",
   "fach": "physik",
   "anrede": "du",
-  "hinweis": "Alle Stationen sind testrelevant, auch die Grundlagen. Bist du beim Umrechnen von Einheiten, beim Zeichnen mit Maßstab, bei proportionalen Zuordnungen, beim Auflösen von Gleichungen oder bei Magneten unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt genau diese Lücken auf. Die **neuen Themen** beginnen mit N1 (Diagnose) – die Lösungen von N1 empfehlen dir passende Stationen – und folgen dem Lernweg. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N2 bis N4, V2 nach N5 bis N6, V3 nach N7 bis N10. N11 (Check-out) bearbeitest du am Ende – vergleiche dann deine Punkte in N1 und N11. Ganz zum Schluss prüft V4 (Probearbeit, 60 Minuten) alles wie im Test. Lege Taschenrechner und Geodreieck bereit; dein Regelheft darfst du benutzen. Zeichnungen machst du direkt in den Vorlagen im Arbeitsblatt auf dem iPad: Längen bestimmst du durch Kästchenzählen oder an den Messkreisen um den Angriffspunkt, Winkel an der vorgedruckten Winkelskala.",
+  "hinweis": "Alle Stationen sind testrelevant, auch die Grundlagen. Bist du beim Umrechnen von Einheiten, beim Zeichnen mit Maßstab, bei proportionalen Funktionen, beim Auflösen von Gleichungen oder bei Magneten unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt genau diese Lücken auf. Die **neuen Themen** beginnen mit N1 (Diagnose) – die Lösungen von N1 empfehlen dir passende Stationen – und folgen dem Lernweg. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N2 bis N4, V2 nach N5 bis N6, V3 nach N7 bis N10. N11 (Check-out) bearbeitest du am Ende – vergleiche dann deine Punkte in N1 und N11. Ganz zum Schluss prüft V4 (Probearbeit, 60 Minuten) alles wie im Test. Lege Taschenrechner und Geodreieck bereit; dein Regelheft darfst du benutzen. Zeichnungen machst du direkt in den Vorlagen im Arbeitsblatt auf dem iPad: Längen bestimmst du durch Kästchenzählen oder an den Messkreisen um den Angriffspunkt, Winkel an der vorgedruckten Winkelskala.",
   "checkliste": [
     {
       "id": "g1",
@@ -15,7 +15,7 @@
     },
     {
       "id": "g3",
-      "text": "Proportionale Zuordnungen in Tabellen und Graphen erkennen und mit dem Proportionalitätsfaktor rechnen"
+      "text": "Proportionale Funktionen in Tabellen und Graphen erkennen und mit dem Proportionalitätsfaktor rechnen"
     },
     {
       "id": "g4",
@@ -170,7 +170,7 @@
           "label": "3a",
           "punkte": 1,
           "afb": "I",
-          "loesung": "$\\frac{3{,}0}{2} = \\frac{6{,}0}{4} = \\frac{9{,}0}{6} = \\frac{15{,}0}{10} = 1{,}5$\n\nAlle Quotienten sind gleich (quotientengleich): Die Zuordnung ist proportional, der Proportionalitätsfaktor ist $1{,}5\\,\\frac{\\mathrm{kg}}{\\text{Flasche}}$."
+          "loesung": "$\\frac{3{,}0}{2} = \\frac{6{,}0}{4} = \\frac{9{,}0}{6} = \\frac{15{,}0}{10} = 1{,}5$\n\nAlle Quotienten sind gleich (quotientengleich): Die Funktion ist proportional, der Proportionalitätsfaktor ist $1{,}5\\,\\frac{\\mathrm{kg}}{\\text{Flasche}}$."
         },
         {
           "id": "G1-3b",
