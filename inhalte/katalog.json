@@ -135,6 +135,13 @@
           "fach": "physik",
           "aktiv": true,
           "beschreibung": "Magnete und Feldlinien, Erdmagnetfeld, Ørsted-Versuch, Feld von Leiter und Spule, Linke-Faust-Regel, Elektromagnet, magnetische Flussdichte, Spulenformel, Lorentzkraft, Linke-Hand-Regel, Elektromotor"
+        },
+        {
+          "id": "wahrscheinlichkeit",
+          "name": "Wahrscheinlichkeitsrechnung – Lerntheke",
+          "fach": "mathe",
+          "aktiv": true,
+          "beschreibung": "Zufallsexperimente, relative Häufigkeit und Simulation, Laplace-Experimente, Baumdiagramme, Pfadregeln, Gegenereignis"
         }
       ]
     },
