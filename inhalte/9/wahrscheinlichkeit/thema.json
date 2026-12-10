@@ -1,0 +1,1401 @@
+{
+  "version": 1,
+  "titel": "Wahrscheinlichkeitsrechnung",
+  "fach": "mathe",
+  "anrede": "du",
+  "hinweis": "Alle Stationen sind wichtig für die Klassenarbeit. Bist du bei Brüchen, Prozent oder relativen Häufigkeiten unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt genau diese Lücken auf. Die **neuen Themen** beginnen mit N1 und folgen dem Lernweg bis N9. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N1 bis N3, V2 nach N4 bis N5, V3 nach N6 bis N9. Den Taschenrechner benutzt du nur in N3, N8, V1 bis V3 und in Teil B von V4. Für N3 brauchst du zwei Spielwürfel und ein Tablet mit Tabellenkalkulation. Ganz zum Schluss kannst du mit V4 (Probearbeit, 60 Minuten) wie in der Klassenarbeit üben.",
+  "checkliste": [
+    {
+      "id": "g1",
+      "text": "Brüche, Dezimalzahlen und Prozentangaben ineinander umwandeln"
+    },
+    {
+      "id": "g2",
+      "text": "Brüche kürzen, der Größe nach ordnen und addieren"
+    },
+    {
+      "id": "g3",
+      "text": "Absolute und relative Häufigkeiten bestimmen"
+    },
+    {
+      "id": "g4",
+      "text": "Anteile von Anteilen berechnen (Brüche multiplizieren)"
+    },
+    {
+      "id": "g5",
+      "text": "Anteile zu 1 bzw. 100 % ergänzen"
+    },
+    {
+      "id": "c1",
+      "text": "Zufallsexperimente erkennen und Ergebnis, Ergebnismenge und Ereignis unterscheiden und angeben"
+    },
+    {
+      "id": "c2",
+      "text": "Relative Häufigkeiten als Schätzwerte für Wahrscheinlichkeiten nutzen (genauer bei vielen Durchführungen) und damit Prognosen machen"
+    },
+    {
+      "id": "c3",
+      "text": "Zufallsexperimente durchführen, mit einer Tabellenkalkulation simulieren und auswerten"
+    },
+    {
+      "id": "c4",
+      "text": "Beurteilen, ob ein Zufallsexperiment ein Laplace-Experiment ist"
+    },
+    {
+      "id": "c5",
+      "text": "Wahrscheinlichkeiten bei Laplace-Experimenten berechnen und zu einer Wahrscheinlichkeit ein passendes Ereignis angeben"
+    },
+    {
+      "id": "c6",
+      "text": "Mehrstufige Zufallsexperimente mit einem Baumdiagramm darstellen – mit und ohne Zurücklegen"
+    },
+    {
+      "id": "c7",
+      "text": "Wahrscheinlichkeiten von Ergebnissen mit der 1. Pfadregel (Produktregel) berechnen"
+    },
+    {
+      "id": "c8",
+      "text": "Wahrscheinlichkeiten von Ereignissen mit der 2. Pfadregel (Summenregel) berechnen"
+    },
+    {
+      "id": "c9",
+      "text": "Das Gegenereignis bilden und P(Ā) = 1 − P(A) nutzen, besonders bei „mindestens einmal“"
+    },
+    {
+      "id": "c10",
+      "text": "Sachsituationen mit einem geeigneten (auch verkürzten) Baumdiagramm modellieren und Aussagen beurteilen"
+    }
+  ],
+  "phasen": [
+    {
+      "id": "p0",
+      "name": "Grundlagen",
+      "untertitel": "Vorwissen: Brüche, Prozent, Häufigkeiten",
+      "farbe": "neutral",
+      "checkliste": [
+        "g1",
+        "g2",
+        "g3",
+        "g4",
+        "g5"
+      ]
+    },
+    {
+      "id": "p1",
+      "name": "Zufall und relative Häufigkeit",
+      "untertitel": "Begriffe, Schätzwerte, Simulationen",
+      "farbe": "blau",
+      "checkliste": [
+        "c1",
+        "c2",
+        "c3"
+      ]
+    },
+    {
+      "id": "p2",
+      "name": "Laplace-Experimente",
+      "untertitel": "Gleich wahrscheinliche Ergebnisse",
+      "farbe": "orange",
+      "checkliste": [
+        "c4",
+        "c5"
+      ]
+    },
+    {
+      "id": "p3",
+      "name": "Mehrstufige Zufallsexperimente",
+      "untertitel": "Baumdiagramm, Pfadregeln, Gegenereignis",
+      "farbe": "gruen",
+      "checkliste": [
+        "c6",
+        "c7",
+        "c8",
+        "c9",
+        "c10"
+      ]
+    }
+  ],
+  "abschluss": "Klassenarbeit",
+  "stationen": [
+    {
+      "id": "G1",
+      "titel": "Check-in: Grundlagen",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 20,
+      "hilfsmittel": "ohne Taschenrechner",
+      "checkliste": [
+        "g1",
+        "g2",
+        "g3",
+        "g4",
+        "g5"
+      ],
+      "kategorie": "grundlagen",
+      "hinweis": "Einzelarbeit, ohne Taschenrechner, 20 Minuten für alle Blöcke. Die Aufgaben 1 bis 5 gehören zu den Grundlagen g1 bis g5 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2.",
+      "bild": "img/st_G1.svg",
+      "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
+      "aufgaben": [
+        {
+          "id": "G1-1a",
+          "label": "1a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$\\frac{3}{5} = \\frac{6}{10} = 0{,}6 = 60\\,\\%$\n\n$\\frac{7}{20} = \\frac{35}{100} = 0{,}35 = 35\\,\\%$\n\nTipp: Erweitere auf den Nenner 10 oder 100."
+        },
+        {
+          "id": "G1-1b",
+          "label": "1b",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$45\\,\\% = \\frac{45}{100} = \\frac{9}{20}$\n\n$0{,}375 = \\frac{375}{1000} = \\frac{3}{8}$ (gekürzt mit 125)\n\nÜben: **G2** Aufgabe 1."
+        },
+        {
+          "id": "G1-2a",
+          "label": "2a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "Erst gleichnamig machen:\n\n$\\frac{1}{6} + \\frac{1}{4} = \\frac{2}{12} + \\frac{3}{12} = \\frac{5}{12}$\n\n$\\frac{3}{10} + \\frac{2}{5} = \\frac{3}{10} + \\frac{4}{10} = \\frac{7}{10}$"
+        },
+        {
+          "id": "G1-2b",
+          "label": "2b",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Als Dezimalzahlen: $\\frac{2}{3} \\approx 0{,}667$, $\\frac{5}{8} = 0{,}625$.\n\n$$\\frac{5}{8} < \\frac{2}{3} < 0{,}7$$\n\nÜben: **G2** Aufgabe 2."
+        },
+        {
+          "id": "G1-3a",
+          "label": "3a",
+          "punkte": 2,
+          "afb": "I",
+          "loesung": "Vegetarisch: $160 - 72 - 48 = 40$ Brötchen (absolute Häufigkeit).\n\nRelative Häufigkeit = absolute Häufigkeit : Gesamtzahl:\n\n- Käse: $\\frac{72}{160} = \\frac{9}{20} = 45\\,\\%$\n- Salami: $\\frac{48}{160} = \\frac{3}{10} = 30\\,\\%$\n- vegetarisch: $\\frac{40}{160} = \\frac{1}{4} = 25\\,\\%$\n\nKontrolle: $45\\,\\% + 30\\,\\% + 25\\,\\% = 100\\,\\%$."
+        },
+        {
+          "id": "G1-3b",
+          "label": "3b",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "$\\frac{84}{200} = \\frac{42}{100} = 42\\,\\%$ – das ist weniger als $45\\,\\%$. Der Anteil ist gesunken, obwohl mehr Käsebrötchen verkauft wurden (absolute Häufigkeit 84 statt 72).\n\nÜben: **G2** Aufgabe 3."
+        },
+        {
+          "id": "G1-4a",
+          "label": "4a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "„von“ heißt „mal“: $\\frac{2}{3} \\cdot \\frac{3}{4} = \\frac{6}{12} = \\frac{1}{2}$, also $\\frac{1}{2}\\,\\mathrm{kg}$ Mehl."
+        },
+        {
+          "id": "G1-4b",
+          "label": "4b",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Ein Viertel von $40\\,\\%$: $\\frac{1}{4} \\cdot 0{,}4 = 0{,}1 = 10\\,\\%$ aller Mitglieder.\n\nÜben: **G2** Aufgabe 4."
+        },
+        {
+          "id": "G1-5a",
+          "label": "5a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$1 - 0{,}46 = 0{,}54$\n\n$1 - \\frac{3}{11} = \\frac{11}{11} - \\frac{3}{11} = \\frac{8}{11}$\n\n$100\\,\\% - 7{,}5\\,\\% = 92{,}5\\,\\%$"
+        },
+        {
+          "id": "G1-5b",
+          "label": "5b",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Tomaten und Paprika: $\\frac{3}{8} + \\frac{1}{4} = \\frac{3}{8} + \\frac{2}{8} = \\frac{5}{8}$.\n\nKräuter: $1 - \\frac{5}{8} = \\frac{3}{8}$ der Fläche.\n\nÜben: **G2** Aufgabe 5."
+        }
+      ]
+    },
+    {
+      "id": "G2",
+      "titel": "Auffrischen: Brüche, Prozent, Häufigkeiten",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 20,
+      "hilfsmittel": "ohne Taschenrechner",
+      "checkliste": [
+        "g1",
+        "g2",
+        "g3",
+        "g4",
+        "g5"
+      ],
+      "kategorie": "grundlagen",
+      "hinweis": "Einzelarbeit, ohne Taschenrechner, 20 Minuten. Aufgabe k übt die Lücken aus Block k von G1 – wähle die Aufgaben, die zu deinen Lücken passen.",
+      "bild": "img/st_G2.svg",
+      "pdf": "pdf/G2_Auffrischen.pdf",
+      "aufgaben": [
+        {
+          "id": "G2-1a",
+          "label": "1a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$0{,}08 = \\frac{8}{100} = 8\\,\\%$, gekürzt mit 4: $\\frac{8}{100} = \\frac{2}{25}$."
+        },
+        {
+          "id": "G2-1b",
+          "label": "1b",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$\\frac{1}{8} = 1 : 8 = 0{,}125 = 12{,}5\\,\\%$ (Merkhilfe: $\\frac{1}{4} = 0{,}25$, davon die Hälfte)."
+        },
+        {
+          "id": "G2-2a",
+          "label": "2a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$\\frac{2}{9} + \\frac{1}{3} = \\frac{2}{9} + \\frac{3}{9} = \\frac{5}{9}$"
+        },
+        {
+          "id": "G2-2b",
+          "label": "2b",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Hauptnenner 24: $\\frac{5}{12} + \\frac{3}{8} = \\frac{10}{24} + \\frac{9}{24} = \\frac{19}{24}$ (lässt sich nicht kürzen)."
+        },
+        {
+          "id": "G2-3a",
+          "label": "3a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$250 - 110 - 75 = 65$ Spiele."
+        },
+        {
+          "id": "G2-3b",
+          "label": "3b",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "- Bücher: $\\frac{110}{250} = \\frac{44}{100} = 44\\,\\%$\n- Hörbücher: $\\frac{75}{250} = \\frac{30}{100} = 30\\,\\%$\n- Spiele: $\\frac{65}{250} = \\frac{26}{100} = 26\\,\\%$\n\nKontrolle: zusammen $100\\,\\%$."
+        },
+        {
+          "id": "G2-4a",
+          "label": "4a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$\\frac{3}{4} \\cdot \\frac{2}{5} = \\frac{6}{20} = \\frac{3}{10}$"
+        },
+        {
+          "id": "G2-4b",
+          "label": "4b",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "$\\frac{2}{5} \\cdot \\frac{5}{8} = \\frac{10}{40} = \\frac{1}{4}$ aller Gäste, also $\\frac{1}{4} \\cdot 240 = 60$ Großeltern."
+        },
+        {
+          "id": "G2-5a",
+          "label": "5a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$1 - 0{,}07 = 0{,}93$\n\n$100\\,\\% - 37{,}5\\,\\% = 62{,}5\\,\\%$"
+        },
+        {
+          "id": "G2-5b",
+          "label": "5b",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "$100\\,\\% - 15\\,\\% - 60\\,\\% = 25\\,\\%$ der Spiele enden unentschieden."
+        }
+      ]
+    },
+    {
+      "id": "N1",
+      "titel": "Zufallsexperimente und Ereignisse",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 20,
+      "hilfsmittel": "ohne Taschenrechner",
+      "checkliste": [
+        "c1"
+      ],
+      "kategorie": "neu",
+      "hinweis": "Einzelarbeit, ohne Taschenrechner, 20 Minuten. Lies zuerst den Kasten mit den Fachbegriffen.",
+      "bild": "img/st_N1.svg",
+      "pdf": "pdf/N1_Zufallsexperimente.pdf",
+      "aufgaben": [
+        {
+          "id": "N1-1a",
+          "label": "1a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "① und ③ sind Zufallsexperimente."
+        },
+        {
+          "id": "N1-1b",
+          "label": "1b",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Bei ② steht das Ergebnis vorher fest (56), bei ④ ebenfalls (6:30 Uhr, wenn der Wecker funktioniert). Es gibt jeweils nur ein mögliches Ergebnis – nichts ist vom Zufall abhängig."
+        },
+        {
+          "id": "N1-2a",
+          "label": "2a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$\\{1;\\,2;\\,3;\\,4\\}$"
+        },
+        {
+          "id": "N1-2b",
+          "label": "2b",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "E $= \\{2;\\,3;\\,4\\}$"
+        },
+        {
+          "id": "N1-3a",
+          "label": "3a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "A $= \\{2;\\,3;\\,5;\\,7\\}$. Die 0 und die 1 sind keine Primzahlen, $9 = 3 \\cdot 3$ auch nicht."
+        },
+        {
+          "id": "N1-3b",
+          "label": "3b",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Zum Beispiel „Die Ziffer ist durch 5 teilbar“ (auch 0 ist durch 5 teilbar) oder „Die Ziffer ist 0 oder 5“."
+        },
+        {
+          "id": "N1-3c",
+          "label": "3c",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "B $= \\{0;\\,2;\\,4;\\,6;\\,8\\}$, C $= \\{7;\\,8;\\,9\\}$.\n\n- „gerade und größer als 6“: beides muss gelten → $\\{8\\}$\n- „gerade oder größer als 6“: mindestens eines muss gelten → $\\{0;\\,2;\\,4;\\,6;\\,7;\\,8;\\,9\\}$"
+        },
+        {
+          "id": "N1-4",
+          "label": "4",
+          "punkte": 1,
+          "afb": "III",
+          "loesung": "Jedes einzelne Ergebnis ist schon ein Ereignis: $\\{1\\}$, $\\{2\\}$, $\\{3\\}$, $\\{4\\}$ – das sind bereits vier. Dazu kommen Ereignisse aus mehreren Ergebnissen, z. B. „gerade Zahl“ $= \\{2;\\,4\\}$ oder E aus Aufgabe 2. Also gibt es mehr als vier Ereignisse (insgesamt sogar 16 – das musst du nicht zählen)."
+        }
+      ]
+    },
+    {
+      "id": "N2",
+      "titel": "Relative Häufigkeit und Wahrscheinlichkeit",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 20,
+      "hilfsmittel": "ohne Taschenrechner",
+      "checkliste": [
+        "c2",
+        "g3",
+        "g1"
+      ],
+      "kategorie": "neu",
+      "hinweis": "Einzelarbeit, ohne Taschenrechner, 20 Minuten. Unterscheide genau: Die relative Häufigkeit misst, was passiert ist – die Wahrscheinlichkeit sagt vorher, was zu erwarten ist.",
+      "bild": "img/st_N2.svg",
+      "pdf": "pdf/N2_Relative_Haeufigkeit.pdf",
+      "aufgaben": [
+        {
+          "id": "N2-1a",
+          "label": "1a",
+          "punkte": 2,
+          "afb": "I",
+          "loesung": "$h(S) = \\frac{H(S)}{n}$:\n\n| n | 20 | 100 | 500 | 2000 |\n|---|---|---|---|---|\n| $h(S)$ | $\\frac{15}{20} = 0{,}75$ | $\\frac{68}{100} = 0{,}68$ | $\\frac{355}{500} = 0{,}71$ | $\\frac{1420}{2000} = 0{,}71$ |"
+        },
+        {
+          "id": "N2-1b",
+          "label": "1b",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Bei wenigen Würfen schwankt $h(S)$ noch stark (0,75, dann 0,68). Bei vielen Würfen stabilisiert sich $h(S)$ bei $0{,}71$ (Gesetz der großen Zahlen).\n\nSchätzwert: $P(S) \\approx 0{,}71 = 71\\,\\%$."
+        },
+        {
+          "id": "N2-1c",
+          "label": "1c",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$P(U) \\approx \\frac{460}{2000} = 0{,}23$ und $P(O) \\approx \\frac{120}{2000} = 0{,}06$.\n\nKontrolle: $0{,}71 + 0{,}23 + 0{,}06 = 1$ – jeder Wurf endet auf genau eine der drei Arten."
+        },
+        {
+          "id": "N2-1d",
+          "label": "1d",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Erwartete Anzahl $\\approx P(U) \\cdot n = 0{,}23 \\cdot 300 = 69$.\n\nEr landet etwa 70-mal mit der Öffnung nach unten – genau vorhersagen lässt sich das nicht."
+        },
+        {
+          "id": "N2-2",
+          "label": "2",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "Die Aussage verwechselt relative Häufigkeit und Wahrscheinlichkeit. $5\\,\\%$ und $8\\,\\%$ sind relative Häufigkeiten aus kurzen Versuchsreihen – sie schwanken zufällig.\n\nDie Wahrscheinlichkeit $P(O)$ hängt nur vom Becher und von der Wurfart ab und bleibt gleich. Bei vielen Würfen pendelt sich $h(O)$ bei etwa $6\\,\\%$ ein. Die Aussage ist also falsch."
+        },
+        {
+          "id": "N2-3",
+          "label": "3",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Nein. Bei 12 Würfen erwartet man zwar etwa $\\frac{1}{6} \\cdot 12 = 2$ Sechsen, aber bei so wenigen Würfen sind große Abweichungen normal. Ob der Würfel unfair ist, zeigt erst eine sehr lange Versuchsreihe."
+        }
+      ]
+    },
+    {
+      "id": "N3",
+      "titel": "Experimentieren und simulieren",
+      "typ": "wahl",
+      "sozialform": "partner",
+      "dauer_min": 25,
+      "hilfsmittel": "Taschenrechner, zwei Spielwürfel, Tablet mit Tabellenkalkulation",
+      "checkliste": [
+        "c3",
+        "c2",
+        "g3"
+      ],
+      "kategorie": "neu",
+      "hinweis": "Partnerarbeit, 25 Minuten. Zu zweit braucht ihr zwei Spielwürfel, einen Taschenrechner und ein Tablet mit Tabellenkalkulation (z. B. Numbers oder Excel). Wer mag, baut die Simulation aus Aufgabe 2 zum Schluss selbst nach.",
+      "bild": "img/st_N3.svg",
+      "pdf": "pdf/N3_Simulieren.pdf",
+      "aufgaben": [
+        {
+          "id": "N3-1a",
+          "label": "1a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$\\{0;\\,1;\\,2;\\,3;\\,4;\\,5\\}$ – größer als $6 - 1 = 5$ kann die Differenz nicht werden."
+        },
+        {
+          "id": "N3-1b",
+          "label": "1b",
+          "punkte": 2,
+          "afb": "I",
+          "loesung": "Eure Zahlen sind zufällig, kontrolliert so:\n\n- Die absoluten Häufigkeiten ergeben zusammen 30.\n- $h = \\frac{H}{30}$, z. B. $H(1) = 9$ ergibt $h(1) = \\frac{9}{30} = 0{,}3$.\n- Die relativen Häufigkeiten ergeben zusammen 1.\n\nEin möglicher Verlauf: $D = 0$: 5-mal, $D = 1$: 9-mal, $D = 2$: 6-mal, $D = 3$: 5-mal, $D = 4$: 3-mal, $D = 5$: 2-mal."
+        },
+        {
+          "id": "N3-1c",
+          "label": "1c",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "$D = 1$ tritt am häufigsten auf. Begründung: Für $D = 1$ gibt es viele Würfelpaare: (1; 2), (2; 3), (3; 4), (4; 5), (5; 6) und dieselben umgekehrt – das sind 10. Für $D = 5$ gibt es nur (1; 6) und (6; 1)."
+        },
+        {
+          "id": "N3-2a",
+          "label": "2a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$h = \\frac{H}{1000}$:\n\n| D | 0 | 1 | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|---|---|\n| $h(D)$ | 0,171 | 0,279 | 0,219 | 0,167 | 0,109 | 0,055 |"
+        },
+        {
+          "id": "N3-2b",
+          "label": "2b",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Vergleich: Bei beiden kommt $D = 1$ wahrscheinlich am häufigsten vor, eure Werte weichen aber stärker voneinander ab und können sogar eine andere Reihenfolge haben.\n\nDen Werten der Simulation vertraut man mehr: Nach dem Gesetz der großen Zahlen sind relative Häufigkeiten aus 1000 Durchgängen viel stabiler als aus 30 Würfen."
+        },
+        {
+          "id": "N3-2c",
+          "label": "2c",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "„Höchstens 1“ heißt $D = 0$ oder $D = 1$: $P \\approx \\frac{171 + 279}{1000} = \\frac{450}{1000} = 0{,}45$."
+        },
+        {
+          "id": "N3-2d",
+          "label": "2d",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "Die Aussage stimmt nur teilweise. ZUFALLSBEREICH(1;6) liefert jede Zahl mit derselben Wahrscheinlichkeit – die Simulation verhält sich wie ein fairer Würfel. Für faire Würfel liefert sie in kurzer Zeit sehr viele Durchführungen und damit gute Schätzwerte.\n\nGrenze: Die Simulation setzt faire Würfel voraus. Ob ein bestimmter echter Würfel fair ist, kann sie nicht zeigen – dafür muss man ihn selbst sehr oft werfen."
+        }
+      ]
+    },
+    {
+      "id": "N4",
+      "titel": "Laplace-Experimente",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 20,
+      "hilfsmittel": "ohne Taschenrechner",
+      "checkliste": [
+        "c4",
+        "c5",
+        "g2"
+      ],
+      "kategorie": "neu",
+      "hinweis": "Einzelarbeit, ohne Taschenrechner, 20 Minuten. Frage dich immer zuerst: Sind alle Ergebnisse gleich wahrscheinlich?",
+      "bild": "img/st_N4.svg",
+      "pdf": "pdf/N4_Laplace.pdf",
+      "aufgaben": [
+        {
+          "id": "N4-1",
+          "label": "1",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "- ① ja: Das Tetraeder ist symmetrisch, jede Zahl ist gleich wahrscheinlich.\n- ② nein: Der Becher landet viel häufiger auf der Seite (vgl. N2).\n- ③ nein: Die Buchstaben sind unterschiedlich oft vorhanden (T dreimal, K einmal).\n- ④ nein: Die Monate haben unterschiedlich viele Tage.\n\nJe Experiment mit Begründung 0,5 P."
+        },
+        {
+          "id": "N4-2a",
+          "label": "2a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "3 von 9 Plättchen tragen ein T: $P(\\text{T}) = \\frac{3}{9} = \\frac{1}{3}$."
+        },
+        {
+          "id": "N4-2b",
+          "label": "2b",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "Vokale: A, I, I – also 3 günstige von 9 möglichen: $P = \\frac{3}{9} = \\frac{1}{3}$."
+        },
+        {
+          "id": "N4-2c",
+          "label": "2c",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Zwei Plättchen tragen ein S, sieben nicht: $P = \\frac{7}{9}$."
+        },
+        {
+          "id": "N4-2d",
+          "label": "2d",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Gesucht sind 2 günstige Plättchen: „S ziehen“ oder „I ziehen“ oder „A oder K ziehen“."
+        },
+        {
+          "id": "N4-3a",
+          "label": "3a",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Die 365 Tage sind die gleich wahrscheinlichen Ergebnisse.\n\nFebruar 2027: 28 Tage, $P = \\frac{28}{365}$.\n\nMonate mit 31 Tagen: Januar, März, Mai, Juli, August, Oktober, Dezember – $7 \\cdot 31 = 217$ Tage, $P = \\frac{217}{365}$."
+        },
+        {
+          "id": "N4-3b",
+          "label": "3b",
+          "punkte": 1,
+          "afb": "III",
+          "loesung": "Die Rechnung behandelt die 12 Monate als gleich wahrscheinliche Ergebnisse. Ausgewählt wird aber ein Tag: Lange Monate enthalten mehr Tage und sind deshalb wahrscheinlicher als der Februar."
+        },
+        {
+          "id": "N4-4",
+          "label": "4",
+          "punkte": 1,
+          "afb": "III",
+          "loesung": "Zum Beispiel: Aus acht gleichen Kärtchen mit den Zahlen 1 bis 8 wird eines gezogen; Ereignis „Die Zahl ist höchstens 3“. Wichtig: acht gleich wahrscheinliche Ergebnisse, davon drei günstige."
+        }
+      ]
+    },
+    {
+      "id": "N5",
+      "titel": "Tandem: Laplace-Wahrscheinlichkeiten",
+      "typ": "wahl",
+      "sozialform": "tandem",
+      "dauer_min": 15,
+      "hilfsmittel": "ohne Taschenrechner",
+      "checkliste": [
+        "c5",
+        "c4"
+      ],
+      "kategorie": "neu",
+      "hinweis": "Zu zweit mit zwei Tablets, ohne Taschenrechner. Eine Person wählt A, die andere B. A löst die ungeraden, B die geraden Nummern laut und sagt dabei, welche Ergebnisse günstig sind. Die andere Person sieht die Lösung, gibt bei Bedarf den Tipp und kontrolliert. Nach jeder Nummer wird gewechselt.",
+      "bild": "img/st_N5.svg",
+      "pdf_optional": true,
+      "aufgaben": [
+        {
+          "id": "N5-1",
+          "label": "1",
+          "partner": "A",
+          "punkte": 2,
+          "afb": "I",
+          "aufgabe": "Ein Spielwürfel wird geworfen. Berechne die Wahrscheinlichkeit für eine Primzahl.",
+          "tipp": "Welche Augenzahlen sind Primzahlen? Die 1 ist keine Primzahl.",
+          "loesung": "Günstig: 2, 3, 5. $P = \\frac{3}{6} = \\frac{1}{2} = 50\\,\\%$"
+        },
+        {
+          "id": "N5-2",
+          "label": "2",
+          "partner": "B",
+          "punkte": 2,
+          "afb": "I",
+          "aufgabe": "Ein Spielwürfel wird geworfen. Berechne die Wahrscheinlichkeit für eine Augenzahl von höchstens 2.",
+          "tipp": "„Höchstens 2“ heißt: 2 oder kleiner.",
+          "loesung": "Günstig: 1, 2. $P = \\frac{2}{6} = \\frac{1}{3}$"
+        },
+        {
+          "id": "N5-3",
+          "label": "3",
+          "partner": "A",
+          "punkte": 2,
+          "afb": "I",
+          "aufgabe": "Die Buchstaben des Wortes KAFFEE liegen als sechs Plättchen verdeckt auf dem Tisch. Eines wird gezogen. Berechne die Wahrscheinlichkeiten für ein F und für einen Vokal.",
+          "tipp": "Zähle, wie oft F vorkommt und wie viele Vokale es gibt.",
+          "loesung": "$P(\\text{F}) = \\frac{2}{6} = \\frac{1}{3}$; Vokale A, E, E: $P = \\frac{3}{6} = \\frac{1}{2}$"
+        },
+        {
+          "id": "N5-4",
+          "label": "4",
+          "partner": "B",
+          "punkte": 2,
+          "afb": "I",
+          "aufgabe": "Die Buchstaben des Wortes TOMATE liegen als sechs Plättchen verdeckt auf dem Tisch. Eines wird gezogen. Berechne die Wahrscheinlichkeiten für ein T und für einen Vokal.",
+          "tipp": "Zähle, wie oft T vorkommt und wie viele Vokale es gibt.",
+          "loesung": "$P(\\text{T}) = \\frac{2}{6} = \\frac{1}{3}$; Vokale O, A, E: $P = \\frac{3}{6} = \\frac{1}{2}$"
+        },
+        {
+          "id": "N5-5",
+          "label": "5",
+          "partner": "A",
+          "punkte": 2,
+          "afb": "II",
+          "aufgabe": "Auf 20 Kärtchen stehen die Zahlen 10 bis 29. Eines wird zufällig gezogen. Berechne die Wahrscheinlichkeit, dass die Zahl durch 4 teilbar ist.",
+          "tipp": "Schreibe die Vielfachen von 4 zwischen 10 und 29 auf.",
+          "loesung": "Günstig: 12, 16, 20, 24, 28. $P = \\frac{5}{20} = \\frac{1}{4}$"
+        },
+        {
+          "id": "N5-6",
+          "label": "6",
+          "partner": "B",
+          "punkte": 2,
+          "afb": "II",
+          "aufgabe": "Auf 20 Kärtchen stehen die Zahlen 10 bis 29. Eines wird zufällig gezogen. Berechne die Wahrscheinlichkeit, dass die Zahl eine Quadratzahl ist.",
+          "tipp": "Welche Quadratzahlen liegen zwischen 10 und 29?",
+          "loesung": "Günstig: $16 = 4^2$ und $25 = 5^2$. $P = \\frac{2}{20} = \\frac{1}{10}$"
+        },
+        {
+          "id": "N5-7",
+          "label": "7",
+          "partner": "A",
+          "punkte": 2,
+          "afb": "II",
+          "aufgabe": "Gib beim Wurf eines Spielwürfels zwei verschiedene Ereignisse an, die jeweils die Wahrscheinlichkeit $\\frac{2}{3}$ haben.",
+          "tipp": "$\\frac{2}{3} = \\frac{4}{6}$: Du brauchst vier günstige Augenzahlen.",
+          "loesung": "Zum Beispiel „kleiner als 5“ $= \\{1;\\,2;\\,3;\\,4\\}$ und „nicht durch 3 teilbar“ $= \\{1;\\,2;\\,4;\\,5\\}$."
+        },
+        {
+          "id": "N5-8",
+          "label": "8",
+          "partner": "B",
+          "punkte": 2,
+          "afb": "II",
+          "aufgabe": "Gib beim Wurf eines Spielwürfels zwei verschiedene Ereignisse an, die jeweils die Wahrscheinlichkeit $\\frac{1}{2}$ haben.",
+          "tipp": "$\\frac{1}{2} = \\frac{3}{6}$: Du brauchst drei günstige Augenzahlen.",
+          "loesung": "Zum Beispiel „ungerade“ $= \\{1;\\,3;\\,5\\}$ und „größer als 3“ $= \\{4;\\,5;\\,6\\}$."
+        }
+      ]
+    },
+    {
+      "id": "N6",
+      "titel": "Baumdiagramme",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 20,
+      "hilfsmittel": "ohne Taschenrechner",
+      "checkliste": [
+        "c6",
+        "c1"
+      ],
+      "kategorie": "neu",
+      "hinweis": "Einzelarbeit, ohne Taschenrechner, 20 Minuten. Zeichne die Baumdiagramme waagerecht wie im Unterricht: Start links, an jeden Ast die Wahrscheinlichkeit.",
+      "bild": "img/st_N6.svg",
+      "pdf": "pdf/N6_Baumdiagramme.pdf",
+      "aufgaben": [
+        {
+          "id": "N6-1a",
+          "label": "1a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$P(\\text{F}) = \\frac{4}{6} = \\frac{2}{3}$, $P(\\text{K}) = \\frac{2}{6} = \\frac{1}{3}$"
+        },
+        {
+          "id": "N6-1b",
+          "label": "1b",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Nach dem ersten Zug liegen nur noch 5 Beutel in der Dose:\n\n- nach F: noch 3 F und 2 K → $\\frac{3}{5}$ und $\\frac{2}{5}$\n- nach K: noch 4 F und 1 K → $\\frac{4}{5}$ und $\\frac{1}{5}$\n\n1 P für die erste Stufe mit beiden Ästen, 1 P für die richtige zweite Stufe.",
+          "loesung_bild": "img/N6-1b.png"
+        },
+        {
+          "id": "N6-1c",
+          "label": "1c",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "(F, F), (F, K), (K, F), (K, K)"
+        },
+        {
+          "id": "N6-2a",
+          "label": "2a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "Baum ② gehört zum Ziehen ohne Zurücklegen: Auf der zweiten Stufe stehen Sechstel, weil nur noch 6 Murmeln im Säckchen sind. In Baum ① bleiben die Wahrscheinlichkeiten gleich ($\\frac{3}{7}$, $\\frac{4}{7}$)."
+        },
+        {
+          "id": "N6-2b",
+          "label": "2b",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "- Nach W: Die Äste ergeben zusammen 1, also $1 - \\frac{2}{6} = \\frac{4}{6}$ für S (noch 4 schwarze von 6).\n- Nach S: $1 - \\frac{3}{6} = \\frac{3}{6}$ für W (noch 3 weiße von 6)."
+        },
+        {
+          "id": "N6-3",
+          "label": "3",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Auf jeder Stufe zwei Äste mit je $\\frac{1}{2}$ (3 gerade und 3 ungerade Augenzahlen).\n\nAnzahl der Pfade: $2 \\cdot 2 \\cdot 2 = 8$, von (g, g, g) bis (u, u, u).",
+          "loesung_bild": "img/N6-3.png"
+        },
+        {
+          "id": "N6-4",
+          "label": "4",
+          "punkte": 1,
+          "afb": "III",
+          "loesung": "Nach dem ersten Zug liegen noch 5 Beutel in der Dose. Die beiden Äste eines Knotens teilen genau diese 5 Beutel auf, z. B. nach F: 3 F und 2 K. Also $\\frac{3}{5} + \\frac{2}{5} = \\frac{5}{5} = 1$ – ein Beutel wird auf jeden Fall gezogen."
+        }
+      ]
+    },
+    {
+      "id": "N7",
+      "titel": "Die Pfadregeln",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 20,
+      "hilfsmittel": "ohne Taschenrechner",
+      "checkliste": [
+        "c7",
+        "c8",
+        "c6",
+        "g4",
+        "g2"
+      ],
+      "kategorie": "neu",
+      "hinweis": "Einzelarbeit, ohne Taschenrechner, 20 Minuten. Entlang eines Pfades wird multipliziert, mehrere Pfade werden addiert.",
+      "bild": "img/st_N7.svg",
+      "pdf": "pdf/N7_Pfadregeln.pdf",
+      "aufgaben": [
+        {
+          "id": "N7-1a",
+          "label": "1a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "Auf beiden Stufen: K mit $0{,}9$ und N mit $0{,}1$. Pfadwahrscheinlichkeiten (1. Pfadregel): (K, K) $0{,}81$; (K, N) $0{,}09$; (N, K) $0{,}09$; (N, N) $0{,}01$.",
+          "loesung_bild": "img/N7-1a.png"
+        },
+        {
+          "id": "N7-1b",
+          "label": "1b",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "1. Pfadregel: $P(\\text{K, K}) = 0{,}9 \\cdot 0{,}9 = 0{,}81 = 81\\,\\%$"
+        },
+        {
+          "id": "N7-1c",
+          "label": "1c",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Zwei Pfade gehören dazu: (K, N) und (N, K).\n\n$0{,}9 \\cdot 0{,}1 + 0{,}1 \\cdot 0{,}9 = 0{,}09 + 0{,}09 = 0{,}18 = 18\\,\\%$ (2. Pfadregel)"
+        },
+        {
+          "id": "N7-1d",
+          "label": "1d",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "„Mindestens einer“ = genau einer oder beide: $0{,}18 + 0{,}81 = 0{,}99 = 99\\,\\%$.\n\nKürzer geht es mit dem Gegenereignis „keiner keimt“: $1 - 0{,}1 \\cdot 0{,}1 = 0{,}99$ (→ N8)."
+        },
+        {
+          "id": "N7-2a",
+          "label": "2a",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "1. Stufe (unten): T $0{,}4$, V $0{,}6$. 2. Stufe (oben): T $0{,}2$, V $0{,}8$.\n\nPfade: (T, T) 3 Punkte, (T, V) 1 Punkt, (V, T) 2 Punkte, (V, V) 0 Punkte.",
+          "loesung_bild": "img/N7-2a.png"
+        },
+        {
+          "id": "N7-2b",
+          "label": "2b",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$P(\\text{T, T}) = 0{,}4 \\cdot 0{,}2 = 0{,}08 = 8\\,\\%$"
+        },
+        {
+          "id": "N7-2c",
+          "label": "2c",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Pfade mit mindestens 1 Punkt: (T, T), (T, V), (V, T).\n\n$0{,}08 + 0{,}4 \\cdot 0{,}8 + 0{,}6 \\cdot 0{,}2 = 0{,}08 + 0{,}32 + 0{,}12 = 0{,}52$"
+        },
+        {
+          "id": "N7-2d",
+          "label": "2d",
+          "punkte": 1,
+          "afb": "III",
+          "loesung": "$P(\\text{genau 1 Punkt}) = 0{,}4 \\cdot 0{,}8 = 0{,}32$, $P(\\text{genau 2 Punkte}) = 0{,}6 \\cdot 0{,}2 = 0{,}12$. Genau 1 Punkt ist fast dreimal so wahrscheinlich, nicht doppelt.\n\nDie Aussage ist falsch, weil zu jedem Ergebnis auch der andere Schuss gehört: Für genau 1 Punkt muss oben (0,8) vorbeigehen, für genau 2 Punkte unten (0,6)."
+        }
+      ]
+    },
+    {
+      "id": "N8",
+      "titel": "Gegenereignis und verkürzte Baumdiagramme",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 20,
+      "hilfsmittel": "Taschenrechner",
+      "checkliste": [
+        "c9",
+        "c10",
+        "c7",
+        "g5"
+      ],
+      "kategorie": "neu",
+      "hinweis": "Einzelarbeit, Taschenrechner erlaubt, 20 Minuten. Bei „mindestens einmal“ hilft fast immer das Gegenereignis „keinmal“.",
+      "bild": "img/st_N8.svg",
+      "pdf": "pdf/N8_Gegenereignis.pdf",
+      "aufgaben": [
+        {
+          "id": "N8-1a",
+          "label": "1a",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Jeder Knoten hat die Äste „6“ ($\\frac{1}{6}$) und „keine 6“ ($\\frac{5}{6}$). Nach einer 6 endet der Pfad, nur nach „keine 6“ geht es weiter – höchstens drei Stufen, vier Pfade.",
+          "loesung_bild": "img/N8-1a.png"
+        },
+        {
+          "id": "N8-1b",
+          "label": "1b",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "Pfad (keine 6, keine 6, keine 6): $\\left(\\frac{5}{6}\\right)^3 = \\frac{125}{216} \\approx 0{,}579$"
+        },
+        {
+          "id": "N8-1c",
+          "label": "1c",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Gegenereignis von „keine 6 in drei Würfen“:\n\n$1 - \\frac{125}{216} = \\frac{91}{216} \\approx 0{,}421 = 42{,}1\\,\\%$\n\nKontrolle mit der 2. Pfadregel: $\\frac{1}{6} + \\frac{5}{6} \\cdot \\frac{1}{6} + \\left(\\frac{5}{6}\\right)^2 \\cdot \\frac{1}{6} = \\frac{36 + 30 + 25}{216} = \\frac{91}{216}$"
+        },
+        {
+          "id": "N8-1d",
+          "label": "1d",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "Die Rechnung ist falsch. Der zweite und dritte Wurf finden nur statt, wenn vorher keine 6 fiel – ihre Pfade beginnen mit $\\frac{5}{6}$. Richtig ist $\\frac{91}{216} \\approx 42{,}1\\,\\% < 50\\,\\%$.\n\nDass einfaches Addieren nicht stimmen kann, zeigt auch: Bei sechs Würfen ergäbe es $6 \\cdot \\frac{1}{6} = 1$, also eine sichere 6 – man kann aber sechsmal ohne 6 würfeln."
+        },
+        {
+          "id": "N8-2a",
+          "label": "2a",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Es gibt $3 \\cdot 3 = 9$ gleich wahrscheinliche Tupel, 3 davon sind gleich (Schere/Schere, Stein/Stein, Papier/Papier): $P = \\frac{3}{9} = \\frac{1}{3}$.\n\nOder mit den Pfadregeln: $3 \\cdot \\frac{1}{3} \\cdot \\frac{1}{3} = \\frac{1}{3}$."
+        },
+        {
+          "id": "N8-2b",
+          "label": "2b",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "„Die Runde ist nicht unentschieden“ (eine Person gewinnt): $1 - \\frac{1}{3} = \\frac{2}{3}$."
+        },
+        {
+          "id": "N8-2c",
+          "label": "2c",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Gegenereignis: keine Runde unentschieden, $\\left(\\frac{2}{3}\\right)^3 = \\frac{8}{27}$.\n\n$P = 1 - \\frac{8}{27} = \\frac{19}{27} \\approx 0{,}704 = 70{,}4\\,\\%$"
+        },
+        {
+          "id": "N8-2d",
+          "label": "2d",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "„In drei Runden gibt es mindestens zwei Unentschieden“ (also zwei oder drei)."
+        }
+      ]
+    },
+    {
+      "id": "N9",
+      "titel": "Fehler finden und begründen",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 20,
+      "hilfsmittel": "ohne Taschenrechner",
+      "checkliste": [
+        "c7",
+        "c8",
+        "c9",
+        "c6",
+        "c5",
+        "c4"
+      ],
+      "kategorie": "neu",
+      "hinweis": "Einzelarbeit, ohne Taschenrechner, 20 Minuten. Jede Lösung enthält einen typischen Fehler. Beschreibe ihn und rechne richtig.",
+      "bild": "img/st_N9.svg",
+      "pdf": "pdf/N9_Fehler_finden.pdf",
+      "aufgaben": [
+        {
+          "id": "N9-1",
+          "label": "1",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Fehler: Die Augensummen sind nicht gleich wahrscheinlich (die 7 entsteht auf viel mehr Arten als die 12) – man darf nicht mit den 11 Summen wie bei einem Laplace-Experiment rechnen.\n\nRichtig: 36 gleich wahrscheinliche Tupel, nur (6; 6) ergibt 12: $P = \\frac{1}{36}$."
+        },
+        {
+          "id": "N9-2",
+          "label": "2",
+          "punkte": 2,
+          "afb": "I",
+          "loesung": "Fehler: Entlang eines Pfades wird multipliziert, nicht addiert (1. Pfadregel).\n\nRichtig: $P = \\frac{1}{4} \\cdot \\frac{1}{4} = \\frac{1}{16}$."
+        },
+        {
+          "id": "N9-3",
+          "label": "3",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Fehler: Das erste Päckchen wird nicht zurückgelegt. Auf der zweiten Stufe liegen nur noch 4 Päckchen, davon 1 mit Schokolade.\n\nRichtig: $P = \\frac{2}{5} \\cdot \\frac{1}{4} = \\frac{2}{20} = \\frac{1}{10}$."
+        },
+        {
+          "id": "N9-4",
+          "label": "4",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Fehler: Es wurde nur der Pfad (6, keine 6) berechnet. Auch (keine 6, 6) gehört zum Ereignis (2. Pfadregel).\n\nRichtig: $P = \\frac{1}{6} \\cdot \\frac{5}{6} + \\frac{5}{6} \\cdot \\frac{1}{6} = \\frac{10}{36} = \\frac{5}{18}$."
+        },
+        {
+          "id": "N9-5",
+          "label": "5",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "Fehler: Die Wahrscheinlichkeiten der einzelnen Würfe darf man nicht einfach addieren. Man kann sechsmal ohne 6 würfeln, also ist „mindestens eine 6“ nicht sicher.\n\nRichtig mit dem Gegenereignis „keine 6“: $P = 1 - \\left(\\frac{5}{6}\\right)^6$. Das ist kleiner als 1, weil $\\left(\\frac{5}{6}\\right)^6 > 0$.\n\nMit dem Taschenrechner: $\\left(\\frac{5}{6}\\right)^6 \\approx 0{,}335$, also $P \\approx 0{,}665 = 66{,}5\\,\\%$."
+        }
+      ]
+    },
+    {
+      "id": "V1",
+      "titel": "Ein Kreisel im Test",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 25,
+      "hilfsmittel": "Taschenrechner",
+      "checkliste": [
+        "c2",
+        "c1",
+        "c3",
+        "g1",
+        "g3",
+        "g5"
+      ],
+      "kategorie": "vernetzen",
+      "hinweis": "Einzelarbeit, Taschenrechner erlaubt, 25 Minuten. Vernetzt die Grundlagen mit Phase 1 (Zufall und relative Häufigkeit) – am besten nach N1 bis N3.",
+      "bild": "img/st_V1.svg",
+      "pdf": "pdf/V1_Kreisel.pdf",
+      "aufgaben": [
+        {
+          "id": "V1-1a",
+          "label": "1a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "Ergebnismenge $\\{1;\\,2;\\,3;\\,4;\\,5;\\,6\\}$, G $= \\{2;\\,4;\\,6\\}$."
+        },
+        {
+          "id": "V1-1b",
+          "label": "1b",
+          "punkte": 2,
+          "afb": "I",
+          "loesung": "Gruppe A: $h(6) = \\frac{13}{60} \\approx 0{,}217 = 21{,}7\\,\\%$\n\nGruppe B: $h(6) = \\frac{141}{600} = \\frac{47}{200} = 0{,}235 = 23{,}5\\,\\%$"
+        },
+        {
+          "id": "V1-1c",
+          "label": "1c",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "Bei einem fairen Kreisel wäre $P(6) = \\frac{1}{6} \\approx 16{,}7\\,\\%$; erwartet wären bei A etwa 10 und bei B etwa 100 Sechsen.\n\nGruppe A: 13 statt 10 ist bei nur 60 Drehungen eine kleine, zufällig mögliche Abweichung – damit ist aber nicht gezeigt, dass der Kreisel fair ist.\n\nGruppe B: 141 statt 100 bei 600 Drehungen ist eine große Abweichung. Nach dem Gesetz der großen Zahlen ist die lange Versuchsreihe aussagekräftiger. Gruppe B hat eher recht; auch die 4 kommt auffällig selten (78-mal)."
+        },
+        {
+          "id": "V1-1d",
+          "label": "1d",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Aus der langen Versuchsreihe: $P(6) \\approx 0{,}235$, also $P(\\text{keine } 6) \\approx 1 - 0{,}235 = 0{,}765$."
+        },
+        {
+          "id": "V1-1e",
+          "label": "1e",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Dieser Kreisel: $0{,}235 \\cdot 40 = 9{,}4$, also etwa 9 Sechsen.\n\nFairer Kreisel: $\\frac{1}{6} \\cdot 40 \\approx 6{,}7$, also etwa 7 Sechsen – rund zwei weniger."
+        },
+        {
+          "id": "V1-1f",
+          "label": "1f",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "$h(6) = \\frac{13 + 141}{60 + 600} = \\frac{154}{660} \\approx 0{,}233 = 23{,}3\\,\\%$.\n\nDer Mittelwert ($22{,}6\\,\\%$) würde beide Gruppen gleich gewichten, obwohl Gruppe B zehnmal so viele Drehungen hat."
+        },
+        {
+          "id": "V1-1g",
+          "label": "1g",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "- In A1 bis A600 steht jeweils =ZUFALLSBEREICH(1;6).\n- Die Sechsen in A1 bis A600 zählen und durch 600 teilen, z. B. mit =ZÄHLENWENN(A1:A600;6)/600 (eine Beschreibung in Worten genügt).\n- Mehrmals neu berechnen und die Werte notieren.\n\nErgebnis einer solchen Simulation: Die Werte liegen fast immer zwischen etwa 0,14 und 0,20. Ein Wert wie 0,235 kommt bei einem fairen Kreisel praktisch nicht vor – auch das spricht gegen einen fairen Kreisel."
+        }
+      ]
+    },
+    {
+      "id": "V2",
+      "titel": "Zufallswiedergabe einer Playlist",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 20,
+      "hilfsmittel": "Taschenrechner",
+      "checkliste": [
+        "c4",
+        "c5",
+        "c2",
+        "c3",
+        "c1",
+        "g1",
+        "g4",
+        "g5"
+      ],
+      "kategorie": "vernetzen",
+      "hinweis": "Einzelarbeit, Taschenrechner erlaubt, 20 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 2 (Zufall und relative Häufigkeit, Laplace-Experimente) – am besten nach N4 bis N5.",
+      "bild": "img/st_V2.svg",
+      "pdf": "pdf/V2_Playlist.pdf",
+      "aufgaben": [
+        {
+          "id": "V2-1a",
+          "label": "1a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "Es gibt 40 mögliche Ergebnisse (die 40 Songs), und laut App ist jeder gleich wahrscheinlich – genau das ist ein Laplace-Experiment."
+        },
+        {
+          "id": "V2-1b",
+          "label": "1b",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$P = \\frac{12}{40} = \\frac{3}{10} = 0{,}3 = 30\\,\\%$"
+        },
+        {
+          "id": "V2-1c",
+          "label": "1c",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "$40 - 8 = 32$ günstige Songs: $P = \\frac{32}{40} = \\frac{4}{5} = 80\\,\\%$ (oder $1 - \\frac{8}{40}$)."
+        },
+        {
+          "id": "V2-1d",
+          "label": "1d",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "$h = \\frac{171}{500} = 0{,}342 = 34{,}2\\,\\%$.\n\nErwartet wären $0{,}3 \\cdot 500 = 150$ Songs. Es liefen 21 Songs mehr, die relative Häufigkeit liegt $4{,}2$ Prozentpunkte über $30\\,\\%$."
+        },
+        {
+          "id": "V2-1e",
+          "label": "1e",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "Bei einer fairen Zufallswiedergabe kommen 171 oder mehr Songs nur in etwa 2 von 100 Fällen vor ($\\frac{21}{1000} = 2{,}1\\,\\%$). Das Ergebnis ist also auffällig und spricht eher für die Aussage.\n\nSicher ist es aber nicht: Seltene Ergebnisse kommen auch bei fairer Wiedergabe vor. Mehr Gewissheit bringt eine längere Beobachtung, z. B. über weitere 500 Songs."
+        },
+        {
+          "id": "V2-1f",
+          "label": "1f",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$\\frac{1}{2} \\cdot \\frac{3}{10} = \\frac{3}{20} = 15\\,\\%$ (das sind 6 der 40 Songs)."
+        },
+        {
+          "id": "V2-1g",
+          "label": "1g",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Bei x Songs der Band ist $P = \\frac{x}{x + 28}$. Probieren:\n\n- $x = 18$: $\\frac{18}{46} \\approx 0{,}391$ – zu wenig\n- $x = 19$: $\\frac{19}{47} \\approx 0{,}404$ – reicht\n\nEs müssten mindestens 19 Songs der Band sein, also 7 mehr als jetzt."
+        }
+      ]
+    },
+    {
+      "id": "V3",
+      "titel": "Entenangeln beim Kinderfest",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 20,
+      "hilfsmittel": "Taschenrechner",
+      "checkliste": [
+        "c10",
+        "c9",
+        "c8",
+        "c7",
+        "c6",
+        "c4",
+        "c2",
+        "g2",
+        "g3",
+        "g5"
+      ],
+      "kategorie": "vernetzen",
+      "hinweis": "Einzelarbeit, Taschenrechner erlaubt, 20 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 3 (Zufall und relative Häufigkeit, Laplace-Experimente, mehrstufige Zufallsexperimente) – am besten nach N6 bis N9.",
+      "bild": "img/st_V3.svg",
+      "pdf": "pdf/V3_Entenangeln.pdf",
+      "aufgaben": [
+        {
+          "id": "V3-1a",
+          "label": "1a",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "1. Stufe: G $\\frac{4}{20} = \\frac{1}{5}$, N $\\frac{16}{20} = \\frac{4}{5}$.\n\n2. Stufe (noch 19 Enten): nach G: G $\\frac{3}{19}$, N $\\frac{16}{19}$; nach N: G $\\frac{4}{19}$, N $\\frac{15}{19}$.",
+          "loesung_bild": "img/V3-1a.png"
+        },
+        {
+          "id": "V3-1b",
+          "label": "1b",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$P(\\text{G, G}) = \\frac{4}{20} \\cdot \\frac{3}{19} = \\frac{12}{380} = \\frac{3}{95} \\approx 0{,}032 = 3{,}2\\,\\%$"
+        },
+        {
+          "id": "V3-1c",
+          "label": "1c",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Pfade (G, N) und (N, G):\n\n$\\frac{4}{20} \\cdot \\frac{16}{19} + \\frac{16}{20} \\cdot \\frac{4}{19} = \\frac{64}{380} + \\frac{64}{380} = \\frac{128}{380} = \\frac{32}{95} \\approx 0{,}337 = 33{,}7\\,\\%$"
+        },
+        {
+          "id": "V3-1d",
+          "label": "1d",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Gegenereignis: zwei Nieten, $\\frac{16}{20} \\cdot \\frac{15}{19} = \\frac{240}{380} = \\frac{12}{19}$.\n\n$P = 1 - \\frac{12}{19} = \\frac{7}{19} \\approx 0{,}368 = 36{,}8\\,\\%$ (Kontrolle: $\\frac{3}{95} + \\frac{32}{95} = \\frac{35}{95} = \\frac{7}{19}$)."
+        },
+        {
+          "id": "V3-1e",
+          "label": "1e",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "Mit g Gewinnenten: $P(\\text{mindestens eine}) = 1 - \\frac{20 - g}{20} \\cdot \\frac{19 - g}{19}$. Probieren:\n\n- $g = 5$: $1 - \\frac{15}{20} \\cdot \\frac{14}{19} = 1 - \\frac{210}{380} \\approx 0{,}447$\n- $g = 6$: $1 - \\frac{14}{20} \\cdot \\frac{13}{19} = 1 - \\frac{182}{380} \\approx 0{,}521$\n\nMit 6 Gewinnenten angelt gut jedes zweite Kind mindestens eine Gewinnente."
+        },
+        {
+          "id": "V3-1f",
+          "label": "1f",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "$h = \\frac{52}{150} \\approx 0{,}347 = 34{,}7\\,\\%$ gegenüber $36{,}8\\,\\%$. Die Werte liegen nah beieinander; die kleine Abweichung ist bei 150 Kindern zufällig zu erwarten."
+        },
+        {
+          "id": "V3-1g",
+          "label": "1g",
+          "punkte": 1,
+          "afb": "III",
+          "loesung": "Die Rechnung setzt voraus, dass jede Ente gleich wahrscheinlich geangelt wird (Laplace-Modell). Weil die Markierung unten und unsichtbar ist, hat die Lage am Rand nichts mit Gewinn oder Niete zu tun – die Gewinnwahrscheinlichkeit bleibt gleich. Der Einwand trifft nur zu, wenn man die Markierung sehen oder ertasten kann."
+        }
+      ]
+    },
+    {
+      "id": "V4",
+      "titel": "Probearbeit",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 60,
+      "hilfsmittel": "Teil A keine, Teil B Taschenrechner",
+      "checkliste": [
+        "c10",
+        "c9",
+        "c8",
+        "c7",
+        "c6",
+        "c5",
+        "c4",
+        "c3",
+        "c2",
+        "c1",
+        "g1",
+        "g2",
+        "g3",
+        "g4",
+        "g5"
+      ],
+      "kategorie": "vernetzen",
+      "hinweis": "Wie in der Klassenarbeit: 60 Minuten, zuerst Teil A (Aufgabe 1 und 2) ohne Hilfsmittel, danach Teil B (Aufgabe 3 und 4) mit Taschenrechner. Lösungswege vollständig aufschreiben. Erst danach die Lösungen freischalten. Vernetzt die Grundlagen mit allen drei Phasen (Zufall und relative Häufigkeit, Laplace-Experimente, mehrstufige Zufallsexperimente) – am besten ganz am Ende.",
+      "bild": "img/st_V4.svg",
+      "pdf": "pdf/V4_Probearbeit.pdf",
+      "aufgaben": [
+        {
+          "id": "V4-1a",
+          "label": "1a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "**C** – „Mindestens 5“ heißt 5 oder 6: $P = \\frac{2}{6} = \\frac{1}{3}$.\n\n*A gewählt?* Nur eine Augenzahl gezählt. *B gewählt?* Die 4 mitgezählt. *D gewählt?* Das ist „höchstens 5“. → **N4** Aufgabe 2, **N5**"
+        },
+        {
+          "id": "V4-1b",
+          "label": "1b",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "**B** – $h = \\frac{28}{80} = \\frac{7}{20} = 0{,}35$.\n\n*A gewählt?* Die absolute Häufigkeit als Hundertstel gelesen. *C gewählt?* $80 - 28 = 52$ gerechnet. *D gewählt?* $80 : 28$ statt $28 : 80$ – eine relative Häufigkeit ist nie größer als 1. → **N2** Aufgabe 1"
+        },
+        {
+          "id": "V4-1c",
+          "label": "1c",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "**A** – $P(\\overline{A}) = 1 - 0{,}15 = 0{,}85$.\n\n*B gewählt?* Gegenereignis und Ereignis verwechselt. *C gewählt?* Falsch ergänzt. *D gewählt?* Addiert statt abgezogen – Wahrscheinlichkeiten sind höchstens 1. → **N8**, **G2** Aufgabe 5"
+        },
+        {
+          "id": "V4-1d",
+          "label": "1d",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "**D** – $\\frac{4}{10} \\cdot \\frac{3}{9} = \\frac{12}{90} = \\frac{2}{15}$.\n\n*A gewählt?* Mit Zurücklegen gerechnet. *B gewählt?* Nur die erste Stufe. *C gewählt?* Den Zähler verkleinert, den Nenner nicht. → **N6**, **N9** Aufgabe 3"
+        },
+        {
+          "id": "V4-1e",
+          "label": "1e",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "**C** – Günstig sind (1; 4), (2; 3), (3; 2), (4; 1) von 16 Tupeln: $P = \\frac{4}{16} = \\frac{1}{4}$.\n\n*A gewählt?* Die 7 Summen 2 bis 8 als gleich wahrscheinlich angesehen. *B gewählt?* Die Reihenfolge nicht beachtet. *D gewählt?* Nur einen Pfad gezählt. → **N9** Aufgabe 1, **N7**"
+        },
+        {
+          "id": "V4-1f",
+          "label": "1f",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "**D** – Nur beim Tetraeder sind alle vier Ergebnisse gleich wahrscheinlich.\n\n*A gewählt?* „6“ hat $\\frac{1}{6}$, „keine 6“ $\\frac{5}{6}$. *B gewählt?* Der Becher landet meist auf der Seite. *C gewählt?* Die Summe 7 ist viel wahrscheinlicher als die 2. → **N4** Aufgabe 1"
+        },
+        {
+          "id": "V4-1g",
+          "label": "1g",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "**A** – Das ist das Gesetz der großen Zahlen.\n\n*B gewählt?* Der Würfel hat kein Gedächtnis, $P(6) = \\frac{1}{6}$ bei jedem Wurf. *C gewählt?* 100 ist nur der erwartete Wert, das Ergebnis schwankt. *D gewählt?* $h(6)$ liegt nahe bei $P(6)$, aber meist nicht genau darauf. → **N2**, **N3**"
+        },
+        {
+          "id": "V4-1h",
+          "label": "1h",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "**B** – Durch 6 teilbar: 6, 12, 18 – $P = \\frac{3}{18} = \\frac{1}{6}$.\n\n*A gewählt?* 4, 8, 12, 16: $\\frac{4}{18} = \\frac{2}{9}$. *C gewählt?* 1 bis 9: $\\frac{9}{18} = \\frac{1}{2}$. *D gewählt?* 2, 3, 5, 7, 11, 13, 17: $\\frac{7}{18}$. → **N4** Aufgabe 2, **N5**"
+        },
+        {
+          "id": "V4-2a",
+          "label": "2a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "(1; 3), (2; 2), (3; 1) – die Reihenfolge der Würfel zählt. → **N6**, **N9** Aufgabe 1"
+        },
+        {
+          "id": "V4-2b",
+          "label": "2b",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "An jedem Knoten ergeben die Äste zusammen 1:\n\n- 1. Stufe: $\\overline{A}$ mit $1 - 0{,}7 = 0{,}3$\n- nach A: $\\overline{A}$ mit $1 - 0{,}4 = 0{,}6$\n- nach $\\overline{A}$: A mit $1 - 0{,}9 = 0{,}1$\n\n→ **N6** Aufgabe 2"
+        },
+        {
+          "id": "V4-2c",
+          "label": "2c",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Pfade $(A, \\overline{A})$ und $(\\overline{A}, A)$:\n\n$0{,}7 \\cdot 0{,}6 + 0{,}3 \\cdot 0{,}1 = 0{,}42 + 0{,}03 = 0{,}45$ → **N7**"
+        },
+        {
+          "id": "V4-2d",
+          "label": "2d",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Gegenereignis „keine 6“: $\\frac{5}{6} \\cdot \\frac{5}{6} = \\frac{25}{36}$.\n\n$P(\\text{mindestens eine } 6) = 1 - \\frac{25}{36} = \\frac{11}{36}$.\n\n(Ebenso durch Abzählen: 11 der 36 Tupel enthalten eine 6.) → **N8**"
+        },
+        {
+          "id": "V4-3a",
+          "label": "3a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$h(L) = \\frac{41}{200} = 0{,}205$, $h(B) = \\frac{98}{200} = 0{,}49$, $h(D) = \\frac{61}{200} = 0{,}305$ (daneben: $200 - 41 - 98 = 61$). → **N2**"
+        },
+        {
+          "id": "V4-3b",
+          "label": "3b",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "Es sind die gerundeten relativen Häufigkeiten einer langen Versuchsreihe (200 Würfe) – nach dem Gesetz der großen Zahlen gute Schätzwerte. Zusammen ergeben sie 1."
+        },
+        {
+          "id": "V4-3c",
+          "label": "3c",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Auf beiden Stufen L $0{,}2$, B $0{,}5$, D $0{,}3$; neun Pfade.\n\nPunkte: (L, L) 6, (L, B) 4, (L, D) 3, (B, L) 4, (B, B) 2, (B, D) 1, (D, L) 3, (D, B) 1, (D, D) 0. → **N7** Aufgabe 2",
+          "loesung_bild": "img/V4-3c.png"
+        },
+        {
+          "id": "V4-3d",
+          "label": "3d",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$P(L, L) = 0{,}2 \\cdot 0{,}2 = 0{,}04 = 4\\,\\%$"
+        },
+        {
+          "id": "V4-3e",
+          "label": "3e",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "4 Punkte bei (L, B) und (B, L):\n\n$0{,}2 \\cdot 0{,}5 + 0{,}5 \\cdot 0{,}2 = 0{,}1 + 0{,}1 = 0{,}2 = 20\\,\\%$"
+        },
+        {
+          "id": "V4-3f",
+          "label": "3f",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Gegenereignis „0 Punkte“ = (D, D): $0{,}3 \\cdot 0{,}3 = 0{,}09$.\n\n$P = 1 - 0{,}09 = 0{,}91 = 91\\,\\%$ → **N8**"
+        },
+        {
+          "id": "V4-3g",
+          "label": "3g",
+          "punkte": 3,
+          "afb": "III",
+          "loesung": "Weniger als 2 Punkte gibt es bei (B, D), (D, B) und (D, D):\n\n$0{,}5 \\cdot 0{,}3 + 0{,}3 \\cdot 0{,}5 + 0{,}3 \\cdot 0{,}3 = 0{,}15 + 0{,}15 + 0{,}09 = 0{,}39$\n\n$P(\\text{mindestens 2 Punkte}) = 1 - 0{,}39 = 0{,}61 = 61\\,\\%$. Die Aussage stimmt (im Rahmen des Modells)."
+        },
+        {
+          "id": "V4-3h",
+          "label": "3h",
+          "punkte": 1,
+          "afb": "III",
+          "loesung": "Nur näherungsweise: Liegt das erste Säckchen schon auf dem Brett, kann es den zweiten Wurf behindern oder ins Loch geschoben werden; auch Übung und Konzentration ändern sich. Für eine Abschätzung ist das Modell trotzdem brauchbar."
+        },
+        {
+          "id": "V4-4a",
+          "label": "4a",
+          "punkte": 2,
+          "afb": "I",
+          "loesung": "Reh $\\frac{95}{250} = 38\\,\\%$, Wildschwein $\\frac{40}{250} = 16\\,\\%$, Fuchs $\\frac{30}{250} = 12\\,\\%$, kein Tier $\\frac{85}{250} = 34\\,\\%$. → **N2**"
+        },
+        {
+          "id": "V4-4b",
+          "label": "4b",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$1 - 0{,}34 = 0{,}66 = 66\\,\\%$"
+        },
+        {
+          "id": "V4-4c",
+          "label": "4c",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "$0{,}16 \\cdot 300 = 48$ Aufnahmen (ungefähr)."
+        },
+        {
+          "id": "V4-4d",
+          "label": "4d",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Beim Auswählen hat jede der 250 Aufnahmen dieselbe Chance – Laplace.\n\nBei der nächsten Aufnahme sind die Ergebnisse Reh, Wildschwein, Fuchs, kein Tier nicht gleich wahrscheinlich (z. B. Reh etwa $38\\,\\%$, Fuchs etwa $12\\,\\%$). → **N4**"
+        },
+        {
+          "id": "V4-4e",
+          "label": "4e",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Ohne Zurücklegen: $\\frac{95}{250} \\cdot \\frac{94}{249} = \\frac{8930}{62\\,250} \\approx 0{,}143 = 14{,}3\\,\\%$"
+        },
+        {
+          "id": "V4-4f",
+          "label": "4f",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Mit Zurücklegen: $0{,}38 \\cdot 0{,}38 = 0{,}1444 \\approx 14{,}4\\,\\%$. Kaum ein Unterschied, weil bei 250 Aufnahmen das Weglassen einer einzigen Aufnahme die Anteile fast nicht ändert."
+        },
+        {
+          "id": "V4-4g",
+          "label": "4g",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "Die Zahlen zählen Aufnahmen, nicht Tiere. Dasselbe Reh kann sehr oft fotografiert werden, und auf einem Bild können mehrere Wildschweine einer Gruppe sein. Außerdem steht die Kamera nur an einer Stelle, z. B. an einem Wildwechsel der Rehe.\n\nDas Verhältnis $95 : 40 \\approx 2{,}4$ gilt also nur für die Aufnahmen; auf die Zahl der Tiere im Wald darf man so nicht schließen."
+        }
+      ]
+    }
+  ]
+}
