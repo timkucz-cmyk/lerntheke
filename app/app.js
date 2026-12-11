@@ -656,7 +656,7 @@ async function themaLaden(stufeId, themaId) {
   const treffer = findeThema(stufeId, themaId);
   if (!treffer) throw new Error('Das Thema steht nicht im Katalog.');
   const ordner = new URL(encodeURIComponent(stufeId) + '/' + encodeURIComponent(themaId) + '/', INHALTE);
-  const thema = await holeJSON(new URL('thema.json', ordner));
+  const [thema, videoListe] = await Promise.all([holeJSON(new URL('thema.json', ordner)), videoKatalogLaden()]);
   thema.stationen = Array.isArray(thema.stationen) ? thema.stationen : [];
   thema.checkliste = Array.isArray(thema.checkliste) ? thema.checkliste : [];
   for (const st of thema.stationen) st.aufgaben = Array.isArray(st.aufgaben) ? st.aufgaben : [];
@@ -669,6 +669,7 @@ async function themaLaden(stufeId, themaId) {
     voll: thema,                       // alle Stationen, auch die für erhöhtes Niveau
     thema: nachNiveau(thema, zustand), // was die Schülerin sieht
     katalogEintrag: treffer.eintrag,
+    videos: videosFuerThema(videoListe, stufeId, themaId),
     stufeName: treffer.stufe.name || treffer.stufe.id,
     zustand
   };
@@ -996,6 +997,7 @@ function lernpfad(thema, z) {
         return '<a href="' + stationsPfad(s.id) + '" class="pfad-st pfad-st-' + st + '" aria-label="' +
           esc(s.id + ' ' + (s.titel || '') + ', ' + st) + '">' + esc(s.id) + '</a>';
       }).join('') + '</span>' : '') +
+      videoFelder(p) +
       '</li>';
   }).join('') +
     (thema.abschluss
@@ -1039,11 +1041,133 @@ function lernwegKarte(thema, z) {
         markdownZeile(c.text) +
         (c.spaeter ? '<span class="chip chip-spaeter">später</span>' : '') + '</li>'
       ).join('') + '</ul>' +
+      videoListe(p) +
       (max > 0 ? balkenZeile('Punkte', erreicht, max) : '') +
       '</li>';
   }).join('');
 
   return '<ol class="lernweg">' + abschnitte + '</ol>';
+}
+
+/* ---------- Lernvideos ----------
+   Die Zuordnung steht zentral in inhalte/videos.json (README, Abschnitt 4d), nicht im
+   thema.json – so überstehen sie jeden Neubau eines Themas. Je Thema und Phase eine Liste
+   { "titel", "datei", "dauer" }. Das Video selbst wird erst nach dem Klick geladen:
+   vorher gibt es keine Anfrage an den Speicherort der Videos. */
+
+let videoKatalog = null;
+
+/** inhalte/videos.json, einmal je Sitzung. Fehlt die Datei, gibt es eben keine Videos. */
+function videoKatalogLaden() {
+  if (!videoKatalog) videoKatalog = holeJSON(new URL('videos.json', INHALTE)).catch(() => ({}));
+  return videoKatalog;
+}
+
+/** Videos eines Themas je Phasen-ID, mit fertiger Adresse. */
+function videosFuerThema(katalogV, stufeId, themaId) {
+  const eintrag = katalogV && katalogV.themen && katalogV.themen[stufeId + '/' + themaId];
+  if (!eintrag || !eintrag.phasen) return {};
+  try {
+    const basis = new URL(eintrag.ordner || '', new URL(katalogV.basis || '', INHALTE));
+    const ergebnis = {};
+    for (const [phase, liste] of Object.entries(eintrag.phasen)) {
+      if (!Array.isArray(liste)) continue;
+      ergebnis[phase] = liste.filter((v) => v && v.datei)
+        .map((v) => Object.assign({}, v, { adresse: new URL(v.datei, basis).href }));
+    }
+    return ergebnis;
+  } catch (e) {
+    console.warn('videos.json: ungültige Adresse', e);
+    return {};
+  }
+}
+
+function videosVon(phase) {
+  return (phase && aktuell.videos && aktuell.videos[phase.id]) || [];
+}
+
+function videoAdresse(video) { return video.adresse; }
+
+function videoKnopf(phase, nr, inhalt, klasse) {
+  const v = videosVon(phase)[nr];
+  const name = 'Lernvideo: ' + (v.titel || 'ohne Titel') + (v.dauer ? ' (' + v.dauer + ' min)' : '');
+  return '<button type="button" class="' + klasse + '" data-aktion="video" data-id="' + esc(phase.id) +
+    '" data-wert="' + nr + '" title="' + esc(name) + '" aria-label="' + esc(name) + '" aria-haspopup="dialog">' +
+    inhalt + '</button>';
+}
+
+/** Felder mit Kamerasymbol im Lernpfad, eines je Video der Phase. */
+function videoFelder(phase) {
+  const videos = videosVon(phase);
+  if (!videos.length) return '';
+  return '<span class="pfad-videos">' +
+    videos.map((v, i) => videoKnopf(phase, i, symbol('kamera'), 'pfad-video')).join('') + '</span>';
+}
+
+/** Titel der Videos im aufklappbaren Lernweg. */
+function videoListe(phase) {
+  const videos = videosVon(phase);
+  if (!videos.length) return '';
+  return '<ul class="phase-videos">' + videos.map((v, i) => '<li>' +
+    videoKnopf(phase, i, symbol('kamera') + '<span>' + esc(v.titel || 'Lernvideo') + '</span>' +
+      (v.dauer ? '<span class="phase-video-dauer">' + esc(v.dauer) + ' min</span>' : ''), 'phase-video') +
+    '</li>').join('') + '</ul>';
+}
+
+let videoFenster = null;
+
+/** Laufendes Video anhalten und seinen Download abbrechen. */
+function filmAnhalten() {
+  const film = videoFenster && videoFenster.querySelector('video');
+  if (film) { film.pause(); film.removeAttribute('src'); film.load(); }
+}
+
+/** Spielt ein Video der Phase in einem Fenster ab; weitere Videos der Phase stehen darunter. */
+function videoZeigen(phasenId, nr) {
+  const phase = (aktuell.thema.phasen || []).find((p) => p.id === phasenId);
+  const videos = videosVon(phase);
+  const v = videos[nr];
+  if (!v) return;
+  if (!videoFenster) {
+    videoFenster = document.createElement('dialog');
+    videoFenster.className = 'video-fenster';
+    videoFenster.setAttribute('aria-labelledby', 'video-fenster-titel');
+    videoFenster.addEventListener('click', (ev) => {
+      if (ev.target === videoFenster) { videoFenster.close(); return; } // Klick auf den Hintergrund
+      const b = ev.target.closest('button[data-video]');
+      if (!b) return;
+      if (b.dataset.video === 'zu') videoFenster.close();
+      else videoZeigen(b.dataset.video, Number(b.dataset.nr));
+    });
+    // Beim Schließen anhalten und den Download abbrechen. Das Ereignis kommt verzögert:
+    // Ist das Fenster inzwischen wieder offen, gehört der Inhalt schon zum nächsten Video.
+    videoFenster.addEventListener('close', () => {
+      if (videoFenster.open) return;
+      filmAnhalten();
+      videoFenster.innerHTML = '';
+    });
+    document.body.appendChild(videoFenster);
+  }
+  const adresse = videoAdresse(v);
+  filmAnhalten();
+  videoFenster.innerHTML =
+    '<div class="video-kopf"><p class="video-phase">' + symbol('kamera') + 'Lernvideo · ' + esc(phase.name || phase.id) + '</p>' +
+    '<button type="button" class="video-zu" data-video="zu" aria-label="Video schließen">×</button></div>' +
+    '<h2 id="video-fenster-titel">' + esc(v.titel || 'Lernvideo') + '</h2>' +
+    '<video class="video-film" controls playsinline preload="metadata" src="' + esc(adresse) + '"></video>' +
+    '<p class="video-fehler" hidden>Das Video lässt sich gerade nicht laden. ' +
+    '<a href="' + esc(adresse) + '" target="_blank" rel="noopener">In neuem Tab öffnen</a></p>' +
+    (videos.length > 1
+      ? '<ol class="video-liste">' + videos.map((w, i) => '<li><button type="button" data-video="' + esc(phase.id) +
+        '" data-nr="' + i + '"' + (i === nr ? ' aria-current="true"' : '') + '>' + esc(w.titel || 'Lernvideo') +
+        (w.dauer ? '<span>' + esc(w.dauer) + ' min</span>' : '') + '</button></li>').join('') + '</ol>'
+      : '');
+  const film = videoFenster.querySelector('video');
+  film.addEventListener('error', () => { videoFenster.querySelector('.video-fehler').hidden = false; });
+  if (!videoFenster.open) {
+    if (videoFenster.showModal) videoFenster.showModal(); else videoFenster.setAttribute('open', '');
+  }
+  film.focus();
 }
 
 function stationsKarte(station, z) {
@@ -2091,6 +2215,11 @@ function aktionenVerdrahten() {
       speichereZustand();
       aktuell.thema = nachNiveau(aktuell.voll, aktuell.zustand);
       route();
+      return;
+    }
+
+    if (aktion === 'video') {
+      videoZeigen(id, Number(el.dataset.wert));
       return;
     }
 

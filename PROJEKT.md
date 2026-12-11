@@ -132,6 +132,7 @@ Vorher/Nachher-Vergleich als Gesichter von Rot über Gelb nach Grün auf.
 | Touch-Anpassungen | Auf dem iPad hob langes Tippen die Kachel als Ziehvorschau an; das sah aus wie ein Zoom |
 | `start.cmd` | Über `file://` blockieren Browser ES-Module – die Seite erklärt das jetzt selbst |
 | Prüfung auch in Python | Auf dem Arbeitsrechner ist kein Node installiert |
+| Lernvideos in eigenen Repos (`lernvideos-<stufe>-<fach>`, GitHub Pages) | Mehrere hundert MP4s sprengen dieses Repo; gleiche Domain wie die Lerntheke statt OneDrive/IServ/YouTube, Laden erst nach Klick (Tim, 11.12.2026) |
 
 ---
 

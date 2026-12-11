@@ -238,6 +238,50 @@ und zählen weder in Selbsteinschätzung, Lernweg noch Auswertung. eA-Stationen 
 Regeln: eine gA-Station verweist nicht auf eA-Punkte; eA-Inhalte stehen in eigenen Stationen (keine gemischten
 Blätter); der Thema-Hinweis funktioniert für beide Niveaus.
 
+## 4d. Lernvideos zum Lernweg (optional)
+
+Lernvideos hängen an den Phasen des Lernwegs (Abschnitt 4b). Unter den Stationen einer Phase erscheint
+im Kopf je Video ein Feld mit einer Filmkamera; ein Klick öffnet das Video in einem Fenster, dort stehen
+auch die übrigen Videos der Phase. In „Was in den Phasen drankommt“ stehen die Titel. Das Video wird erst
+nach dem Klick geladen.
+
+Die Zuordnung steht **zentral in `inhalte/videos.json`**, nicht im `thema.json` – so übersteht sie jeden
+Neubau eines Themas aus `inhalt.py`. Die Videos selbst liegen **nicht** in diesem Repository, sondern je
+Stufe und Fach in einem eigenen öffentlichen Repo mit GitHub Pages: `timkucz-cmyk/lernvideos-<stufe>-<fach>`
+(Tim, 11.12.2026). Gleiche Domain wie die Lerntheke, also kein weiterer Dienst; eine Pages-Seite darf
+höchstens 1 GB groß sein, das reicht für etwa 80 Videos.
+
+```jsonc
+{
+  "basis": "https://timkucz-cmyk.github.io/",   // gemeinsamer Anfang aller Adressen (mit /)
+  "themen": {
+    "10/exponentialfunktionen": {        // <stufe>/<thema> wie in katalog.json
+      "ordner": "lernvideos-10-mathe/exponentialfunktionen/",   // Repo/Thema unter "basis"
+      "phasen": {                        // Phasen-IDs aus thema.json
+        "p1": [
+          { "titel": "Linear oder exponentiell?", "datei": "01_Linear_oder_exponentiell.mp4", "dauer": "3:26" }
+        ],
+        "p2": [ { "titel": "Der Logarithmus", "datei": "04_Logarithmus.mp4", "dauer": "3:06" } ]
+      }
+    }
+  }
+}
+```
+
+- Adresse eines Videos = `basis` + `ordner` + `datei`. `datei` darf auch eine volle Adresse sein.
+- Reihenfolge in der Liste = Reihenfolge der Felder. Ein Video gehört zu genau einer Phase.
+- `dauer` (optional) im Format `m:ss`, steht im Titel des Felds und in der Liste.
+- Videos als MP4 (H.264) mit Fast-Start, damit sie sofort im Browser starten.
+- Eine neue Reihe ergänzen (im Ordner `KI_Tools`):
+  1. `python _werkzeug/lernvideos_hochladen.py 10/aehnlichkeit` – spiegelt die MP4s aus dem Ordner der
+     Reihe in OneDrive (`2627/<Kurs>/Lernvideos_<Thema>/`, Liste `QUELLEN` im Skript oder `--quelle`) nach
+     `lernvideos-<stufe>-<fach>/<thema>/` und lädt sie hoch. Fehlt das Repo, legt das Skript es samt Pages an.
+     `--trocken` zeigt nur an. Korrigierte Videos mit gleichem Namen werden beim nächsten Lauf ersetzt.
+  2. Block unter `themen` anlegen; das Skript meldet Dateien, die keiner Phase zugeordnet sind.
+  3. `python tools/validate.py` ausführen. Die Prüfung meldet unbekannte Themen und Phasen, fehlende
+  Titel, falsche Dauer und eine lokale Testadresse in `basis`.
+- Ohne `videos.json` oder ohne Eintrag für ein Thema erscheinen keine Videofelder.
+
 ## 4a. Tandemstationen
 
 Zwei Schülerinnen oder Schüler, zwei Tablets, kein Papier: Bei jeder Nummer löst eine Person
