@@ -1065,7 +1065,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Zweite Probearbeit, aufgebaut wie die Klassenarbeit: 60 Minuten, zuerst Teil A (Aufgabe 1 und 2) ohne Taschenrechner, danach Teil B (Aufgabe 3 und 4) mit Taschenrechner. Aufgabe 3 übt Graphen und Terme ohne Sachzusammenhang, Aufgabe 4 das Modellieren von Messwerten mit der Summe der Fehlerquadrate. Lösungswege vollständig aufschreiben. Erst danach die Lösungen freischalten. Vernetzt die Grundlagen mit allen drei Phasen (Exponentialfunktionen, Logarithmus, Anwenden) – am besten ganz am Ende.",
+      "hinweis": "Zweite Probearbeit, aufgebaut wie die Klassenarbeit: 60 Minuten, zuerst Teil A (Aufgabe 1 und 2) ohne Taschenrechner, danach Teil B (Aufgabe 3 und 4) mit Taschenrechner. Aufgabe 3 übt Terme und Gleichungen ohne Sachzusammenhang, Aufgabe 4 das Arbeiten mit einem vorgegebenen Modell und der Summe der Fehlerquadrate. Lösungswege vollständig aufschreiben. Erst danach die Lösungen freischalten. Vernetzt die Grundlagen mit allen drei Phasen (Exponentialfunktionen, Logarithmus, Anwenden) – am besten ganz am Ende.",
       "bild": "img/st_V5.svg",
       "pdf": "pdf/V5_Probearbeit_2.pdf",
       "aufgaben": [
@@ -1158,71 +1158,63 @@
           "label": "3a",
           "punkte": 3,
           "afb": "I",
-          "loesung": "Asymptote ablesen: $c = -3$ (1 P).\n\n$y$-Achsenabschnitt $-1$: $a + c = -1$, also $a = -1 + 3 = 2$ (1 P).\n\nPunkt $(1 \\mid 0)$: $2 \\cdot b - 3 = 0$, also $b = 1{,}5$ und $f(x) = 2 \\cdot 1{,}5^x - 3$ (1 P).\n\n*Typischer Fehler:* $a = -1$ (den $y$-Achsenabschnitt) genommen oder $b$ als Quotient zweier Funktionswerte statt der Abstände zur Asymptote berechnet. → **N2** Aufgabe 1"
+          "loesung": "(1) $3^x = 27 \\Rightarrow x = 3$ (1 P)\n\n(2) $0{,}75^x = 0{,}25 \\Rightarrow x = \\log_{0{,}75}(0{,}25) \\approx 4{,}82$ (1 P)\n\nNullstelle: $h(x) = 0 \\Rightarrow 1{,}5^x = 4{,}5 \\Rightarrow x = \\log_{1{,}5}(4{,}5) \\approx 3{,}71$ (1 P)\n\n*Typischer Fehler:* erst logarithmiert und dann geteilt, oder bei der Nullstelle nicht $h(x) = 0$ gesetzt. → **N3** Aufgabe 1"
         },
         {
           "id": "V5-3b",
           "label": "3b",
           "punkte": 2,
           "afb": "I",
-          "loesung": "Von $x = 1$ bis $x = 3$ wird zweimal mit $b$ multipliziert: $b^2 = \\frac{54}{6} = 9$, also $b = 3$ (1 P).\n\n$a = \\frac{g(1)}{b} = \\frac{6}{3} = 2$, also $g(x) = 2 \\cdot 3^x$ (1 P).\n\n*Typischer Fehler:* $b = 9$ (ohne Wurzel) oder mit der Differenz $54 - 6$ gerechnet (linear gedacht). → **N2** Aufgabe 3"
+          "loesung": "$f(x) = 5 \\cdot 0{,}5^x$, denn $2^{-x} = \\left(\\frac{1}{2}\\right)^x$ (1 P)\n\n$g(x) = 2 \\cdot 1{,}25^x$, denn $\\frac{1}{0{,}8} = 1{,}25$ (1 P)\n\n*Typischer Fehler:* das Minuszeichen vor die Potenz gezogen ($-5 \\cdot 2^x$) statt den Kehrwert der Basis zu bilden. → **G2** Aufgabe 3"
         },
         {
           "id": "V5-3c",
           "label": "3c",
-          "punkte": 2,
+          "punkte": 3,
           "afb": "II",
-          "loesung": "Nach 4 Schritten ist nur noch die Hälfte da: $b^4 = 0{,}5$ (1 P).\n\n$b = 0{,}5^{\\frac{1}{4}} \\approx 0{,}841$ (1 P). Der Faktor 5 spielt keine Rolle.\n\n*Typischer Fehler:* $b^4 = 2$ (Verdopplung statt Halbierung) oder $0{,}5 : 4$ gerechnet. → **N5** Aufgabe 3"
+          "loesung": "Abnahme um 10 % (Faktor 0,9) (1 P, AFB I)\n\n$0{,}9^3 = 0{,}729$, also Abnahme um 27,1 % (1 P)\n\nJede Abnahme um 10 % bezieht sich auf den schon verkleinerten Funktionswert, deshalb wird absolut immer weniger abgezogen (1 P).\n\n*Typischer Fehler:* Prozentsätze addiert ($3 \\cdot 10\\,\\%$). → **G2** Aufgabe 1"
         },
         {
           "id": "V5-3d",
           "label": "3d",
-          "punkte": 3,
+          "punkte": 2,
           "afb": "II",
-          "loesung": "Spiegeln an der $x$-Achse: $-0{,}5^x$; nach oben verschieben: $k(x) = -0{,}5^x + 2$ (1 P).\n\nAsymptote $y = 2$ eingezeichnet, Graph darunter und ausschließlich steigend (1 P).\n\nPunkte stimmen, z. B. $(-1 \\mid 0)$, $(0 \\mid 1)$, $(1 \\mid 1{,}5)$, $(-2 \\mid -2)$ (1 P).\n\n*Typischer Fehler:* die beiden Spiegelungen verwechselt ($0{,}5^{-x}$ statt $-0{,}5^x$) oder erst verschoben und dann gespiegelt ($-0{,}5^x - 2$). → **N2** Aufgabe 1",
-          "loesung_bild": "img/V5-3d.png"
+          "loesung": "$3 \\cdot b^5 = 1{,}5 \\Rightarrow b^5 = 0{,}5 \\Rightarrow b = 0{,}5^{\\frac{1}{5}} \\approx 0{,}871$ (1 P)\n\nAusschließlich fallend, weil $0 < b < 1$ und $a > 0$ (1 P, AFB I).\n\n*Typischer Fehler:* nicht durch 3 geteilt oder durch 5 geteilt statt die fünfte Wurzel zu ziehen. → **G2** Aufgabe 2"
         },
         {
           "id": "V5-4a",
           "label": "4a",
           "punkte": 3,
           "afb": "II",
-          "loesung": "Die Anzeige nähert sich der Körpertemperatur: $c = 38$; $a = T(0) - c = 22 - 38 = -16$ (1 P).\n\nAnzeige nach 10 s: $-16 \\cdot b^{10} + 38 = 30 \\Rightarrow b^{10} = 0{,}5$ (1 P)\n\n$b = 0{,}5^{\\frac{1}{10}} \\approx 0{,}933$, also $T(t) = -16 \\cdot 0{,}933^t + 38$ (1 P).\n\n*Typischer Fehler:* $a = 22$ (Startwert statt Abstand zur Asymptote) oder $b$ aus $30 : 22$ wie bei einer Funktion ohne $c$. → **N6** Aufgabe 2"
+          "loesung": "38: Körpertemperatur, der sich die Anzeige annähert (waagerechte Asymptote) (1 P, AFB I).\n\n$-16$: Zu Beginn liegt die Anzeige 16 °C unter der Körpertemperatur, $T(0) = 22$ (Zimmertemperatur) (1 P).\n\n0,93: Der Abstand zwischen Anzeige und Körpertemperatur wird pro Sekunde um 7 % kleiner (1 P).\n\n*Typischer Fehler:* $-16$ als Anfangsanzeige gedeutet oder 0,93 als Zunahme der Anzeige um einen festen Prozentsatz. → **N2** Aufgabe 2, **N6** Aufgabe 2"
         },
         {
           "id": "V5-4b",
           "label": "4b",
           "punkte": 3,
           "afb": "II",
-          "loesung": "Ansatz: $-16 \\cdot 0{,}933^t + 38 = 37{,}8$ (1 P)\n\numgeformt: $0{,}933^t = \\frac{0{,}2}{16} = 0{,}0125$ (1 P)\n\n$t = \\log_{0{,}933}(0{,}0125) \\approx 63{,}2$ s (1 P). Mit den Ersatzwerten: etwa 52,6 s.\n\n*Typischer Fehler:* $T(t) = 0{,}2$ gesetzt oder den Logarithmus angewendet, bevor die Potenz allein steht. → **N3** Aufgabe 1"
+          "loesung": "Ansatz: $-16 \\cdot 0{,}93^t + 38 = 37{,}8$ (1 P)\n\numgeformt: $0{,}93^t = \\frac{0{,}2}{16} = 0{,}0125$ (1 P)\n\n$t = \\log_{0{,}93}(0{,}0125) \\approx 60{,}4$ s (1 P)\n\n*Typischer Fehler:* $T(t) = 0{,}2$ gesetzt oder den Logarithmus angewendet, bevor die Potenz allein steht. → **N3** Aufgabe 1"
         },
         {
           "id": "V5-4c",
           "label": "4c",
-          "punkte": 2,
-          "afb": "I",
-          "loesung": "Der Abstand zu 38 halbiert sich alle 10 s: Modellwerte 22; 30; 34; 37; 37,75 (1 P).\n\n| $t$ in s | 0 | 10 | 20 | 40 | 60 |\n|---|---|---|---|---|---|\n| Abweichung | 0 | 0 | $-0{,}4$ | $0{,}2$ | $0{,}15$ |\n| Quadrat | 0 | 0 | $0{,}16$ | $0{,}04$ | $0{,}0225$ |\n\n$S = 0{,}16 + 0{,}04 + 0{,}0225 \\approx 0{,}22$ (1 P). Mit den Ersatzwerten: $S \\approx 3{,}06$.\n\n→ **N6**"
+          "punkte": 4,
+          "afb": "III",
+          "loesung": "$T(20) \\approx 34{,}25$; Abweichung $33{,}6 - 34{,}25 \\approx -0{,}65$ °C (1 P, AFB I)\n\n$0{,}65^2 \\approx 0{,}42$; Anteil an $S$: $0{,}42 : 0{,}51 \\approx 82\\,\\%$. Diese eine Abweichung macht den größten Teil von $S$ aus (1 P, AFB II).\n\nDie Aussage stimmt nicht: $S = 0$ hieße, dass alle Messwerte exakt auf dem Graphen liegen. Echte Messwerte sind gerundet und schwanken, das schafft kein Modell (1 P).\n\n$S \\approx 0{,}51$ ist klein im Vergleich zur Erwärmung um 16 °C; bis auf den Wert nach 20 s weichen Modell und Messung weniger als 0,3 °C ab. Das Modell ist brauchbar (1 P).\n\n*Typischer Fehler:* die Abweichung nicht quadriert oder „$S \\neq 0$“ ohne Bezug zur Messungenauigkeit beurteilt. → **N6**"
         },
         {
           "id": "V5-4d",
           "label": "4d",
           "punkte": 4,
-          "afb": "III",
-          "loesung": "$S$ ist die Summe der quadrierten Abweichungen zwischen Messwerten und Modellwerten. Je kleiner $S$, desto besser passt das Modell zu den Messwerten (1 P, AFB I).\n\n$S \\approx 0{,}22 < 0{,}82$: Das Modell aus a) beschreibt die Messwerte besser als $K$ (1 P, AFB II).\n\n$S = 0$ hieße: Alle fünf Messwerte liegen genau auf dem Graphen. Die Anzeige ist gerundet und schwankt, die Punkte liegen nicht exakt auf einer solchen Kurve – mit nur einem veränderten Parameter ist das nicht erreichbar (1 P).\n\nSinnvoll ist das Modell mit dem kleinsten $S$ (bestmögliches Modell), nicht $S = 0$ (1 P)."
+          "afb": "II",
+          "loesung": "Die Anzeige nähert sich der Zimmertemperatur: $c = 22$ (1 P, AFB I).\n\nStartwert: $K(0) = a + 22 = 38 \\Rightarrow a = 16$ (1 P)\n\nalso $K(t) = 16 \\cdot 0{,}93^t + 22$ (1 P)\n\n$0{,}93^t$ wird mit wachsendem $t$ immer kleiner und wird mit der positiven Zahl 16 multipliziert, also nimmt $K(t)$ ausschließlich ab (1 P).\n\n*Typischer Fehler:* $a = -16$ aus dem Erwärmen übernommen oder $c = 38$ (Asymptote mit Startwert verwechselt). → **N6** Aufgabe 2"
         },
         {
           "id": "V5-4e",
           "label": "4e",
-          "punkte": 2,
-          "afb": "II",
-          "loesung": "a) Mathematisieren: die Situation in einen Funktionsterm übersetzen. b) Mathematisch arbeiten (Gleichung lösen), dazu Interpretieren (Ergebnis als Wartezeit deuten) (1 P).\n\nd) Validieren: das Modell mit den Messwerten vergleichen und prüfen, ob es gut genug passt (1 P).\n\n*Typischer Fehler:* Interpretieren und Validieren verwechselt – Interpretieren deutet ein Ergebnis, Validieren prüft das Modell an der Wirklichkeit. → **N6**"
-        },
-        {
-          "id": "V5-4f",
-          "label": "4f",
           "punkte": 3,
           "afb": "III",
-          "loesung": "Neues Modell: $-18 \\cdot 0{,}933^t + 40 = 39{,}8 \\Rightarrow 0{,}933^t = \\frac{0{,}2}{18} \\Rightarrow t \\approx 64{,}9$ s (1 P). Mit den Ersatzwerten: etwa 54,0 s.\n\nDas sind nur etwa 1,7 s mehr als in b) – nicht „deutlich länger“. Die Aussage stimmt nicht (1 P).\n\nBegründung: Der Abstand zur Körpertemperatur halbiert sich alle 10 s, egal wie groß er ist. Die zusätzlichen 2 °C holt der Sensor in den ersten Sekunden auf, solange er sich schnell erwärmt (1 P).\n\n*Typischer Fehler:* linear gedacht („2 °C mehr bei gleicher Erwärmung pro Sekunde“). → **N5**, **N6**"
+          "loesung": "Neues Modell: $-18 \\cdot 0{,}93^t + 40 = 39{,}8 \\Rightarrow 0{,}93^t = \\frac{0{,}2}{18} \\Rightarrow t \\approx 62{,}0$ s (1 P, AFB II).\n\nDas sind nur etwa 1,6 s mehr als in b) – nicht „deutlich länger“. Die Aussage stimmt nicht (1 P).\n\nBegründung: Der Abstand zur Körpertemperatur wird pro Sekunde um 7 % kleiner, egal wie groß er ist. Bei größerem Abstand erwärmt sich der Sensor in den ersten Sekunden auch schneller, die zusätzlichen 2 °C sind rasch ausgeglichen (1 P).\n\n*Typischer Fehler:* linear gedacht („2 °C mehr bei gleicher Erwärmung pro Sekunde“). → **N5** Aufgabe 3, **N6**"
         }
       ]
     }
