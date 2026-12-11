@@ -321,6 +321,7 @@ def main():
         return ausgabe()
 
     stufen_ids = set()
+    bekannt = set()
     for stufe in stufen:
         if not ist_text(stufe.get("id")):
             f("katalog.json", 'Stufe ohne "id"')
@@ -346,7 +347,68 @@ def main():
             if th.get("aktiv") is False:
                 print("  %s/%s (nicht aktiv - wird trotzdem geprueft)" % (stufe["id"], th["id"]))
             pruefe_thema(stufe["id"], th["id"])
+            bekannt.add(stufe["id"] + "/" + th["id"])
+    pruefe_videos(bekannt)
     return ausgabe()
+
+
+def pruefe_videos(bekannt):
+    """inhalte/videos.json (optional): Lernvideos je Thema und Phase, README Abschnitt 4d."""
+    pfad = os.path.join(INHALTE, "videos.json")
+    if not os.path.exists(pfad):
+        return
+    ort = "videos.json"
+    vk = lies_json(pfad, ort)
+    if vk is None:
+        return
+    basis = vk.get("basis", "")
+    if not isinstance(basis, str):
+        f(ort, '"basis" muss eine Adresse sein')
+        basis = ""
+    if "localhost" in basis or "127.0.0.1" in basis:
+        f(ort, '"basis" ist eine lokale Testadresse (%s)' % basis)
+    extern = basis.startswith("https://") or basis.startswith("http://")
+    if basis.startswith("http://") and not ("localhost" in basis or "127.0.0.1" in basis):
+        w(ort, '"basis" ohne https - Browser blockieren das auf der Online-Seite')
+    themen = vk.get("themen")
+    if not isinstance(themen, dict):
+        f(ort, '"themen" fehlt')
+        return
+    for schluessel, eintrag in themen.items():
+        o = "%s %s" % (ort, schluessel)
+        if schluessel not in bekannt:
+            f(o, "Thema steht nicht in katalog.json (Schreibweise stufe/thema)")
+            continue
+        th = lies_json(os.path.join(INHALTE, *schluessel.split("/"), "thema.json"), o) or {}
+        phasen_ids = {ph.get("id") for ph in th.get("phasen") or [] if isinstance(ph, dict)}
+        ordner = eintrag.get("ordner", "") if isinstance(eintrag, dict) else ""
+        phasen = eintrag.get("phasen") if isinstance(eintrag, dict) else None
+        if not isinstance(phasen, dict) or not phasen:
+            f(o, '"phasen" fehlt oder ist leer')
+            continue
+        dateien = set()
+        for pid, liste in phasen.items():
+            if pid not in phasen_ids:
+                f(o, 'Phase "%s" gibt es im thema.json nicht' % pid)
+            if not isinstance(liste, list) or not liste:
+                f(o, 'Phase "%s": Liste der Videos fehlt oder ist leer' % pid)
+                continue
+            for v in liste:
+                if not isinstance(v, dict) or not ist_text(v.get("titel")) or not ist_text(v.get("datei")):
+                    f(o, 'Phase "%s": jedes Video braucht "titel" und "datei"' % pid)
+                    continue
+                if v["datei"] in dateien:
+                    w(o, "Video %s ist mehrfach zugeordnet" % v["datei"])
+                dateien.add(v["datei"])
+                if not v["datei"].lower().endswith((".mp4", ".webm")):
+                    w(o, "%s: erwartet wird eine MP4-Datei" % v["datei"])
+                if "dauer" in v and not (isinstance(v["dauer"], str) and len(v["dauer"].split(":")) == 2
+                                         and all(x.isdigit() for x in v["dauer"].split(":"))):
+                    f(o, '%s: "dauer" im Format "3:25"' % v["datei"])
+                if not extern and not v["datei"].startswith(("https://", "http://")):
+                    lokal = os.path.normpath(os.path.join(INHALTE, basis, ordner, v["datei"]))
+                    if not os.path.exists(lokal):
+                        f(o, "Videodatei fehlt: %s" % os.path.relpath(lokal, WURZEL))
 
 
 def ausgabe():

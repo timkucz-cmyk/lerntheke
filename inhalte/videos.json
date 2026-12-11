@@ -1,0 +1,113 @@
+{
+  "hinweis": "Zuordnung der Lernvideos zu den Phasen des Lernwegs. Aufbau: README, Abschnitt 4d.",
+  "basis": "https://timkucz-cmyk.github.io/",
+  "themen": {
+    "10/exponentialfunktionen": {
+      "ordner": "lernvideos-10-mathe/exponentialfunktionen/",
+      "phasen": {
+        "p1": [
+          {
+            "titel": "Linear oder exponentiell?",
+            "datei": "01_Linear_oder_exponentiell.mp4",
+            "dauer": "3:26"
+          },
+          {
+            "titel": "Die natürliche Exponentialfunktion",
+            "datei": "02_Natuerliche_Exponentialfunktion.mp4",
+            "dauer": "3:19"
+          },
+          {
+            "titel": "Die allgemeine Exponentialfunktion",
+            "datei": "03_Allgemeine_Exponentialfunktion.mp4",
+            "dauer": "4:41"
+          }
+        ],
+        "p2": [
+          {
+            "titel": "Der Logarithmus",
+            "datei": "04_Logarithmus.mp4",
+            "dauer": "3:06"
+          }
+        ],
+        "p3": [
+          {
+            "titel": "Den Term aufstellen",
+            "datei": "05_Term_aufstellen.mp4",
+            "dauer": "3:03"
+          },
+          {
+            "titel": "Der Term aus zwei Punkten",
+            "datei": "06_Term_aus_zwei_Punkten.mp4",
+            "dauer": "3:16"
+          },
+          {
+            "titel": "Modellieren mit Asymptote",
+            "datei": "07_Modellieren_mit_Asymptote.mp4",
+            "dauer": "4:02"
+          },
+          {
+            "titel": "Metatraining: Sachaufgaben",
+            "datei": "08_Metatraining_Sachaufgaben.mp4",
+            "dauer": "3:25"
+          }
+        ]
+      }
+    },
+    "q1/integralrechnung": {
+      "ordner": "lernvideos-q1-mathe/integralrechnung/",
+      "phasen": {
+        "p1": [
+          {
+            "titel": "Ober- und Untersumme",
+            "datei": "01_Ober-_und_Untersumme.mp4",
+            "dauer": "3:15"
+          },
+          {
+            "titel": "Stammfunktionen bilden",
+            "datei": "02_Stammfunktionen_bilden.mp4",
+            "dauer": "3:53"
+          },
+          {
+            "titel": "Das Integral mit dem Hauptsatz",
+            "datei": "03_Integral_mit_dem_Hauptsatz.mp4",
+            "dauer": "3:33"
+          }
+        ],
+        "p2": [
+          {
+            "titel": "Orientierte Fläche",
+            "datei": "04_Orientierte_Flaeche.mp4",
+            "dauer": "3:30"
+          },
+          {
+            "titel": "Fläche zwischen zwei Graphen",
+            "datei": "05_Flaeche_zwischen_Graphen.mp4",
+            "dauer": "3:24"
+          },
+          {
+            "titel": "Bestandsrekonstruktion",
+            "datei": "06_Bestandsrekonstruktion.mp4",
+            "dauer": "3:06"
+          },
+          {
+            "titel": "Der Mittelwert",
+            "datei": "07_Mittelwert.mp4",
+            "dauer": "2:56"
+          },
+          {
+            "titel": "Sachaufgaben strategisch lösen",
+            "datei": "09_Sachaufgaben_strategisch_loesen.mp4",
+            "dauer": "4:12"
+          }
+        ],
+        "p3": [
+          {
+            "titel": "Integralfunktion und Regeln",
+            "datei": "08_Integralfunktion_und_Regeln.mp4",
+            "dauer": "3:16"
+          }
+        ]
+      }
+    }
+  }
+}

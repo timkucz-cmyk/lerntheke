@@ -15,6 +15,8 @@ const FORMEN = {
   tipp: '<path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/>',
   ergebnis: '<path d="M18 6 7 17l-5-5"/><path d="m22 10-7.5 7.5L13 16"/>',
   haken: '<path d="M20 6 9 17l-5-5"/>',
+  // Alte Filmkamera mit zwei Spulen (eigene Zeichnung im Lucide-Stil): Lernvideos
+  kamera: '<circle cx="6.5" cy="6" r="3"/><circle cx="13.5" cy="6" r="3"/><rect width="14" height="9" x="2" y="10" rx="1.5"/><path d="m16 13.5 6-3.5v9l-6-3.5"/>',
   empfohlen: '<path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/>',
 };
 

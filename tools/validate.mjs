@@ -263,6 +263,7 @@ async function main() {
   }
 
   const stufenIds = new Set();
+  const bekannt = new Set();
   for (const stufe of katalog.stufen) {
     if (!istText(stufe.id)) { f('katalog.json', 'Stufe ohne "id"'); continue; }
     if (stufenIds.has(stufe.id)) f('katalog.json', 'doppelte Stufen-ID: ' + stufe.id);
@@ -278,9 +279,52 @@ async function main() {
       if (!istText(th.fach)) f('katalog.json', 'Thema ' + stufe.id + '/' + th.id + ' ohne "fach"');
       if (th.aktiv === false) { console.log('  ' + stufe.id + '/' + th.id + ' (nicht aktiv – wird trotzdem geprüft)'); }
       await pruefeThema(stufe.id, th.id);
+      bekannt.add(stufe.id + '/' + th.id);
     }
   }
+  await pruefeVideos(bekannt);
   ausgabe();
+}
+
+/** inhalte/videos.json (optional): Lernvideos je Thema und Phase, README Abschnitt 4d. */
+async function pruefeVideos(bekannt) {
+  const pfad = path.join(INHALTE, 'videos.json');
+  if (!(await existiert(pfad))) return;
+  const ort = 'videos.json';
+  const vk = await liesJSON(pfad, ort);
+  if (!vk) return;
+  let basis = vk.basis === undefined ? '' : vk.basis;
+  if (typeof basis !== 'string') { f(ort, '"basis" muss eine Adresse sein'); basis = ''; }
+  const lokalTest = basis.includes('localhost') || basis.includes('127.0.0.1');
+  if (lokalTest) f(ort, '"basis" ist eine lokale Testadresse (' + basis + ')');
+  const extern = /^https?:\/\//.test(basis);
+  if (basis.startsWith('http://') && !lokalTest) w(ort, '"basis" ohne https – Browser blockieren das auf der Online-Seite');
+  if (!vk.themen || typeof vk.themen !== 'object' || Array.isArray(vk.themen)) { f(ort, '"themen" fehlt'); return; }
+  for (const [schluessel, eintrag] of Object.entries(vk.themen)) {
+    const o = ort + ' ' + schluessel;
+    if (!bekannt.has(schluessel)) { f(o, 'Thema steht nicht in katalog.json (Schreibweise stufe/thema)'); continue; }
+    const th = (await liesJSON(path.join(INHALTE, ...schluessel.split('/'), 'thema.json'), o)) || {};
+    const phasenIds = new Set((Array.isArray(th.phasen) ? th.phasen : []).map((p) => p && p.id));
+    const ordner = eintrag && typeof eintrag.ordner === 'string' ? eintrag.ordner : '';
+    const phasen = eintrag && eintrag.phasen;
+    if (!phasen || typeof phasen !== 'object' || !Object.keys(phasen).length) { f(o, '"phasen" fehlt oder ist leer'); continue; }
+    const dateien = new Set();
+    for (const [pid, liste] of Object.entries(phasen)) {
+      if (!phasenIds.has(pid)) f(o, 'Phase "' + pid + '" gibt es im thema.json nicht');
+      if (!Array.isArray(liste) || !liste.length) { f(o, 'Phase "' + pid + '": Liste der Videos fehlt oder ist leer'); continue; }
+      for (const v of liste) {
+        if (!v || !istText(v.titel) || !istText(v.datei)) { f(o, 'Phase "' + pid + '": jedes Video braucht "titel" und "datei"'); continue; }
+        if (dateien.has(v.datei)) w(o, 'Video ' + v.datei + ' ist mehrfach zugeordnet');
+        dateien.add(v.datei);
+        if (!/\.(mp4|webm)$/i.test(v.datei)) w(o, v.datei + ': erwartet wird eine MP4-Datei');
+        if (v.dauer !== undefined && !(typeof v.dauer === 'string' && /^\d+:\d+$/.test(v.dauer))) f(o, v.datei + ': "dauer" im Format "3:25"');
+        if (!extern && !/^https?:\/\//.test(v.datei)) {
+          const lokal = path.normalize(path.join(INHALTE, basis, ordner, v.datei));
+          if (!(await existiert(lokal))) f(o, 'Videodatei fehlt: ' + path.relative(WURZEL, lokal));
+        }
+      }
+    }
+  }
 }
 
 function ausgabe() {

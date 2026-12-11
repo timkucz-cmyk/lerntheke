@@ -993,6 +993,52 @@ body.start main { max-width: none; padding: 0; }
 .pfad-st-fertig { background: #fff; color: var(--lmg-gruen); }
 .pfad-st-begonnen { background: var(--kopf-linie); color: #fff; }
 
+/* Lernvideos: Felder mit Filmkamera unter den Stationen einer Phase (Tim, 11.12.2026) */
+.pfad-videos { display: flex; flex-wrap: wrap; gap: 4px; justify-content: center; }
+.pfad-video {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 26px; min-width: 32px; padding: 0 6px;
+  border: 1px dashed rgba(255, 255, 255, .55); border-radius: 6px; background: transparent; color: #fff;
+  font: inherit; cursor: pointer;
+}
+.pfad-video .sym { width: 18px; height: 18px; }
+.pfad-video:hover, .pfad-video:focus-visible { background: #fff; color: var(--fach-ink); border-style: solid; }
+
+.phase-videos { list-style: none; margin: 0 0 .6rem; padding: 0; display: grid; gap: .3rem; }
+.phase-video {
+  display: flex; align-items: center; gap: .5rem; width: 100%; min-height: 36px; padding: .3rem .6rem;
+  border: 1px solid var(--linie-2); border-radius: 8px; background: var(--flaeche-2); color: var(--text);
+  font: inherit; font-size: var(--fs-sm); text-align: left; cursor: pointer;
+}
+.phase-video .sym { flex: none; width: 18px; height: 18px; color: var(--text-2); }
+.phase-video:hover, .phase-video:focus-visible { border-color: var(--text-2); }
+.phase-video-dauer { margin-left: auto; color: var(--text-leise); font-size: var(--fs-xs); white-space: nowrap; }
+
+.video-fenster {
+  border: 0; border-radius: 16px; padding: 16px 18px 18px; width: min(96vw, 1100px); max-height: 96vh;
+  background: var(--flaeche); color: var(--text);
+}
+.video-fenster::backdrop { background: rgba(10, 12, 14, .8); }
+.video-kopf { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.video-phase { display: flex; align-items: center; gap: .4rem; margin: 0; font-size: var(--fs-sm); color: var(--text-leise); }
+.video-phase .sym { width: 18px; height: 18px; }
+.video-zu {
+  width: 44px; height: 44px; flex: none; border: 1px solid var(--linie-2); border-radius: 10px;
+  background: var(--flaeche-2); color: var(--text); font-size: 26px; line-height: 1; cursor: pointer;
+}
+.video-fenster h2 { margin: .1rem 0 .7rem; font-size: var(--fs-lg); line-height: 1.25; }
+.video-film { display: block; width: 100%; max-height: 72vh; aspect-ratio: 16 / 9; background: #000; border-radius: 10px; }
+.video-fehler { margin: .6rem 0 0; color: var(--warn-ink); }
+.video-liste { list-style: none; margin: .8rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem; }
+.video-liste button {
+  display: inline-flex; align-items: center; gap: .5rem; min-height: 40px; padding: 0 .8rem;
+  border: 1px solid var(--linie-2); border-radius: 10px; background: var(--flaeche-2); color: var(--text);
+  font: inherit; font-size: var(--fs-sm); cursor: pointer;
+}
+.video-liste button span { color: var(--text-leise); font-size: var(--fs-xs); }
+.video-liste button[aria-current="true"] { background: var(--primaer); border-color: var(--primaer); color: var(--primaer-text); }
+.video-liste button[aria-current="true"] span { color: inherit; opacity: .8; }
+@media print { .pfad-videos, .phase-videos, .video-fenster { display: none !important; } }
+
 /* ---------- Stationsübersicht ---------- */
 .naechste {
   position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.2rem;
