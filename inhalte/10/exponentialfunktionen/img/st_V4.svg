@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 70" width="160" height="70"
-     role="img" aria-label="Testblatt mit Uhr: Probearbeit">
+     role="img" aria-label="Testblatt mit Fieberthermometer: Probearbeit">
   <style>
     .akzent { fill: none; stroke: #B61E33; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
     .marke  { fill: #B61E33; }
@@ -20,6 +20,6 @@
   <rect class="fuell" x="36" y="8" width="46" height="56"/>
   <rect class="grau" x="36" y="8" width="46" height="56"/>
   <path class="grau" d="M44 20 H74 M44 30 H74 M44 40 H68 M44 50 H72"/>
-  <circle class="akzent" cx="116" cy="38" r="18"/>
-  <path class="akzent" d="M116 38 V26 M116 38 L125 43"/>
+  <path class="akzent" d="M100 58 L128 18"/>
+  <circle class="akzent" cx="100" cy="58" r="5"/>
 </svg>

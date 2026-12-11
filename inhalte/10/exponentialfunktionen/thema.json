@@ -3,7 +3,7 @@
   "titel": "Exponentialfunktionen",
   "fach": "mathe",
   "anrede": "du",
-  "hinweis": "Alle Stationen sind klassenarbeitsrelevant. Bist du bei Prozenten, Potenzen, Gleichungen oder Eigenschaften von Funktionen unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt Prozente, Wachstumsfaktoren und Potenzen auf. Die **neuen Themen** beginnen mit N1 und folgen dem Lernweg bis N6. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N2 (Exponentialfunktionen), V2 nach N3 bis N4 (Logarithmus), V3 nach N5 bis N6 (Anwenden). Taschenrechner ist erlaubt, außer im Tandem N4 und in den Aufgaben, die mit „ohne Taschenrechner“ markiert sind (N2, G1 Aufgabe 2, G2 Aufgabe 3). Ganz zum Schluss kannst du mit V4 und V5 (zwei Probearbeiten, je 60 Minuten) wie in der Klassenarbeit üben – Teil A dort ohne Taschenrechner. V5 ist wie die Klassenarbeit aufgebaut: Teil B beginnt mit Graphen und Termen ohne Sachzusammenhang.",
+  "hinweis": "Alle Stationen sind klassenarbeitsrelevant. Bist du bei Prozenten, Potenzen, Gleichungen oder Eigenschaften von Funktionen unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt Prozente, Wachstumsfaktoren und Potenzen auf. Die **neuen Themen** beginnen mit N1 und folgen dem Lernweg bis N6. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N2 (Exponentialfunktionen), V2 nach N3 bis N4 (Logarithmus), V3 nach N5 bis N6 (Anwenden). Taschenrechner ist erlaubt, außer im Tandem N4 und in den Aufgaben, die mit „ohne Taschenrechner“ markiert sind (N2, G1 Aufgabe 2, G2 Aufgabe 3). Ganz zum Schluss kannst du mit V4 (Probearbeit, 60 Minuten) wie in der Klassenarbeit üben – Teil A dort ohne Taschenrechner, Teil B beginnt mit Termen und Gleichungen ohne Sachzusammenhang.",
   "checkliste": [
     {
       "id": "g1",
@@ -877,175 +877,7 @@
     },
     {
       "id": "V4",
-      "titel": "Probearbeit 1",
-      "typ": "wahl",
-      "sozialform": "einzel",
-      "dauer_min": 60,
-      "hilfsmittel": "Teil A ohne Taschenrechner, Teil B Taschenrechner",
-      "checkliste": [
-        "c5",
-        "c6",
-        "c1",
-        "c2",
-        "c3",
-        "c7",
-        "c4",
-        "g1",
-        "g2",
-        "g3",
-        "g4",
-        "g5"
-      ],
-      "kategorie": "vernetzen",
-      "hinweis": "Wie in der Klassenarbeit: 60 Minuten, zuerst Teil A (Aufgabe 1 und 2) ohne Taschenrechner, danach Teil B (Aufgabe 3 und 4) mit Taschenrechner. Lösungswege vollständig aufschreiben. Erst danach die Lösungen freischalten. Vernetzt die Grundlagen mit allen drei Phasen (Exponentialfunktionen, Logarithmus, Anwenden) – am besten ganz am Ende.",
-      "bild": "img/st_V4.svg",
-      "pdf": "pdf/V4_Probearbeit.pdf",
-      "aufgaben": [
-        {
-          "id": "V4-1a",
-          "label": "1a",
-          "punkte": 1,
-          "afb": "I",
-          "loesung": "**B** – $0{,}3^3 = 0{,}3 \\cdot 0{,}3 \\cdot 0{,}3 = 0{,}027$, also $b = \\sqrt[3]{0{,}027} = 0{,}3$.\n\n*A gewählt?* Durch 3 geteilt – die dritte Wurzel ist keine Division. *C gewählt?* Kommastellen verzählt: $0{,}03^3 = 0{,}000027$. *D gewählt?* Mit 3 multipliziert statt die Wurzel gezogen. → **G2** Aufgabe 2"
-        },
-        {
-          "id": "V4-1b",
-          "label": "1b",
-          "punkte": 1,
-          "afb": "I",
-          "loesung": "**D** – Alle Quotienten sind gleich: $\\frac{24}{48} = \\frac{12}{24} = \\frac{6}{12} = 0{,}5$. Das ist exponentielles Wachstum mit $b = 0{,}5$ (eine exponentielle Abnahme).\n\n*A gewählt?* Gleiche Differenzen (immer $+5$) – das ist linear. *B gewählt?* Quadratzahlen: Die Quotienten $4$; $2{,}25$; $\\approx 1{,}78$ sind verschieden. *C gewählt?* Die Quotienten sind $3$; $3$; $2$ – es müssen alle gleich sein. → **N1** Aufgabe 1"
-        },
-        {
-          "id": "V4-1c",
-          "label": "1c",
-          "punkte": 1,
-          "afb": "I",
-          "loesung": "**A** – Jeder Graph von $f(x) = b^x$ geht durch $(0 \\mid 1)$. Für $0 < b < 1$ fällt er, liegt also für $x > 0$ unterhalb von $y = 1$: $b = 0{,}7$.\n\n*B gewählt?* Für $b = 1$ ist der Graph die Gerade $y = 1$ selbst; $b = 1$ ist als Basis ausgeschlossen. *C gewählt?* Für $b > 1$ steigt der Graph und liegt für $x > 0$ oberhalb von $y = 1$. *D gewählt?* Die Basis muss positiv sein. → **N2** Aufgabe 2"
-        },
-        {
-          "id": "V4-1d",
-          "label": "1d",
-          "punkte": 1,
-          "afb": "II",
-          "loesung": "**C** – $b^2 = 9$ und $b > 0$, also $b = 3$ und $f(-1) = 3^{-1} = \\frac{1}{3}$.\n\n*A gewählt?* Der Graph liegt ganz oberhalb der $x$-Achse, $f(x) > 0$ für alle $x$. *B gewählt?* Doppeltes $x$ heißt nicht doppelter Funktionswert: $f(4) = 3^4 = 81$. *D gewählt?* Linear gedacht – es ist $f(1) = 3$. → **G2** Aufgabe 3"
-        },
-        {
-          "id": "V4-1e",
-          "label": "1e",
-          "punkte": 1,
-          "afb": "II",
-          "loesung": "**D** – Asymptote: $c = -1$. Schnittpunkt: $f(0) = a + c = -5$, also $a = -4$. Wegen $a < 0$ fällt der Graph nur für $b > 1$: $f(x) = -4 \\cdot 1{,}5^x - 1$.\n\n*A gewählt?* $a$ ist nicht der $y$-Achsenabschnitt, hier wäre $f(0) = -6$. *B gewählt?* Mit $a < 0$ und $0 < b < 1$ steigt der Graph. *C gewählt?* Diese Asymptote ist $y = 1$. → **N2** Aufgabe 3"
-        },
-        {
-          "id": "V4-1f",
-          "label": "1f",
-          "punkte": 1,
-          "afb": "I",
-          "loesung": "**B** – $3^4 = 81 < 100$ und $3^5 = 243 > 100$, also liegt $x$ zwischen 4 und 5 (genauer: $x = \\log_3(100) \\approx 4{,}2$).\n\n*A gewählt?* $3^4 = 81$ ist noch kleiner als 100. *C gewählt?* Beim Zählen der Dreierpotenzen um eins verrutscht. *D gewählt?* $100 : 3$ gerechnet – $x$ ist ein Exponent. → **N3**, **N4**"
-        },
-        {
-          "id": "V4-1g",
-          "label": "1g",
-          "punkte": 1,
-          "afb": "I",
-          "loesung": "**C** – Die Zahl der Kinder, die das Lied kennen, nähert sich 900 an: Der Graph hat die Asymptote $y = 900$, also $c = 900$ (beschränktes Wachstum, $a < 0$).\n\n*A gewählt?* Jede Woche derselbe Betrag – das ist linear. *B gewählt?* Exponentiell, aber ohne Grenze: $c = 0$, die Asymptote ist die $x$-Achse. *D gewählt?* $A = s^2$ ist eine Potenzfunktion, die Variable steht nicht im Exponenten. → **N6** Aufgabe 2, **N1** Aufgabe 2"
-        },
-        {
-          "id": "V4-1h",
-          "label": "1h",
-          "punkte": 1,
-          "afb": "I",
-          "loesung": "**A** – $\\log_3(20)$ ist der Exponent, mit dem man 3 potenzieren muss, um 20 zu erhalten: $3^x = 20$.\n\n*B gewählt?* Das ist eine Potenzgleichung, ihre Lösung ist $\\sqrt[3]{20}$. *C gewählt?* Basis und Zahl vertauscht. *D gewählt?* Der Logarithmus ist keine Division: $x = \\frac{20}{3}$ löst $3 \\cdot x = 20$. → **N3** Aufgabe 1"
-        },
-        {
-          "id": "V4-2a",
-          "label": "2a",
-          "punkte": 2,
-          "afb": "II",
-          "loesung": "Verschieben um 2 nach unten: $4 \\cdot 3^x - 1 - 2 = 4 \\cdot 3^x - 3$. Spiegeln an der $x$-Achse: Alle Funktionswerte werden mit $-1$ multipliziert:\n\n$$g(x) = -(4 \\cdot 3^x - 3) = -4 \\cdot 3^x + 3 \\quad \\text{(1 P)}$$\n\nAsymptote: $y = 3$ (die Asymptote $y = -3$ wird mitgespiegelt) (1 P).\n\n*Typischer Fehler:* nur das Vorzeichen von $a$ geändert ($-4 \\cdot 3^x - 3$) – beim Spiegeln an der $x$-Achse wechselt auch $c$ das Vorzeichen. → **N2** Aufgabe 1"
-        },
-        {
-          "id": "V4-2b",
-          "label": "2b",
-          "punkte": 2,
-          "afb": "II",
-          "loesung": "Wegen $0 < 0{,}4 < 1$ ist $f(x) = 0{,}4^x$ streng monoton fallend und nimmt jeden positiven Wert an (Wertemenge $y > 0$). Den Wert 3 erreicht der Graph also genau einmal (1 P).\n\nEs ist $f(0) = 0{,}4^0 = 1$, und für $x > 0$ gilt $f(x) < 1$. Der Wert $3 > 1$ wird deshalb nur links von 0 erreicht: Die Lösung ist negativ (1 P).\n\nKontrolle mit dem Taschenrechner: $x = \\log_{0{,}4}(3) \\approx -1{,}20$. → **N3** Aufgabe 4"
-        },
-        {
-          "id": "V4-3a",
-          "label": "3a",
-          "punkte": 2,
-          "afb": "I",
-          "loesung": "Zuwachs 22 %: $b = 1 + 0{,}22 = 1{,}22$, Anfangswert $a = 48$:\n\n$$L(x) = 48 \\cdot 1{,}22^x \\quad \\text{(1 P)}$$\n\nAnfang 2025 ist $x = 3$: $L(3) = 48 \\cdot 1{,}22^3 \\approx 87{,}16 \\approx 87$. Gezählt wurden 86 – nur ein Ladepunkt weniger, das Modell passt gut (1 P)."
-        },
-        {
-          "id": "V4-3b",
-          "label": "3b",
-          "punkte": 2,
-          "afb": "I",
-          "loesung": "$1{,}22^x = 2 \\Rightarrow x = \\log_{1{,}22}(2) \\approx 3{,}49$ (1 P)\n\nNach dem Modell verdoppelt sich die Zahl der Ladepunkte etwa alle 3,49 Jahre – egal, in welchem Jahr man beginnt: aus 48 werden 96, aus 96 werden 192 usw. (1 P)."
-        },
-        {
-          "id": "V4-3c",
-          "label": "3c",
-          "punkte": 3,
-          "afb": "II",
-          "loesung": "Anfang 2030 ist $x = 8$: $L(8) = 48 \\cdot 1{,}22^8 \\approx 236 < 250$. Das Ziel wird knapp verfehlt (1 P).\n\n$48 \\cdot 1{,}22^x = 250 \\Rightarrow 1{,}22^x = \\frac{250}{48} \\approx 5{,}208$ (1 P)\n\n$x = \\log_{1{,}22}\\left(\\frac{250}{48}\\right) \\approx 8{,}30$: 8,30 Jahre nach Anfang 2022, also im Laufe des Jahres **2030** (etwa im April) (1 P)."
-        },
-        {
-          "id": "V4-3d",
-          "label": "3d",
-          "punkte": 2,
-          "afb": "II",
-          "loesung": "Steigung $m = \\frac{86 - 48}{3 - 0} = \\frac{38}{3} \\approx 12{,}67$, $y$-Achsenabschnitt 48:\n\n$$g(x) = 12{,}67x + 48 \\quad \\text{(1 P)}$$\n\n$g(8) = 12{,}67 \\cdot 8 + 48 \\approx 149$ Ladepunkte – fast 90 weniger als $L(8) \\approx 236$. Beim linearen Modell kommen jedes Jahr gleich viele Ladepunkte dazu, beim exponentiellen jedes Jahr mehr (1 P)."
-        },
-        {
-          "id": "V4-3e",
-          "label": "3e",
-          "punkte": 2,
-          "afb": "III",
-          "loesung": "Anfang 2047 ist $x = 25$: $L(25) = 48 \\cdot 1{,}22^{25} \\approx 6922$. Das wären fast so viele öffentliche Ladepunkte wie Autos – obwohl nicht alle Autos elektrisch fahren und viele zu Hause laden. Das ist unrealistisch (1 P).\n\nExponentielles Wachstum kann nicht beliebig lange anhalten: Die Zahl der Ladepunkte wird sich einer Obergrenze nähern. Das Modell taugt nur für die nächsten Jahre; langfristig passt eher ein beschränktes Wachstum $a \\cdot b^x + c$ mit einer Obergrenze $c$, oder das Modell muss mit neuen Zählungen überprüft werden (1 P)."
-        },
-        {
-          "id": "V4-4a",
-          "label": "4a",
-          "punkte": 2,
-          "afb": "I",
-          "loesung": "$S(0) = 240 - 180 \\cdot 1 = 60$: Zu Beginn schreibt Ole 60 Anschläge pro Minute (1 P).\n\nAsymptote $y = 240$: Oles Geschwindigkeit nähert sich 240 Anschlägen pro Minute, erreicht diesen Wert im Modell aber nie – das ist die Grenze, die er mit diesem Training erreichen kann (1 P)."
-        },
-        {
-          "id": "V4-4b",
-          "label": "4b",
-          "punkte": 2,
-          "afb": "II",
-          "loesung": "Wegen $0 < 0{,}85 < 1$ ist $0{,}85^x$ streng monoton fallend (1 P).\n\nDer Faktor $a = -180 < 0$ spiegelt den Graphen an der $x$-Achse: $-180 \\cdot 0{,}85^x$ steigt. Die Verschiebung um 240 nach oben ändert die Monotonie nicht – $S$ steigt streng monoton (1 P).\n\nKurz: $a < 0$ und $0 < b < 1$ ergeben einen steigenden Graphen. → **N2** Aufgabe 3"
-        },
-        {
-          "id": "V4-4c",
-          "label": "4c",
-          "punkte": 3,
-          "afb": "II",
-          "loesung": "$240 - 180 \\cdot 0{,}85^x = 200 \\Rightarrow 180 \\cdot 0{,}85^x = 40 \\Rightarrow 0{,}85^x = \\frac{40}{180} \\approx 0{,}2222$ (1 P)\n\n$x = \\log_{0{,}85}\\left(\\frac{40}{180}\\right) \\approx 9{,}25$ (1 P)\n\nNach **10 vollen Wochen** schafft Ole erstmals mindestens 200 Anschläge pro Minute; Kontrolle: $S(9) \\approx 198{,}3$ und $S(10) \\approx 204{,}6$ (1 P)."
-        },
-        {
-          "id": "V4-4d",
-          "label": "4d",
-          "punkte": 2,
-          "afb": "II",
-          "loesung": "Erste Woche: $S(1) - S(0) = 87 - 60 = 27$. Fünfte Woche: $S(5) - S(4) \\approx 160{,}1 - 146{,}0 = 14{,}1$ (1 P).\n\nDer wöchentliche Zuwachs wird immer kleiner (jede Woche 15 % weniger als in der Woche davor): Anfangs macht Ole große Fortschritte, später nur noch kleine, weil er sich der Grenze 240 nähert (1 P)."
-        },
-        {
-          "id": "V4-4e",
-          "label": "4e",
-          "punkte": 3,
-          "afb": "III",
-          "loesung": "Zuwachs in vier Wochen: $S(4) - s = (240 - s) - (240 - s) \\cdot 0{,}85^4$. Ausklammern ergibt $S(4) - s = (240 - s) \\cdot (1 - 0{,}85^4)$, also $S(4) - s \\approx (240 - s) \\cdot 0{,}478$ (1 P).\n\nFür Ole: $180 \\cdot 0{,}478 \\approx 86{,}0 < 120$ – schon er widerlegt das Versprechen. Der Zuwachs ist umso größer, je kleiner $s$ ist. Selbst bei $s = 0$ wären es nur $240 \\cdot 0{,}478 \\approx 114{,}7 < 120$ (1 P).\n\nUrteil: Nach dem Modell erreicht **niemand** in vier Wochen 120 Anschläge pro Minute mehr. Das Werbeversprechen ist übertrieben; es könnte nur stimmen, wenn das Training schneller wirkt (kleineres $b$) oder die Grenze höher als 240 liegt (1 P).\n\nNur das Gegenbeispiel Ole mit Urteil: 2 P."
-        }
-      ]
-    },
-    {
-      "id": "V5",
-      "titel": "Probearbeit 2",
+      "titel": "Probearbeit",
       "typ": "wahl",
       "sozialform": "einzel",
       "dauer_min": 60,
@@ -1066,151 +898,151 @@
       ],
       "kategorie": "vernetzen",
       "hinweis": "Zweite Probearbeit, aufgebaut wie die Klassenarbeit: 60 Minuten, zuerst Teil A (Aufgabe 1 und 2) ohne Taschenrechner, danach Teil B (Aufgabe 3 und 4) mit Taschenrechner. Aufgabe 3 übt Terme und Gleichungen ohne Sachzusammenhang, Aufgabe 4 das Arbeiten mit einem vorgegebenen Modell und der Summe der Fehlerquadrate. Lösungswege vollständig aufschreiben. Erst danach die Lösungen freischalten. Vernetzt die Grundlagen mit allen drei Phasen (Exponentialfunktionen, Logarithmus, Anwenden) – am besten ganz am Ende.",
-      "bild": "img/st_V5.svg",
-      "pdf": "pdf/V5_Probearbeit_2.pdf",
+      "bild": "img/st_V4.svg",
+      "pdf": "pdf/V4_Probearbeit.pdf",
       "aufgaben": [
         {
-          "id": "V5-1a",
+          "id": "V4-1a",
           "label": "1a",
           "punkte": 1,
           "afb": "I",
           "loesung": "**B** – $8^{\\frac{1}{3}} = \\sqrt[3]{8} = 2$, denn $2^3 = 8$.\n\n*A gewählt?* Durch 3 geteilt – hoch $\\frac{1}{3}$ heißt dritte Wurzel. *C gewählt?* Mit 3 multipliziert. *D gewählt?* $8 - 3$ gerechnet. → **G2** Aufgabe 3"
         },
         {
-          "id": "V5-1b",
+          "id": "V4-1b",
           "label": "1b",
           "punkte": 1,
           "afb": "I",
           "loesung": "**D** – Jedes Jahr kommen 3 % dazu: Wachstumsfaktor $b = 1 + 0{,}03 = 1{,}03$, also $500 \\cdot 1{,}03^x$.\n\n*A gewählt?* Der Zinssatz 0,03 ist nicht der Wachstumsfaktor. *B gewählt?* Linear gedacht – beim Zinseszins werden auch die Zinsen verzinst. *C gewählt?* 3 % sind 0,03, nicht 0,3. → **G2** Aufgabe 1, **N6** Aufgabe 1"
         },
         {
-          "id": "V5-1c",
+          "id": "V4-1c",
           "label": "1c",
           "punkte": 1,
           "afb": "I",
           "loesung": "**A** – Zweimal mit 3 multiplizieren: $3 \\cdot 3 = 3^2 = 9$.\n\n*B gewählt?* Die Faktoren addiert ($3 + 3$). *C gewählt?* $2^3$ statt $3^2$ gerechnet. *D gewählt?* $3 + 2$ gerechnet. → **N1** Aufgabe 2"
         },
         {
-          "id": "V5-1d",
+          "id": "V4-1d",
           "label": "1d",
           "punkte": 1,
           "afb": "I",
           "loesung": "**C** – $0{,}5^2 = 0{,}25$, also $\\log_{0{,}5}(0{,}25) = 2$.\n\n*A gewählt?* $0{,}25 : 0{,}5$ gerechnet – der Logarithmus ist keine Division. *B gewählt?* Bei einer Basis kleiner als 1 ist das Ergebnis nicht automatisch negativ: $0{,}5^{-2} = 4$. *D gewählt?* $0{,}25 \\cdot 0{,}5$ gerechnet. → **N3** Aufgabe 1"
         },
         {
-          "id": "V5-1e",
+          "id": "V4-1e",
           "label": "1e",
           "punkte": 1,
           "afb": "I",
           "loesung": "**B** – Für $x = 0$ gilt $b^0 = 1$, also liegt $(0 \\mid 1)$ auf jedem dieser Graphen.\n\n*A gewählt?* $x$- und $y$-Koordinate vertauscht. *C gewählt?* $b^0 = b$ gerechnet – richtig ist $b^0 = 1$. *D gewählt?* $f(1) = b$, nicht 1. → **N2** Aufgabe 2"
         },
         {
-          "id": "V5-1f",
+          "id": "V4-1f",
           "label": "1f",
           "punkte": 1,
           "afb": "II",
           "loesung": "**D** – $16 = 2^4$: Es braucht vier Verdopplungen, also $4 \\cdot 5 = 20$ Jahre.\n\n*A gewählt?* $16 \\cdot 5$ gerechnet – das wären 16 Verdopplungen. *B gewählt?* Die 16 als Jahreszahl übernommen. *C gewählt?* $16 : 2 = 8$ Verdopplungen gezählt. → **N5** Aufgabe 3"
         },
         {
-          "id": "V5-1g",
+          "id": "V4-1g",
           "label": "1g",
           "punkte": 1,
           "afb": "I",
           "loesung": "**C** – $f(1) = 2^1 + c = 2 + c = 5$, also $c = 3$.\n\n*A gewählt?* Den $y$-Wert als $c$ genommen. *B gewählt?* $2^1$ als 1 gerechnet. *D gewählt?* $5 : 2$ gerechnet. → **N2** Aufgabe 3"
         },
         {
-          "id": "V5-1h",
+          "id": "V4-1h",
           "label": "1h",
           "punkte": 1,
           "afb": "II",
           "loesung": "**A** – Beide Zahlen als Zweierpotenz schreiben: $4^x = 2^{2x}$ und $8 = 2^3$, also $2x = 3$ und $x = 1{,}5$. Probe: $4^{1{,}5} = \\sqrt{4}^3 = 8$.\n\n*B gewählt?* $8 : 4 = 2$ gerechnet. *C gewählt?* $\\frac{2}{3}$ statt $\\frac{3}{2}$ – die Exponenten vertauscht. *D gewählt?* Nur den Exponenten von 8 genommen. → **G2** Aufgabe 2"
         },
         {
-          "id": "V5-1i",
+          "id": "V4-1i",
           "label": "1i",
           "punkte": 1,
           "afb": "II",
           "loesung": "**D** – $f(x + 1) = 2^{x + 1} = 2^x \\cdot 2 = 2 \\cdot f(x)$: Ein Schritt um 1 nach rechts verdoppelt den Funktionswert.\n\n*A und B gewählt?* Wie bei einer linearen Funktion einen festen Summanden erwartet. *C gewählt?* $f(x)^2 = 2^{2x}$ – das wäre ein Schritt um $x$, nicht um 1. → **N1** Aufgabe 1"
         },
         {
-          "id": "V5-1j",
+          "id": "V4-1j",
           "label": "1j",
           "punkte": 1,
           "afb": "II",
           "loesung": "**B** – Rückwärts denken: Von „halb“ bis „ganz“ ist genau eine Verdopplung, also ein Tag vorher – nach 19 Tagen.\n\n*A gewählt?* Linear gedacht (halbe Zeit). *C gewählt?* Zwei Verdopplungen zurück – das wäre ein Viertel. *D gewählt?* Geschätzt, ohne die Verdopplung zu nutzen. → **N5** Aufgabe 3"
         },
         {
-          "id": "V5-2a",
+          "id": "V4-2a",
           "label": "2a",
           "punkte": 2,
           "afb": "I",
           "loesung": "Asymptote $y = 3$; Schnittpunkt $(0 \\mid 1)$, denn $f(0) = -2 + 3 = 1$ (1 P).\n\nWegen $a < 0$ und $0 < b < 1$ steigt der Graph ausschließlich (1 P): $0{,}5^x$ fällt, das Minus vor der 2 spiegelt an der $x$-Achse.\n\n*Typischer Fehler:* $a = -2$ als $y$-Achsenabschnitt genommen und $c$ vergessen, oder nur auf die Basis geschaut. → **N2** Aufgabe 2"
         },
         {
-          "id": "V5-2b",
+          "id": "V4-2b",
           "label": "2b",
           "punkte": 2,
           "afb": "II",
           "loesung": "Es gilt $2^x > 0$ für alle $x$, also $g(x) > 1 > 0$: $g$ hat keine Nullstelle (1 P).\n\n$h$ hat eine Nullstelle, denn $h(0) = 1 - 1 = 0$. (Auch richtig: Die Asymptote $y = -1$ liegt unter der $x$-Achse, und der steigende Graph wächst über sie hinaus.) (1 P)\n\n*Typischer Fehler:* „Exponentialfunktionen haben nie eine Nullstelle“ – das gilt nur ohne Verschiebung nach unten. → **N2** Aufgabe 2"
         },
         {
-          "id": "V5-3a",
+          "id": "V4-3a",
           "label": "3a",
           "punkte": 3,
           "afb": "I",
           "loesung": "(1) $3^x = 27 \\Rightarrow x = 3$ (1 P)\n\n(2) $0{,}75^x = 0{,}25 \\Rightarrow x = \\log_{0{,}75}(0{,}25) \\approx 4{,}82$ (1 P)\n\nNullstelle: $h(x) = 0 \\Rightarrow 1{,}5^x = 4{,}5 \\Rightarrow x = \\log_{1{,}5}(4{,}5) \\approx 3{,}71$ (1 P)\n\n*Typischer Fehler:* erst logarithmiert und dann geteilt, oder bei der Nullstelle nicht $h(x) = 0$ gesetzt. → **N3** Aufgabe 1"
         },
         {
-          "id": "V5-3b",
+          "id": "V4-3b",
           "label": "3b",
           "punkte": 2,
           "afb": "I",
           "loesung": "$f(x) = 5 \\cdot 0{,}5^x$, denn $2^{-x} = \\left(\\frac{1}{2}\\right)^x$ (1 P)\n\n$g(x) = 2 \\cdot 1{,}25^x$, denn $\\frac{1}{0{,}8} = 1{,}25$ (1 P)\n\n*Typischer Fehler:* das Minuszeichen vor die Potenz gezogen ($-5 \\cdot 2^x$) statt den Kehrwert der Basis zu bilden. → **G2** Aufgabe 3"
         },
         {
-          "id": "V5-3c",
+          "id": "V4-3c",
           "label": "3c",
           "punkte": 3,
           "afb": "II",
           "loesung": "Abnahme um 10 % (Faktor 0,9) (1 P, AFB I)\n\n$0{,}9^3 = 0{,}729$, also Abnahme um 27,1 % (1 P)\n\nJede Abnahme um 10 % bezieht sich auf den schon verkleinerten Funktionswert, deshalb wird absolut immer weniger abgezogen (1 P).\n\n*Typischer Fehler:* Prozentsätze addiert ($3 \\cdot 10\\,\\%$). → **G2** Aufgabe 1"
         },
         {
-          "id": "V5-3d",
+          "id": "V4-3d",
           "label": "3d",
           "punkte": 2,
           "afb": "II",
           "loesung": "$3 \\cdot b^5 = 1{,}5 \\Rightarrow b^5 = 0{,}5 \\Rightarrow b = 0{,}5^{\\frac{1}{5}} \\approx 0{,}871$ (1 P)\n\nAusschließlich fallend, weil $0 < b < 1$ und $a > 0$ (1 P, AFB I).\n\n*Typischer Fehler:* nicht durch 3 geteilt oder durch 5 geteilt statt die fünfte Wurzel zu ziehen. → **G2** Aufgabe 2"
         },
         {
-          "id": "V5-4a",
+          "id": "V4-4a",
           "label": "4a",
           "punkte": 3,
           "afb": "II",
           "loesung": "38: Körpertemperatur, der sich die Anzeige annähert (waagerechte Asymptote) (1 P, AFB I).\n\n$-16$: Zu Beginn liegt die Anzeige 16 °C unter der Körpertemperatur, $T(0) = 22$ (Zimmertemperatur) (1 P).\n\n0,93: Der Abstand zwischen Anzeige und Körpertemperatur wird pro Sekunde um 7 % kleiner (1 P).\n\n*Typischer Fehler:* $-16$ als Anfangsanzeige gedeutet oder 0,93 als Zunahme der Anzeige um einen festen Prozentsatz. → **N2** Aufgabe 2, **N6** Aufgabe 2"
         },
         {
-          "id": "V5-4b",
+          "id": "V4-4b",
           "label": "4b",
           "punkte": 3,
           "afb": "II",
           "loesung": "Ansatz: $-16 \\cdot 0{,}93^t + 38 = 37{,}8$ (1 P)\n\numgeformt: $0{,}93^t = \\frac{0{,}2}{16} = 0{,}0125$ (1 P)\n\n$t = \\log_{0{,}93}(0{,}0125) \\approx 60{,}4$ s (1 P)\n\n*Typischer Fehler:* $T(t) = 0{,}2$ gesetzt oder den Logarithmus angewendet, bevor die Potenz allein steht. → **N3** Aufgabe 1"
         },
         {
-          "id": "V5-4c",
+          "id": "V4-4c",
           "label": "4c",
           "punkte": 4,
           "afb": "III",
           "loesung": "$T(20) \\approx 34{,}25$; Abweichung $33{,}6 - 34{,}25 \\approx -0{,}65$ °C (1 P, AFB I)\n\n$0{,}65^2 \\approx 0{,}42$; Anteil an $S$: $0{,}42 : 0{,}51 \\approx 82\\,\\%$. Diese eine Abweichung macht den größten Teil von $S$ aus (1 P, AFB II).\n\nDie Aussage stimmt nicht: $S = 0$ hieße, dass alle Messwerte exakt auf dem Graphen liegen. Echte Messwerte sind gerundet und schwanken, das schafft kein Modell (1 P).\n\n$S \\approx 0{,}51$ ist klein im Vergleich zur Erwärmung um 16 °C; bis auf den Wert nach 20 s weichen Modell und Messung weniger als 0,3 °C ab. Das Modell ist brauchbar (1 P).\n\n*Typischer Fehler:* die Abweichung nicht quadriert oder „$S \\neq 0$“ ohne Bezug zur Messungenauigkeit beurteilt. → **N6**"
         },
         {
-          "id": "V5-4d",
+          "id": "V4-4d",
           "label": "4d",
           "punkte": 4,
           "afb": "II",
           "loesung": "Die Anzeige nähert sich der Zimmertemperatur: $c = 22$ (1 P, AFB I).\n\nStartwert: $K(0) = a + 22 = 38 \\Rightarrow a = 16$ (1 P)\n\nalso $K(t) = 16 \\cdot 0{,}93^t + 22$ (1 P)\n\n$0{,}93^t$ wird mit wachsendem $t$ immer kleiner und wird mit der positiven Zahl 16 multipliziert, also nimmt $K(t)$ ausschließlich ab (1 P).\n\n*Typischer Fehler:* $a = -16$ aus dem Erwärmen übernommen oder $c = 38$ (Asymptote mit Startwert verwechselt). → **N6** Aufgabe 2"
         },
         {
-          "id": "V5-4e",
+          "id": "V4-4e",
           "label": "4e",
           "punkte": 3,
           "afb": "III",
