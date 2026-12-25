@@ -60,6 +60,18 @@
     {
       "id": "c8",
       "text": "Elektrische Ladung beschreiben und mit Q = N · e und I = Q : t rechnen"
+    },
+    {
+      "id": "c9",
+      "text": "Den elektrischen Strom in Metallen auf atomarer Ebene erläutern"
+    },
+    {
+      "id": "c10",
+      "text": "Strom- und Spannungsmessgeräte in Funktion und Anwendung erläutern (Multimeter, Messbereich, Innenwiderstand)"
+    },
+    {
+      "id": "c11",
+      "text": "Die Knoten- und Maschenregel auf eine Schaltung anwenden"
     }
   ],
   "phasen": [
@@ -84,8 +96,10 @@
       "farbe": "blau",
       "checkliste": [
         "c8",
+        "c9",
         "c1",
-        "c2"
+        "c2",
+        "c10"
       ]
     },
     {
@@ -107,6 +121,15 @@
       "checkliste": [
         "c5",
         "c6"
+      ]
+    },
+    {
+      "id": "p4",
+      "name": "Kirchhoff’sche Regeln",
+      "untertitel": "Knoten- und Maschenregel",
+      "farbe": "rot",
+      "checkliste": [
+        "c11"
       ]
     }
   ],
@@ -282,7 +305,7 @@
       "titel": "Diagnose: Wo stehe ich?",
       "typ": "wahl",
       "sozialform": "einzel",
-      "dauer_min": 8,
+      "dauer_min": 10,
       "hilfsmittel": "keine",
       "checkliste": [
         "c1",
@@ -291,7 +314,9 @@
         "c4",
         "c5",
         "c6",
-        "c7"
+        "c7",
+        "c10",
+        "c11"
       ],
       "kategorie": "neu",
       "hinweis": "Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notiere zu jeder Antwort, ob du sicher oder unsicher bist. Achte besonders auf Aufgaben, die du falsch und zugleich „sicher“ gelöst hast: Dahinter steckt meist eine Fehlvorstellung.",
@@ -317,7 +342,7 @@
           "label": "2",
           "punkte": 1,
           "afb": "II",
-          "loesung": "**C** – Ein Amperemeter misst die Stromstärke, die durch es hindurchfließt. Es muss deshalb in Reihe zu L2 in deren Zweig liegen. Direkt an der Batterie misst es den Gesamtstrom; parallel zu L2 würde es die Lampe überbrücken, weil es fast keinen Widerstand hat.\n\n*A oder B gewählt?* → **N5** (Simulation), danach **N6** Aufgabe 1c"
+          "loesung": "**C** – Ein Amperemeter misst die Stromstärke, die durch es hindurchfließt. Es muss deshalb in Reihe zu L2 in deren Zweig liegen. Direkt an der Batterie misst es den Gesamtstrom; parallel zu L2 würde es die Lampe überbrücken, weil es fast keinen Widerstand hat.\n\n*A oder B gewählt?* → **N11** (Messgeräte), danach **N5** (Simulation)"
         },
         {
           "id": "N1-3a",
@@ -353,6 +378,20 @@
           "punkte": 1,
           "afb": "I",
           "loesung": "**A** – Die Elektronen bewegen sich durch das Metallgitter und stoßen dabei mit den Atomrümpfen. Dabei geben sie Bewegungsenergie ab, die Atomrümpfe schwingen stärker: Der Draht wird wärmer. Die Atomrümpfe bleiben an ihrem Platz, verbraucht wird kein Elektron.\n\n*B, C oder D gewählt?* → **N4** (Elektronenmodell)"
+        },
+        {
+          "id": "N1-6a",
+          "label": "6a",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "**B** – Knotenregel: Was in den Knoten hineinfließt, fließt auch wieder heraus. $0{,}50\\,\\mathrm{A} = 0{,}20\\,\\mathrm{A} + I$, also $I = 0{,}30\\,\\mathrm{A}$. Im Knoten wird keine Ladung erzeugt oder verbraucht.\n\n*A gewählt?* Die Teilströme ergeben zusammen den Strom in der Zuleitung, sie sind nicht größer. *C oder D gewählt?* Der Strom teilt sich nicht immer zu gleichen Teilen, und „überall gleich“ gilt nur ohne Verzweigung. → **N12** (Knoten- und Maschenregel), danach **N13** (Tandem)"
+        },
+        {
+          "id": "N1-6b",
+          "label": "6b",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "**D** – $0{,}3\\,\\mathrm{A} = 300\\,\\mathrm{mA}$. Passend ist der kleinste Messbereich, der größer ist als der Messwert: $2\\,\\mathrm{A}$. Je kleiner der passende Bereich, desto mehr Stellen zeigt die Anzeige.\n\n*A oder B gewählt?* $300\\,\\mathrm{mA}$ sind mehr als $200\\,\\mathrm{mA}$ – der Bereich ist überschritten. *C gewählt?* Der Bereich $10\\,\\mathrm{A}$ ist sicher, aber ungenauer. → **N11** (Messgeräte)"
         }
       ]
     },
@@ -412,6 +451,126 @@
           "punkte": 3,
           "afb": "III",
           "loesung": "Die Aussage ist falsch. Elektronen werden nicht verbraucht: Im Stromkreis fließen genauso viele Elektronen zum Akku zurück, wie ihn verlassen – die Stromstärke ist überall gleich.\n\nDer Akku treibt die Elektronen nur an, er gibt ihnen Energie mit. Die Spannung sagt, wie viel Energie jede Ladung bekommt; im Gerät wird diese Energie umgewandelt.\n\n„Leer“ heißt: Der Akku kann die Elektronen nicht mehr antreiben, seine Energie ist aufgebraucht. Die Elektronen sind noch da."
+        }
+      ]
+    },
+    {
+      "id": "N10",
+      "titel": "Strom im Metall: Was die Elektronen tun",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 15,
+      "hilfsmittel": "keine",
+      "checkliste": [
+        "c9",
+        "c8",
+        "c1"
+      ],
+      "kategorie": "neu",
+      "bild": "img/st_N10.svg",
+      "pdf": "pdf/N10_Strom_im_Metall.pdf",
+      "aufgaben": [
+        {
+          "id": "N10-1a",
+          "label": "1a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "Die freien Elektronen bewegen sich ungeordnet in alle Richtungen zwischen den Atomrümpfen.\n\nIm Mittel bewegen sich genauso viele in die eine wie in die andere Richtung. Es gibt keine gerichtete Bewegung, also keinen Strom."
+        },
+        {
+          "id": "N10-1b",
+          "label": "1b",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Am Minuspol herrscht Elektronenüberschuss, am Pluspol Elektronenmangel. Die freien Elektronen werden vom Minuspol abgestoßen und vom Pluspol angezogen.\n\nZu ihrer ungeordneten Bewegung kommt deshalb eine gerichtete Bewegung vom Minuspol durch den Draht zum Pluspol – das ist der elektrische Strom. Sie setzt im ganzen Draht zugleich ein, weil überall im Draht schon freie Elektronen sind."
+        },
+        {
+          "id": "N10-2a",
+          "label": "2a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "Am Minuspol sammeln sich Elektronen (Überschuss), am Pluspol fehlen sie (Mangel).\n\nDie Spannung entsteht durch diese Ladungstrennung zwischen den beiden Polen."
+        },
+        {
+          "id": "N10-2b",
+          "label": "2b",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "9-V-Block: Die Spannung ist doppelt so groß wie angegeben. Die Elektronen werden zu stark angetrieben, es fließt ein viel zu großer Strom – die Lampe wird überlastet und kann kaputtgehen.\n\n1,5-V-Zelle: Sie liefert nur ein Drittel der angegebenen Spannung. Die Elektronen werden zu schwach angetrieben, die Lampe leuchtet kaum oder gar nicht.\n\nEin Gerät braucht die Spannung, die der Hersteller angibt."
+        },
+        {
+          "id": "N10-3",
+          "label": "3",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "Die Aussage ist falsch. Die freien Elektronen gehören zum Kupfer selbst (Valenzelektronen) und sind immer im Draht. Die Batterie liefert keine Elektronen, sie treibt die vorhandenen nur an.\n\nWeil der ganze Stromkreis schon mit freien Elektronen „gefüllt“ ist, setzen sie sich beim Schließen überall fast gleichzeitig in Bewegung. Beide Lampen gehen praktisch im selben Augenblick an."
+        }
+      ]
+    },
+    {
+      "id": "N11",
+      "titel": "Messgeräte: Das Multimeter richtig benutzen",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 20,
+      "hilfsmittel": "keine",
+      "checkliste": [
+        "c10",
+        "c2",
+        "c1"
+      ],
+      "kategorie": "neu",
+      "bild": "img/st_N11.svg",
+      "pdf": "pdf/N11_Multimeter.pdf",
+      "aufgaben": [
+        {
+          "id": "N11-1a",
+          "label": "1a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "Buchsen COM und VΩ, Wahlschalter auf V im Bereich 20 (bis 20 V): Das ist der kleinste Bereich über 4,5 V, der Bereich 2 V wäre überschritten.\n\nDas Multimeter wird als Voltmeter parallel zum Lämpchen angeschlossen."
+        },
+        {
+          "id": "N11-1b",
+          "label": "1b",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "Den elektrischen Widerstand, in Ohm (Ω). Das Gerät ist dann ein Ohmmeter; das Bauteil wird dazu aus der Schaltung genommen."
+        },
+        {
+          "id": "N11-2a",
+          "label": "2a",
+          "punkte": 2,
+          "afb": "I",
+          "loesung": "(1) Im Bereich $200\\,\\mathrm{mA}$ zeigt das Gerät Milliampere: $48{,}6\\,\\mathrm{mA} = 0{,}0486\\,\\mathrm{A}$. (2) Im Bereich $2\\,\\mathrm{A}$ zeigt es Ampere: $0{,}049\\,\\mathrm{A} = 49\\,\\mathrm{mA}$ – derselbe Strom, nur mit weniger Stellen.\n\n(3) „OL“: Die Stromstärke von knapp $49\\,\\mathrm{mA}$ ist größer als $20\\,\\mathrm{mA}$, der Messbereich ist überschritten."
+        },
+        {
+          "id": "N11-2b",
+          "label": "2b",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Im größten Bereich wird das Gerät auch bei einer großen Stromstärke nicht überlastet. Zeigt es dann zum Beispiel etwa 0,37 A, schaltet man auf Buchse A und den kleinsten passenden Bereich (2 A) um, weil die Anzeige dort genauer ist."
+        },
+        {
+          "id": "N11-3a",
+          "label": "3a",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Das Amperemeter liegt in Reihe, der ganze Strom fließt durch das Gerät. Hätte es einen großen Widerstand, würde es genau den Strom verkleinern, den es messen soll.\n\nDas Voltmeter liegt parallel und bildet einen zusätzlichen Zweig. Mit kleinem Widerstand flösse durch diesen Zweig viel Strom, die Schaltung würde verändert (bis zum Kurzschluss). Mit sehr großem Widerstand fließt fast nichts hindurch."
+        },
+        {
+          "id": "N11-3b",
+          "label": "3b",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Die beiden Kabel sind vertauscht angeschlossen (Polung): Der Strom fließt in umgekehrter Richtung durch das Gerät. Der Betrag stimmt trotzdem: $0{,}37\\,\\mathrm{A}$."
+        },
+        {
+          "id": "N11-4",
+          "label": "4",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "Richtig ist nur: Bei Stromstärken bis 10 A wird der Bereich nicht überlastet.\n\nAber kleine Stromstärken lassen sich so kaum ablesen: In einem großen Bereich zeigt das Gerät weniger Stellen, Milliampere-Werte werden ungenau oder als 0 angezeigt.\n\nGefährlich wird es, wenn sie so eine Spannung messen will und das Gerät parallel an eine Quelle hält: Über die Buchse 10A hat es fast keinen Widerstand – ein Kurzschluss, Gerät oder Quelle können Schaden nehmen. Urteil: Die Aussage stimmt nicht; Buchse und Bereich müssen zur Messung passen."
         }
       ]
     },
@@ -865,7 +1024,7 @@
           "label": "5",
           "punkte": 3,
           "afb": "III",
-          "loesung": "Gefährlich: Das Amperemeter hat fast keinen Widerstand. Direkt an den Polen entsteht ein Kurzschluss, es fließt eine sehr große Stromstärke – Messgerät, Sicherung oder Batterie können Schaden nehmen.\n\nAußerdem ist die Frage falsch gestellt: Eine Batterie hat keine feste Stromstärke. Die Stromstärke hängt vom angeschlossenen Widerstand ab ($I = \\frac{U}{R}$).\n\nRichtig: einen Verbraucher anschließen und das Amperemeter in Reihe dazu schalten."
+          "loesung": "Gefährlich: Das Amperemeter hat fast keinen Widerstand. Direkt an den Polen entsteht ein Kurzschluss, es fließt eine sehr große Stromstärke – Messgerät, Sicherung oder Batterie können Schaden nehmen.\n\nAußerdem ist die Frage falsch gestellt: Eine Batterie hat keine feste Stromstärke. Die Stromstärke hängt vom angeschlossenen Widerstand ab ($I = \\frac{U}{R}$).\n\nRichtig: einen Verbraucher anschließen und das Amperemeter in Reihe dazu schalten.\n\nMessgeräte richtig anschließen: → **N11**"
         },
         {
           "id": "N8-6",
@@ -877,20 +1036,174 @@
       ]
     },
     {
+      "id": "N12",
+      "titel": "Knoten- und Maschenregel",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 25,
+      "hilfsmittel": "Taschenrechner",
+      "checkliste": [
+        "c11",
+        "c6",
+        "c5"
+      ],
+      "kategorie": "neu",
+      "bild": "img/st_N12.svg",
+      "pdf": "pdf/N12_Knoten_Maschenregel.pdf",
+      "aufgaben": [
+        {
+          "id": "N12-1a",
+          "label": "1a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$0{,}80\\,\\mathrm{A} = 0{,}30\\,\\mathrm{A} + I$, also $I = 0{,}80\\,\\mathrm{A} - 0{,}30\\,\\mathrm{A} = 0{,}50\\,\\mathrm{A}$"
+        },
+        {
+          "id": "N12-1b",
+          "label": "1b",
+          "punkte": 2,
+          "afb": "I",
+          "loesung": "Alle Knoten zusammen: $I = I_1 + I_2 + I_3$, also $I_2 = 0{,}90\\,\\mathrm{A} - 0{,}40\\,\\mathrm{A} - 0{,}20\\,\\mathrm{A} = 0{,}30\\,\\mathrm{A}$\n\nKnoten K1: $I = I_1 + I_K$, also $I_K = 0{,}90\\,\\mathrm{A} - 0{,}40\\,\\mathrm{A} = 0{,}50\\,\\mathrm{A}$. Probe an K2: $I_K = I_2 + I_3 = 0{,}30\\,\\mathrm{A} + 0{,}20\\,\\mathrm{A}$."
+        },
+        {
+          "id": "N12-1c",
+          "label": "1c",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Im Knoten wird Ladung weder erzeugt noch verbraucht, und sie sammelt sich dort auch nicht an. In jeder Sekunde fließt deshalb genauso viel Ladung heraus wie hinein – wegen $I = Q : t$ gilt das auch für die Stromstärken."
+        },
+        {
+          "id": "N12-2a",
+          "label": "2a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "Maschenregel: $U_0 = U_1 + U_2 + U_3$, also $U_3 = 12\\,\\mathrm{V} - 3{,}5\\,\\mathrm{V} - 5{,}0\\,\\mathrm{V} = 3{,}5\\,\\mathrm{V}$\n\nIn der Form des Skripts: $-12\\,\\mathrm{V} + 3{,}5\\,\\mathrm{V} + 5{,}0\\,\\mathrm{V} + 3{,}5\\,\\mathrm{V} = 0$"
+        },
+        {
+          "id": "N12-2b",
+          "label": "2b",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Masche Quelle – $R_1$ – $R_2$: $U_2 = 9{,}0\\,\\mathrm{V} - 5{,}4\\,\\mathrm{V} = 3{,}6\\,\\mathrm{V}$\n\nMasche Quelle – $R_1$ – $R_3$: ebenso $U_3 = 3{,}6\\,\\mathrm{V}$"
+        },
+        {
+          "id": "N12-2c",
+          "label": "2c",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Zu jedem der parallelen Zweige gehört eine Masche mit derselben Quelle und denselben übrigen Bauteilen. In jeder Masche bleibt für den Zweig deshalb dieselbe Teilspannung übrig – wie in Aufgabe 2b.\n\nAuch richtig: Die Masche nur aus den beiden parallelen Zweigen enthält keine Quelle. Läuft man sie einmal herum, zählt eine Teilspannung positiv und die andere negativ: $U_2 - U_3 = 0$, also $U_2 = U_3$."
+        },
+        {
+          "id": "N12-3",
+          "label": "3",
+          "punkte": 3,
+          "afb": "II",
+          "loesung": "Maschenregel: $U_2 = U_3 = 12\\,\\mathrm{V} - 4{,}8\\,\\mathrm{V} = 7{,}2\\,\\mathrm{V}$\n\nKnotenregel: $I_3 = 0{,}60\\,\\mathrm{A} - 0{,}20\\,\\mathrm{A} = 0{,}40\\,\\mathrm{A}$\n\n$R_2 = \\frac{7{,}2\\,\\mathrm{V}}{0{,}20\\,\\mathrm{A}} = 36\\,\\Omega$, $R_3 = \\frac{7{,}2\\,\\mathrm{V}}{0{,}40\\,\\mathrm{A}} = 18\\,\\Omega$"
+        },
+        {
+          "id": "N12-4",
+          "label": "4",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "Herausfließend gemessen: $0{,}30\\,\\mathrm{A} + 0{,}25\\,\\mathrm{A} = 0{,}55\\,\\mathrm{A}$, also $0{,}03\\,\\mathrm{A}$ mehr als hinein. Bei Zeigergeräten mit dem Bereich $1\\,\\mathrm{A}$ liegt die Messunsicherheit bei einigen Hundertstel Ampere je Gerät, dazu kommen Ablesefehler.\n\nDie Abweichung ist so klein, dass sie durch die Messgenauigkeit erklärt wird. Sie widerlegt die Regel nicht – Ladung kann im Knoten nicht entstehen. Urteil: Die Aussage ist nicht haltbar; zur Kontrolle mit einem Gerät im kleineren, passenden Bereich nacheinander an allen drei Stellen messen."
+        }
+      ]
+    },
+    {
+      "id": "N13",
+      "titel": "Tandem: Knoten und Maschen",
+      "typ": "wahl",
+      "sozialform": "tandem",
+      "dauer_min": 12,
+      "hilfsmittel": "Taschenrechner",
+      "checkliste": [
+        "c11",
+        "c5",
+        "c6"
+      ],
+      "kategorie": "neu",
+      "bild": "img/st_N13.svg",
+      "pdf_optional": true,
+      "aufgaben": [
+        {
+          "id": "N13-1",
+          "label": "1",
+          "partner": "A",
+          "punkte": 2,
+          "afb": "I",
+          "aufgabe": "In einen Knoten fließen $1{,}2\\,\\mathrm{A}$ hinein. Heraus fließen $0{,}45\\,\\mathrm{A}$, $0{,}35\\,\\mathrm{A}$ und ein dritter Strom. Berechne ihn.",
+          "tipp": "Knotenregel: hinein = heraus.",
+          "loesung": "$I = 1{,}2\\,\\mathrm{A} - 0{,}45\\,\\mathrm{A} - 0{,}35\\,\\mathrm{A} = 0{,}40\\,\\mathrm{A}$"
+        },
+        {
+          "id": "N13-2",
+          "label": "2",
+          "partner": "B",
+          "punkte": 2,
+          "afb": "I",
+          "aufgabe": "Drei Lampen liegen in Reihe an $9{,}0\\,\\mathrm{V}$. An L1 liegen $2{,}5\\,\\mathrm{V}$, an L2 $4{,}0\\,\\mathrm{V}$. Berechne die Spannung an L3.",
+          "tipp": "Maschenregel: $U_0 = U_1 + U_2 + U_3$.",
+          "loesung": "$U_3 = 9{,}0\\,\\mathrm{V} - 2{,}5\\,\\mathrm{V} - 4{,}0\\,\\mathrm{V} = 2{,}5\\,\\mathrm{V}$"
+        },
+        {
+          "id": "N13-3",
+          "label": "3",
+          "partner": "A",
+          "punkte": 2,
+          "afb": "II",
+          "aufgabe": "Zwei Widerstände liegen parallel an $6{,}0\\,\\mathrm{V}$. $R_1 = 15\\,\\Omega$, in der Zuleitung fließen $0{,}70\\,\\mathrm{A}$. Berechne die Stromstärke durch $R_2$.",
+          "tipp": "Erst den Strom durch R₁ mit dem Ohm’schen Gesetz, dann die Knotenregel.",
+          "loesung": "$I_1 = \\frac{6{,}0\\,\\mathrm{V}}{15\\,\\Omega} = 0{,}40\\,\\mathrm{A}$, $I_2 = 0{,}70\\,\\mathrm{A} - 0{,}40\\,\\mathrm{A} = 0{,}30\\,\\mathrm{A}$"
+        },
+        {
+          "id": "N13-4",
+          "label": "4",
+          "partner": "B",
+          "punkte": 2,
+          "afb": "II",
+          "aufgabe": "$R_1 = 10\\,\\Omega$ und $R_2$ liegen in Reihe an $12\\,\\mathrm{V}$, es fließen $0{,}40\\,\\mathrm{A}$. Berechne die Spannung an $R_1$ und mit der Maschenregel die Spannung an $R_2$.",
+          "tipp": "U₁ = R₁ · I, dann U₂ = U₀ − U₁.",
+          "loesung": "$U_1 = 10\\,\\Omega \\cdot 0{,}40\\,\\mathrm{A} = 4{,}0\\,\\mathrm{V}$, $U_2 = 12\\,\\mathrm{V} - 4{,}0\\,\\mathrm{V} = 8{,}0\\,\\mathrm{V}$"
+        },
+        {
+          "id": "N13-5",
+          "label": "5",
+          "partner": "A",
+          "punkte": 2,
+          "afb": "II",
+          "aufgabe": "An einem Knoten mit vier Leitungen fließen $0{,}30\\,\\mathrm{A}$ hinein, $0{,}45\\,\\mathrm{A}$ und $0{,}20\\,\\mathrm{A}$ heraus. Berechne den Strom in der vierten Leitung und gib an, ob er in den Knoten hinein- oder aus ihm herausfließt.",
+          "tipp": "Vergleiche die Summe von „hinein“ mit der Summe von „heraus“.",
+          "loesung": "Heraus: $0{,}45\\,\\mathrm{A} + 0{,}20\\,\\mathrm{A} = 0{,}65\\,\\mathrm{A}$, hinein bisher nur $0{,}30\\,\\mathrm{A}$.\n\nIn der vierten Leitung fließen $0{,}35\\,\\mathrm{A}$ **hinein**."
+        },
+        {
+          "id": "N13-6",
+          "label": "6",
+          "partner": "B",
+          "punkte": 2,
+          "afb": "II",
+          "aufgabe": "Eine Quelle mit $9{,}0\\,\\mathrm{V}$ versorgt einen Widerstand in Reihe zu zwei parallelen Lampen. Am Widerstand liegen $3{,}0\\,\\mathrm{V}$, durch die Lampen fließen $0{,}25\\,\\mathrm{A}$ und $0{,}15\\,\\mathrm{A}$. Berechne die Spannung an jeder Lampe und die Stromstärke durch den Widerstand.",
+          "tipp": "Masche über eine Lampe; Knoten vor den Lampen.",
+          "loesung": "Maschenregel: $U_L = 9{,}0\\,\\mathrm{V} - 3{,}0\\,\\mathrm{V} = 6{,}0\\,\\mathrm{V}$ an jeder Lampe\n\nKnotenregel: $I = 0{,}25\\,\\mathrm{A} + 0{,}15\\,\\mathrm{A} = 0{,}40\\,\\mathrm{A}$"
+        }
+      ]
+    },
+    {
       "id": "N9",
       "titel": "Check-out: Was kann ich jetzt?",
       "typ": "wahl",
       "sozialform": "einzel",
-      "dauer_min": 8,
+      "dauer_min": 10,
       "hilfsmittel": "keine",
       "checkliste": [
+        "c11",
         "c5",
         "c6",
         "c1",
         "c2",
         "c3",
         "c4",
-        "c7"
+        "c7",
+        "c10"
       ],
       "kategorie": "neu",
       "hinweis": "Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notiere zu jeder Antwort, ob du sicher oder unsicher bist. Achte besonders auf Aufgaben, die du falsch und zugleich „sicher“ gelöst hast: Dahinter steckt meist eine Fehlvorstellung. Vergleiche danach mit deinem Ergebnis in N1.",
@@ -916,7 +1229,7 @@
           "label": "2",
           "punkte": 1,
           "afb": "II",
-          "loesung": "**D** – Der Gesamtstrom fließt nur in der Leitung zwischen Batterie und erster Verzweigung. In einem Zweig misst man nur dessen Teilstrom; parallel zur Batterie entstünde ein Kurzschluss.\n\n*Wieder daneben?* → **N5**"
+          "loesung": "**D** – Der Gesamtstrom fließt nur in der Leitung zwischen Batterie und erster Verzweigung. In einem Zweig misst man nur dessen Teilstrom; parallel zur Batterie entstünde ein Kurzschluss.\n\n*Wieder daneben?* → **N11** (Messgeräte), danach **N5**"
         },
         {
           "id": "N9-3a",
@@ -952,6 +1265,20 @@
           "punkte": 1,
           "afb": "II",
           "loesung": "**B** – Durch den dünnen Draht müssen genauso viele Elektronen pro Sekunde wie durch die dicke Leitung. Sie stoßen dort viel häufiger mit den Atomrümpfen und geben Energie ab: Der Glühdraht hat den viel größeren Widerstand und wird heiß.\n\n*Wieder daneben?* → **N4**"
+        },
+        {
+          "id": "N9-6a",
+          "label": "6a",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "**C** – Knotenregel: $I = 0{,}15\\,\\mathrm{A} + 0{,}25\\,\\mathrm{A} + 0{,}10\\,\\mathrm{A} = 0{,}50\\,\\mathrm{A}$.\n\n*Wieder daneben?* → **N12**"
+        },
+        {
+          "id": "N9-6b",
+          "label": "6b",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "**A** – $1{,}2\\,\\mathrm{A} = 1\\,200\\,\\mathrm{mA}$. Der kleinste Bereich darüber ist $2\\,\\mathrm{A}$; $20\\,\\mathrm{mA}$ und $200\\,\\mathrm{mA}$ wären überschritten, $10\\,\\mathrm{A}$ zeigt weniger Stellen.\n\n*Wieder daneben?* → **N11**"
         }
       ]
     },
@@ -960,18 +1287,20 @@
       "titel": "Der elektrische Weidezaun",
       "typ": "wahl",
       "sozialform": "einzel",
-      "dauer_min": 25,
+      "dauer_min": 30,
       "hilfsmittel": "Taschenrechner",
       "checkliste": [
         "c8",
         "c1",
         "c2",
+        "c9",
+        "c10",
         "g1",
         "g2",
         "g6"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Elementarladung $e = 1{,}6 \\cdot 10^{-19}\\,\\mathrm{C}$. Vernetzt die Grundlagen mit Phase 1 (Ladung, Strom und Spannung) – am besten nach N2.",
+      "hinweis": "Elementarladung $e = 1{,}6 \\cdot 10^{-19}\\,\\mathrm{C}$. Vernetzt die Grundlagen mit Phase 1 (Ladung, Strom und Spannung) – am besten nach N2, N10 und N11.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Weidezaun.pdf",
       "aufgaben": [
@@ -1017,6 +1346,20 @@
           "punkte": 3,
           "afb": "III",
           "loesung": "Ursache: Trockener Boden leitet sehr schlecht. Der Stromkreis über die Erde ist kaum noch geschlossen, durch die Kuh fließt nur ein sehr kleiner Strom.\n\nMit dem zweiten Draht gibt es einen Rückweg ohne Boden: Berührt eine Kuh beide Drähte zugleich, schließt sie den Stromkreis direkt zwischen den beiden Anschlüssen des Geräts und bekommt einen kräftigen Schlag.\n\nUrteil: Der Rat ist sinnvoll. Grenzen: Es wirkt nur, wenn das Tier beide Drähte berührt; die Drähte dürfen sich nie berühren – sonst ist der Stromkreis kurzgeschlossen und der Zaun wirkt gar nicht mehr."
+        },
+        {
+          "id": "V1-5a",
+          "label": "5a",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "$8{,}0\\,\\mathrm{kV} = 8\\,000\\,\\mathrm{V}$ liegen weit über dem größten Messbereich von $600\\,\\mathrm{V}$: Das Multimeter ist überlastet, es zeigt bestenfalls „OL“ an oder nimmt Schaden – und über die Messleitungen wird es für die messende Person gefährlich.\n\nEin geeignetes Gerät muss für Spannungen von mehr als 8 kV gebaut sein und den sehr kurzen Impuls (0,30 ms) erfassen können. Dafür gibt es eigene Weidezaun-Prüfgeräte."
+        },
+        {
+          "id": "V1-5b",
+          "label": "5b",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "Während des Impulses treibt das Gerät die freien Elektronen an: Zusätzlich zu ihrer ungeordneten Bewegung bewegen sie sich gerichtet durch den Zaundraht – es fließt Strom durch Draht, Kuh und Boden.\n\nZwischen zwei Impulsen fehlt der Antrieb: Die Elektronen bleiben im Draht und bewegen sich nur ungeordnet, es fließt kein Strom."
         }
       ]
     },
@@ -1253,6 +1596,88 @@
           "punkte": 2,
           "afb": "III",
           "loesung": "Nein: Der NTC misst seine eigene Temperatur. In der Sonne wird er wärmer als die Luft, die Ventilatoren schalten zu früh ein.\n\nWeitere Grenze (eine genügt): Eigenerwärmung durch den Messstrom (M3), der Fühler braucht Zeit, M1 gilt nur bei kleinem Messstrom."
+        }
+      ]
+    },
+    {
+      "id": "V4",
+      "titel": "Das Bordnetz im Wohnmobil",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 25,
+      "hilfsmittel": "Taschenrechner",
+      "checkliste": [
+        "c11",
+        "c10",
+        "c9",
+        "c6",
+        "c5",
+        "c3",
+        "c1",
+        "g5",
+        "g6",
+        "g3"
+      ],
+      "kategorie": "vernetzen",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 4 (Ladung, Strom und Spannung; Widerstand und Kennlinien; Schaltungen berechnen; Kirchhoff’sche Regeln) – am besten nach N12 bis N13.",
+      "bild": "img/st_V4.svg",
+      "pdf": "pdf/V4_Bordnetz_Wohnmobil.pdf",
+      "aufgaben": [
+        {
+          "id": "V4-1a",
+          "label": "1a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "Parallel bekommt jedes Gerät die volle Spannung von 12 V, für die es vom Hersteller gebaut ist. Außerdem lässt sich jedes Gerät einzeln schalten, und fällt eines aus, laufen die anderen weiter."
+        },
+        {
+          "id": "V4-1b",
+          "label": "1b",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "$1\\,200\\,\\mathrm{mA} = 1{,}2\\,\\mathrm{A}$\n\nKnotenregel am Verteiler: $I = 4{,}0\\,\\mathrm{A} + 0{,}50\\,\\mathrm{A} + 0{,}50\\,\\mathrm{A} + 1{,}2\\,\\mathrm{A} = 6{,}2\\,\\mathrm{A}$"
+        },
+        {
+          "id": "V4-1c",
+          "label": "1c",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Reserve: $10\\,\\mathrm{A} - 6{,}2\\,\\mathrm{A} = 3{,}8\\,\\mathrm{A}$; $3{,}8\\,\\mathrm{A} : 0{,}50\\,\\mathrm{A} = 7{,}6$\n\nAlso 7 Leuchten (dann $9{,}7\\,\\mathrm{A}$); mit der achten wären es $10{,}2\\,\\mathrm{A}$."
+        },
+        {
+          "id": "V4-2a",
+          "label": "2a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "Buchsen COM und 10A, Bereich $10\\,\\mathrm{A}$: $6{,}2\\,\\mathrm{A}$ sind mehr als die $2\\,\\mathrm{A}$ der Buchse A."
+        },
+        {
+          "id": "V4-2b",
+          "label": "2b",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Als Amperemeter muss es in Reihe liegen, damit der ganze Strom durch das Gerät fließt: Leitung auftrennen, Multimeter dazwischen.\n\nAn den Polen der Batterie läge sein sehr kleiner Innenwiderstand direkt an der Quelle – ein Kurzschluss mit sehr großer Stromstärke."
+        },
+        {
+          "id": "V4-3a",
+          "label": "3a",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Masche Batterie – Hinleitung – Pumpe – Rückleitung: $U_0 = U_{Leitung} + U_{Pumpe}$, also $U_{Leitung} = 12{,}0\\,\\mathrm{V} - 11{,}4\\,\\mathrm{V} = 0{,}6\\,\\mathrm{V}$\n\n$R = \\frac{0{,}6\\,\\mathrm{V}}{4{,}0\\,\\mathrm{A}} = 0{,}15\\,\\Omega$"
+        },
+        {
+          "id": "V4-3b",
+          "label": "3b",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "Die Batterie treibt die freien Elektronen gerichtet vom Minuspol durch Leitung und Pumpe zum Pluspol. Unterwegs stoßen sie mit den Atomrümpfen und geben dabei Energie ab: Die Leitungen werden warm (nur wenig, weil ihr Widerstand klein ist)."
+        },
+        {
+          "id": "V4-4",
+          "label": "4",
+          "punkte": 3,
+          "afb": "III",
+          "loesung": "In Reihe addieren sich die Spannungen: 24 V am Verteiler. Die Pumpe ist für 12 V gebaut – mit der doppelten Spannung fließt etwa der doppelte Strom, sie wird überlastet und kann kaputtgehen. Dasselbe gilt für die Leuchten und die Ladebuchse am selben Verteiler.\n\nAußerdem stimmt die Rechnung nicht: Bei etwa doppelter Stromstärke liegt an der Leitung auch etwa die doppelte Spannung ($U = R \\cdot I \\approx 0{,}15\\,\\Omega \\cdot 8\\,\\mathrm{A} = 1{,}2\\,\\mathrm{V}$).\n\nUrteil: ungeeignet. Besser ist eine dickere oder kürzere Leitung: Ihr Widerstand ist kleiner, deshalb liegt an ihr eine kleinere Spannung, und an der Pumpe kommen fast die vollen 12 V an."
         }
       ]
     }

@@ -161,7 +161,7 @@
           "name": "Elektrizität – Lerntheke",
           "fach": "physik",
           "aktiv": true,
-          "beschreibung": "Ladung, Stromstärke und Spannung, Ohm’sches Gesetz, Kennlinien, Reihen- und Parallelschaltung, Elektronenmodell"
+          "beschreibung": "Ladung, Stromstärke und Spannung, Ohm’sches Gesetz, Kennlinien, Reihen- und Parallelschaltung, Elektronenmodell, Messgeräte, Kirchhoff’sche Regeln"
         },
         {
           "id": "energie",

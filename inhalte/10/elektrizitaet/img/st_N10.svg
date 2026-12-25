@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 70" width="160" height="70"
+     role="img" aria-label="Metallgitter mit freien Elektronen, die vom Minuspol zum Pluspol wandern">
+  <style>
+    .akzent { fill: none; stroke: #2E75B6; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+    .marke  { fill: #2E75B6; }
+    .grau   { fill: none; stroke: #6b7280; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+    .hilfs  { fill: none; stroke: #9097a0; stroke-width: 1.2; stroke-linecap: round; }
+    .fuell  { fill: #2E75B6; fill-opacity: .14; }
+    .text   { fill: #646a72; font: 600 11px 'Source Sans 3', system-ui, sans-serif; }
+    .gross  { font-size: 20px; font-weight: 700; }
+    @media (prefers-color-scheme: dark) {
+      .akzent { stroke: #7BAEE8; }
+      .marke  { fill: #7BAEE8; }
+      .grau   { stroke: #9aa1a9; }
+      .hilfs  { stroke: #6b7280; }
+      .fuell  { fill: #7BAEE8; fill-opacity: .18; }
+      .text   { fill: #9aa1a9; }
+    }
+  </style>
+  <circle class="grau" cx="38" cy="14" r="5"/>
+  <circle class="grau" cx="38" cy="35" r="5"/>
+  <circle class="grau" cx="38" cy="56" r="5"/>
+  <circle class="grau" cx="59" cy="14" r="5"/>
+  <circle class="grau" cx="59" cy="35" r="5"/>
+  <circle class="grau" cx="59" cy="56" r="5"/>
+  <circle class="grau" cx="80" cy="14" r="5"/>
+  <circle class="grau" cx="80" cy="35" r="5"/>
+  <circle class="grau" cx="80" cy="56" r="5"/>
+  <circle class="grau" cx="101" cy="14" r="5"/>
+  <circle class="grau" cx="101" cy="35" r="5"/>
+  <circle class="grau" cx="101" cy="56" r="5"/>
+  <circle class="grau" cx="122" cy="14" r="5"/>
+  <circle class="grau" cx="122" cy="35" r="5"/>
+  <circle class="grau" cx="122" cy="56" r="5"/>
+  <circle class="marke" cx="48" cy="24" r="2.4"/>
+  <circle class="marke" cx="70" cy="46" r="2.4"/>
+  <circle class="marke" cx="90" cy="22" r="2.4"/>
+  <circle class="marke" cx="112" cy="36" r="2.4"/>
+  <circle class="marke" cx="60" cy="58" r="2.4"/>
+  <circle class="marke" cx="128" cy="50" r="2.4"/>
+  <path class="akzent" d="M40 66 H124 M116 61 l8 5 l-8 5"/>
+  <text class="text gross" x="8" y="44">−</text>
+  <text class="text gross" x="140" y="44">+</text>
+</svg>
