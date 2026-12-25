@@ -3,7 +3,7 @@
   "titel": "Energie",
   "fach": "physik",
   "anrede": "du",
-  "hinweis": "Alle Stationen sind testrelevant. Bist du beim Vorwissen aus früheren Jahren unsicher (Einheiten, Formeln umstellen, Gewichtskraft, Geschwindigkeit, Dichte, Ohm’sches Gesetz), beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt ihn auf. Die **neuen Themen** beginnen mit N1 (Diagnose) – die Lösungen von N1 empfehlen dir passende Stationen – und folgen dem Lernweg bis N9. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N2 (Energie und Leistung), V2 nach N3 bis N4 (mechanische Energie), V3 nach N5 bis N9 (Wärme und Wirkungsgrad). N10 (Check-out) bearbeitest du am Ende – vergleiche dann deine Punkte in N1 und N10. Ganz zum Schluss prüft V4 (Probearbeit, 60 Minuten) alles wie im Test.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | N1 zeigt, welche Stationen zu dir passen | Zum Schluss N1 mit N10 vergleichen | V4 am Ende: Probearbeit wie im Test",
   "checkliste": [
     {
       "id": "g1",
@@ -143,7 +143,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Taschenrechner und Regelheft, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2. Ortsfaktor $g = 9{,}81\\,\\mathrm{N/kg}$.",
+      "hinweis": "Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2. Ortsfaktor $g = 9{,}81\\,\\mathrm{N/kg}$.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -249,7 +249,7 @@
         "g4"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Taschenrechner und Regelheft, 15 Minuten. Übt typische Lücken aus G1: Einheiten umrechnen, Dichte, Gewichtskraft, Formeln umstellen, Ohm’sches Gesetz und Geschwindigkeit. Ortsfaktor $g = 9{,}81\\,\\mathrm{N/kg}$.",
+      "hinweis": "Übt typische Lücken aus G1: Einheiten umrechnen, Dichte, Gewichtskraft, Formeln umstellen, Ohm’sches Gesetz und Geschwindigkeit. Ortsfaktor $g = 9{,}81\\,\\mathrm{N/kg}$.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Auffrischen_Grundlagen.pdf",
       "aufgaben": [
@@ -301,7 +301,7 @@
         "c11"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Hilfsmittel, 8 Minuten. Je Teilaufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Schreibe Buchstabe, Begründung (ein Stichwort oder ein Satz) und „sicher“ oder „unsicher“ in deine Notizen. Achte besonders auf Aufgaben, die du falsch und zugleich „sicher“ gelöst hast: Dahinter steckt meist eine Fehlvorstellung.",
+      "hinweis": "Je Teilaufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Schreibe Buchstabe, Begründung (ein Stichwort oder ein Satz) und „sicher“ oder „unsicher“ in deine Notizen. Achte besonders auf Aufgaben, die du falsch und zugleich „sicher“ gelöst hast: Dahinter steckt meist eine Fehlvorstellung.",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Diagnose.pdf",
       "aufgaben": [
@@ -684,7 +684,7 @@
         "c10"
       ],
       "kategorie": "neu",
-      "hinweis": "Zwei Personen, zwei Tablets, Taschenrechner. Wer die Nummer hat, rechnet laut vor; das Gegenüber kontrolliert mit der Lösung und gibt bei Bedarf den Tipp. Ortsfaktor $g = 9{,}81\\,\\mathrm{N/kg}$.",
+      "hinweis": "Ortsfaktor $g = 9{,}81\\,\\mathrm{N/kg}$.",
       "bild": "img/st_N7.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -906,7 +906,7 @@
         "c2"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Hilfsmittel, 8 Minuten. Je Teilaufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Schreibe Buchstabe, Begründung (ein Stichwort oder ein Satz) und „sicher“ oder „unsicher“ in deine Notizen. Achte besonders auf Aufgaben, die du falsch und zugleich „sicher“ gelöst hast: Dahinter steckt meist eine Fehlvorstellung. Vergleiche danach mit deinem Ergebnis in N1.",
+      "hinweis": "Je Teilaufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Schreibe Buchstabe, Begründung (ein Stichwort oder ein Satz) und „sicher“ oder „unsicher“ in deine Notizen. Achte besonders auf Aufgaben, die du falsch und zugleich „sicher“ gelöst hast: Dahinter steckt meist eine Fehlvorstellung. Vergleiche danach mit deinem Ergebnis in N1.",
       "bild": "img/st_N10.svg",
       "pdf": "pdf/N10_Check-out.pdf",
       "aufgaben": [
@@ -984,7 +984,7 @@
         "g6"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Taschenrechner und Regelheft, 20 Minuten. Vernetzt die Grundlagen mit Phase 1 (Energie und Leistung) – am besten nach N2.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 (Energie und Leistung) – am besten nach N2.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Strom_vom_Fahrrad.pdf",
       "aufgaben": [
@@ -1036,7 +1036,7 @@
         "g2"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Taschenrechner und Regelheft, 25 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 2 (Energie und Leistung, mechanische Energie) – am besten nach N3 bis N4.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 2 (Energie und Leistung, mechanische Energie) – am besten nach N3 bis N4.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Bungee_Sprung.pdf",
       "aufgaben": [
@@ -1098,7 +1098,7 @@
         "g4"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Taschenrechner und Regelheft, 25 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 3 (Energie und Leistung, mechanische Energie, Wärme und Wirkungsgrad) – am besten nach N5 bis N9.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 3 (Energie und Leistung, mechanische Energie, Wärme und Wirkungsgrad) – am besten nach N5 bis N9.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Solarheizung_Freibad.pdf",
       "aufgaben": [

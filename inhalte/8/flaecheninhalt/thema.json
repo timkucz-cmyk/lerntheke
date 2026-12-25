@@ -3,7 +3,7 @@
   "titel": "Flächeninhalt ebener Figuren",
   "fach": "mathe",
   "anrede": "du",
-  "hinweis": "Alle Stationen sind wichtig für die Klassenarbeit. Bist du bei Winkeln, Flächeneinheiten, Rechtecken, Konstruktionen oder beim Lösen von Gleichungen unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt das Grundwissen auf. Die **neuen Themen** beginnen mit N1 und folgen dem Lernweg bis N9 – dein Check-out aus dem Unterricht zeigt dir, welche du besonders brauchst. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N1 bis N3 (Vierecke und Kongruenz), V2 nach N4 bis N5 (Parallelogramm und Dreieck), V3 nach N6 bis N9 (Trapez, Drachen, Vielecke). Den Taschenrechner benutzt du nur, wo er bei der Station steht. Geodreieck und Zirkel bereitlegen; dein Regelheft darfst du benutzen. Ganz zum Schluss prüft V4 (Probearbeit, 60 Minuten) alles zusammen wie in der Klassenarbeit.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | Dein Check-out aus dem Unterricht zeigt, was du besonders brauchst | V4 am Ende: Probearbeit wie in der Klassenarbeit",
   "checkliste": [
     {
       "id": "g1",
@@ -133,7 +133,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2.",
+      "hinweis": "Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -239,7 +239,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 15 Minuten. Übt die typischen Lücken aus dem Check-in G1: Aufgabe 1 Winkel und Dreiecksarten, 2 Flächeneinheiten, 3 Rechteck und Gleichung, 4 Dreieck zeichnen und Lot fällen.",
+      "hinweis": "Übt die typischen Lücken aus dem Check-in G1: Aufgabe 1 Winkel und Dreiecksarten, 2 Flächeneinheiten, 3 Rechteck und Gleichung, 4 Dreieck zeichnen und Lot fällen.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Auffrischen_Grundwissen.pdf",
       "aufgaben": [
@@ -298,7 +298,7 @@
         "c2"
       ],
       "kategorie": "neu",
-      "hinweis": "Zu zweit mit zwei Tablets. Eine Person wählt A, die andere B. Wer dran ist, antwortet laut und begründet; die andere Person sieht die Lösung, gibt bei Bedarf den Tipp und kontrolliert.",
+      "hinweis": "Begründet jede Antwort.",
       "bild": "img/st_N1.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -395,7 +395,7 @@
         "c9"
       ],
       "kategorie": "neu",
-      "hinweis": "Zu zweit mit zwei Tablets. Eine Person wählt A, die andere B. Wer dran ist, entscheidet laut: eindeutig, mehrdeutig oder unmöglich – und nennt den Grund. Die andere Person kontrolliert.",
+      "hinweis": "Eindeutig, mehrdeutig oder unmöglich? Nennt immer den Grund.",
       "bild": "img/st_N2.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -493,7 +493,7 @@
         "c9"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 25 Minuten, Geodreieck und Zirkel. Konstruieren und Eindeutigkeit begründen.",
+      "hinweis": "Konstruieren und Eindeutigkeit begründen.",
       "bild": "img/st_N3.svg",
       "pdf": "pdf/N3_Vierecke_konstruieren.pdf",
       "aufgaben": [
@@ -566,7 +566,6 @@
         "c5"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 15 Minuten, Taschenrechner.",
       "bild": "img/st_N4.svg",
       "pdf": "pdf/N4_Parallelogramm.pdf",
       "aufgaben": [
@@ -612,7 +611,6 @@
         "c4"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 30 Minuten, Geodreieck und Taschenrechner.",
       "bild": "img/st_N5.svg",
       "pdf": "pdf/N5_Dreiecke.pdf",
       "aufgaben": [
@@ -707,7 +705,6 @@
         "c6"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, Taschenrechner.",
       "bild": "img/st_N6.svg",
       "pdf": "pdf/N6_Trapez.pdf",
       "aufgaben": [
@@ -937,7 +934,6 @@
         "c8"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 25 Minuten, Geodreieck und Taschenrechner.",
       "bild": "img/st_N8.svg",
       "pdf": "pdf/N8_Vielecke.pdf",
       "aufgaben": [
@@ -1190,7 +1186,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 (Vierecke und Kongruenz) – am besten nach N1 bis N3.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 (Vierecke und Kongruenz) – am besten nach N1 bis N3.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Wintergarten.pdf",
       "aufgaben": [
@@ -1271,7 +1267,7 @@
         "g6"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 bis 2 (Vierecke und Kongruenz, Parallelogramm und Dreieck) – am besten nach N4 bis N5.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 2 (Vierecke und Kongruenz, Parallelogramm und Dreieck) – am besten nach N4 bis N5.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Schraegparken.pdf",
       "aufgaben": [
@@ -1345,7 +1341,7 @@
         "g6"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 bis 3 (Vierecke und Kongruenz, Parallelogramm und Dreieck, Trapez, Drachen und Vielecke) – am besten nach N6 bis N9.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 3 (Vierecke und Kongruenz, Parallelogramm und Dreieck, Trapez, Drachen und Vielecke) – am besten nach N6 bis N9.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Funbox.pdf",
       "aufgaben": [

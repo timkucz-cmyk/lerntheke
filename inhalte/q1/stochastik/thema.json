@@ -3,7 +3,7 @@
   "titel": "Stochastik",
   "fach": "mathe",
   "anrede": "sie",
-  "hinweis": "Alle Stationen sind abiturrelevant – auch die Grundlagen. Sind Sie beim Vorwissen aus Klasse E unsicher (Baumdiagramm, Gegenereignis, bedingte Wahrscheinlichkeit, Vierfeldertafel, Unabhängigkeit), beginnen Sie mit den **Grundlagen**: G1 (Check-in) zeigt Ihnen, welcher Block noch fehlt, G2 frischt das Vorwissen auf. Die **neuen Themen** beginnen mit N1 (Diagnose) – die Lösungen von N1 empfehlen Ihnen passende Stationen – und folgen dem Lernweg bis N14. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N2 (Daten auswerten), V2 nach N3 bis N6 (Zufallsgrößen), V3 nach N7 bis N14 als Komplexaufgabe. N15 (Check-out) bearbeiten Sie am Ende – vergleichen Sie dann Ihre Punkte in N1 und N15. Ganz zum Schluss können Sie mit V4 (Probeklausur, 90 Minuten) unter Klausurbedingungen üben.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | N1 zeigt, welche Stationen zu Ihnen passen | Zum Schluss N1 mit N15 vergleichen | Grundlagen sind abiturrelevant | V4 am Ende: Probeklausur",
   "checkliste": [
     {
       "id": "g1",
@@ -158,7 +158,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Ohne Taschenrechner, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeiten Sie die Blöcke, bei denen Sie in der Selbsteinschätzung unsicher sind. Lücken schließen Sie danach mit G2.",
+      "hinweis": "Ohne Taschenrechner. Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeiten Sie die Blöcke, bei denen Sie in der Selbsteinschätzung unsicher sind. Lücken schließen Sie danach mit G2.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -299,7 +299,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "WTR und Formeldokument zugelassen, 15 Minuten. Übt die typischen Lücken aus G1: Ziehen ohne Zurücklegen, Gegenereignis, Baum invertieren, Schreibweisen, Vierfeldertafel und Unabhängigkeit.",
+      "hinweis": "Formeldokument zugelassen. Übt die typischen Lücken aus G1: Ziehen ohne Zurücklegen, Gegenereignis, Baum invertieren, Schreibweisen, Vierfeldertafel und Unabhängigkeit.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Auffrischen.pdf",
       "aufgaben": [
@@ -366,7 +366,7 @@
         "c14"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Hilfsmittel, 8 Minuten. Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung.",
+      "hinweis": "Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung.",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Diagnose.pdf",
       "aufgaben": [
@@ -441,7 +441,7 @@
         "c3"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten. Nutzen Sie den Statistikmodus des WTR; die Varianz in Aufgabe 2 rechnen Sie von Hand.",
+      "hinweis": "Formeldokument zugelassen. Nutzen Sie den Statistikmodus des WTR; die Varianz in Aufgabe 2 rechnen Sie von Hand.",
       "bild": "img/st_N2.svg",
       "pdf": "pdf/N2_Lage_Streumasse.pdf",
       "aufgaben": [
@@ -503,7 +503,7 @@
         "g2"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Taschenrechner, 20 Minuten. Rechnen Sie mit Brüchen; ein gemeinsamer Nenner 36 hilft.",
+      "hinweis": "Ohne Taschenrechner. Rechnen Sie mit Brüchen; ein gemeinsamer Nenner 36 hilft.",
       "bild": "img/st_N3.svg",
       "pdf": "pdf/N3_Zufallsgroessen.pdf",
       "aufgaben": [
@@ -579,7 +579,7 @@
         "c5"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 15 Minuten. Wer mag, baut die Simulation zusätzlich in Excel oder Numbers nach.",
+      "hinweis": "Formeldokument zugelassen. Wer mag, baut die Simulation zusätzlich in Excel oder Numbers nach.",
       "bild": "img/st_N4.svg",
       "pdf": "pdf/N4_Simulation.pdf",
       "aufgaben": [
@@ -640,7 +640,7 @@
         "c4"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten. Gewinn = Auszahlung − Einsatz; fair heißt: Der erwartete Gewinn ist 0 €.",
+      "hinweis": "Formeldokument zugelassen. Gewinn = Auszahlung − Einsatz; fair heißt: Der erwartete Gewinn ist 0 €.",
       "bild": "img/st_N5.svg",
       "pdf": "pdf/N5_Erwartungswert.pdf",
       "aufgaben": [
@@ -708,7 +708,7 @@
         "c5"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 15 Minuten. Varianz und Standardabweichung stehen im Formeldokument.",
+      "hinweis": "Formeldokument zugelassen. Varianz und Standardabweichung stehen im Formeldokument.",
       "bild": "img/st_N6.svg",
       "pdf": "pdf/N6_Streuung.pdf",
       "aufgaben": [
@@ -776,7 +776,7 @@
         "c12"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Taschenrechner, 15 Minuten. Ergebnisse dürfen als Term oder Bruch stehen bleiben.",
+      "hinweis": "Ohne Taschenrechner. Ergebnisse dürfen als Term oder Bruch stehen bleiben.",
       "bild": "img/st_N7.svg",
       "pdf": "pdf/N7_Bernoulli.pdf",
       "aufgaben": [
@@ -830,7 +830,7 @@
         "c11"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten. Übersetzen Sie jede Formulierung zuerst in $X\\le k$, $X=k$ oder $X\\ge k$.",
+      "hinweis": "Formeldokument zugelassen. Übersetzen Sie jede Formulierung zuerst in $X\\le k$, $X=k$ oder $X\\ge k$.",
       "bild": "img/st_N8.svg",
       "pdf": "pdf/N8_Binomialverteilung.pdf",
       "aufgaben": [
@@ -898,7 +898,7 @@
         "c6"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 15 Minuten. $\\mu=n\\cdot p$ und $\\sigma=\\sqrt{n\\cdot p\\cdot(1-p)}$ stehen im Formeldokument.",
+      "hinweis": "Formeldokument zugelassen. $\\mu=n\\cdot p$ und $\\sigma=\\sqrt{n\\cdot p\\cdot(1-p)}$ stehen im Formeldokument.",
       "bild": "img/st_N9.svg",
       "pdf": "pdf/N9_Histogramm_Erwartungswert.pdf",
       "aufgaben": [
@@ -952,7 +952,6 @@
         "c13"
       ],
       "kategorie": "neu",
-      "hinweis": "Zwei Personen, zwei Tablets, WTR erlaubt. Wer die Nummer hat, rechnet laut vor; das Gegenüber kontrolliert mit der Lösung und gibt bei Bedarf den Tipp.",
       "bild": "img/st_N10.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -1071,7 +1070,7 @@
         "c12"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten. Die Formel der hypergeometrischen Verteilung steht nicht im Formeldokument – sie steht im Kasten.",
+      "hinweis": "Formeldokument zugelassen. Die Formel der hypergeometrischen Verteilung steht nicht im Formeldokument – sie steht im Kasten.",
       "bild": "img/st_N11.svg",
       "pdf": "pdf/N11_Hypergeometrisch.pdf",
       "aufgaben": [
@@ -1147,7 +1146,7 @@
         "g3"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten, Partnerarbeit: Bearbeiten Sie Aufgabe 1 zuerst allein und vergleichen Sie dann. Wertetabellen erstellen Sie mit der Listenfunktion des WTR.",
+      "hinweis": "Formeldokument zugelassen. Bearbeiten Sie Aufgabe 1 zuerst allein und vergleichen Sie dann. Wertetabellen erstellen Sie mit der Listenfunktion des WTR.",
       "bild": "img/st_N12.svg",
       "pdf": "pdf/N12_Mindestens_wie_viele.pdf",
       "aufgaben": [
@@ -1226,7 +1225,7 @@
         "c13"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Taschenrechner, 20 Minuten. Jede der sechs Lösungen enthält einen typischen Fehler.",
+      "hinweis": "Ohne Taschenrechner. Jede der sechs Lösungen enthält einen typischen Fehler.",
       "bild": "img/st_N13.svg",
       "pdf": "pdf/N13_Fehler_finden.pdf",
       "aufgaben": [
@@ -1293,7 +1292,7 @@
         "g4"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Taschenrechner und Formeldokument, 20 Minuten – wie Teil A einer Klausur.",
+      "hinweis": "Wie Teil A einer Klausur.",
       "bild": "img/st_N14.svg",
       "pdf": "pdf/N14_HMF.pdf",
       "aufgaben": [
@@ -1373,7 +1372,7 @@
         "c12"
       ],
       "kategorie": "neu",
-      "hinweis": "Am Ende bearbeiten. Ohne Hilfsmittel, 8 Minuten. Jede Aufgabe gehört zur Aufgabe mit derselben Nummer in N1 – vergleichen Sie in der Auswertung Ihre Punkte in N1 und N15.",
+      "hinweis": "Am Ende bearbeiten. Jede Aufgabe gehört zur Aufgabe mit derselben Nummer in N1 – vergleichen Sie in der Auswertung Ihre Punkte in N1 und N15.",
       "bild": "img/st_N15.svg",
       "pdf": "pdf/N15_Check-out.pdf",
       "aufgaben": [
@@ -1452,7 +1451,7 @@
         "g3"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten. Vernetzt die Grundlagen mit Phase 1 (Daten auswerten) – am besten nach N2.",
+      "hinweis": "Formeldokument zugelassen. Vernetzt die Grundlagen mit Phase 1 (Daten auswerten) – am besten nach N2.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Abfuellanlagen.pdf",
       "aufgaben": [
@@ -1527,7 +1526,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 25 Minuten. Vernetzt die Grundlagen mit Phase 1 und 2 (Daten auswerten, Zufallsgrößen) – am besten nach N3 bis N6.",
+      "hinweis": "Formeldokument zugelassen. Vernetzt die Grundlagen mit Phase 1 und 2 (Daten auswerten, Zufallsgrößen) – am besten nach N3 bis N6.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Eiswagen.pdf",
       "aufgaben": [
@@ -1620,7 +1619,7 @@
         "g6"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 35 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 3 – am besten nach N7 bis N14.",
+      "hinweis": "Formeldokument zugelassen. Vernetzt die Grundlagen mit Phase 1 bis 3 – am besten nach N7 bis N14.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Escape-Room.pdf",
       "aufgaben": [

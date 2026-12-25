@@ -3,7 +3,7 @@
   "titel": "Quantenphysik",
   "fach": "physik",
   "anrede": "sie",
-  "hinweis": "Alle Stationen sind klausurrelevant (Klausur 1). Sind Sie bei Wellen und Interferenz, Energien in Elektronenvolt, Elektronen im elektrischen Feld, Impuls oder Wahrscheinlichkeiten unsicher, beginnen Sie mit den **Grundlagen**: G1 (Check-in) zeigt Ihnen, welcher Block noch fehlt, G2 frischt dieses Vorwissen auf. Die **neuen Themen** beginnen mit N1 (Photoeffekt) und folgen dem Lernweg bis N8. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N1 bis N3 (Licht als Teilchen), V2 nach N4 und N5 (Quantenobjekte und Wahrscheinlichkeit), V3 nach N6 und N7 (Deutung), V4 nach N8 (Elektronen) – V4 ist die Probeklausur (90 Minuten unter Klausurbedingungen).",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | Klausur 1 | V4 am Ende: Probeklausur",
   "checkliste": [
     {
       "id": "g1",
@@ -166,7 +166,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "WTR und IQB-Formeldokument zugelassen, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeiten Sie die Blöcke, bei denen Sie in der Selbsteinschätzung unsicher sind. Lücken schließen Sie danach mit G2.",
+      "hinweis": "Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeiten Sie die Blöcke, bei denen Sie in der Selbsteinschätzung unsicher sind. Lücken schließen Sie danach mit G2.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -286,7 +286,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "WTR und IQB-Formeldokument, 15 Minuten. Übt die typischen Lücken aus G1: Frequenz und Wellenlänge, Gitter, Elektronen im elektrischen Feld, Impulsänderung, Gegenereignis.",
+      "hinweis": "Übt die typischen Lücken aus G1: Frequenz und Wellenlänge, Gitter, Elektronen im elektrischen Feld, Impulsänderung, Gegenereignis.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Auffrischen.pdf",
       "aufgaben": [
@@ -464,7 +464,6 @@
         "c11"
       ],
       "kategorie": "neu",
-      "hinweis": "Zu zweit mit zwei Tablets. Eine Person wählt A, die andere B. A löst die ungeraden, B die geraden Nummern laut; die jeweils andere Person sieht die Lösung und kontrolliert.",
       "bild": "img/st_N3.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -809,7 +808,7 @@
         "g4"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und IQB-Formeldokument, 20 Minuten. Vernetzt die Grundlagen mit Phase 1 (Licht als Teilchen: Photoeffekt, Photonenenergie) – am besten nach N1 bis N3.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 (Licht als Teilchen: Photoeffekt, Photonenenergie) – am besten nach N1 bis N3.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Nachtsichtgeraet.pdf",
       "aufgaben": [
@@ -870,7 +869,7 @@
         "g6"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und IQB-Formeldokument, 25 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 2 (Licht als Teilchen, Quantenobjekte und Wahrscheinlichkeit) – am besten nach N4 und N5.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 2 (Licht als Teilchen, Quantenobjekte und Wahrscheinlichkeit) – am besten nach N4 und N5.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Einzelmolekuel.pdf",
       "aufgaben": [
@@ -937,7 +936,7 @@
         "g3"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und IQB-Formeldokument, 25 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 3 (Licht als Teilchen, Quantenobjekte und Wahrscheinlichkeit, Deutung) – am besten nach N6 und N7.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 3 (Licht als Teilchen, Quantenobjekte und Wahrscheinlichkeit, Deutung) – am besten nach N6 und N7.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Zwei_Ionen.pdf",
       "aufgaben": [

@@ -3,7 +3,7 @@
   "titel": "Kinematik",
   "fach": "physik",
   "anrede": "sie",
-  "hinweis": "Alle Stationen sind klausurrelevant. Sind Sie bei den Basics (Einheiten, Formeln umstellen, Runden, Diagramme lesen) unsicher, beginnen Sie mit den **Grundlagen**: G1 (Check-in) zeigt Ihnen, welcher Block noch fehlt, G2 frischt die Basics auf. Die **neuen Themen** beginnen mit N1 (Diagnose) – die Lösungen von N1 empfehlen Ihnen passende Stationen – und folgen dem Lernweg bis N10. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N2 bis N3 (Bewegungen beschreiben), V2 nach N4 bis N5 (Messen und Auswerten), V3 nach N6 bis N9 (Fall und Wurf), V4 nach N10 (Bezugssysteme und Modelle) – V4 ist die Probeklausur (90 Minuten, gut für zu Hause). N11 (Check-out) bearbeiten Sie am Ende – vergleichen Sie dann Ihre Punkte in N1 und N11.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | N1 zeigt, welche Stationen zu Ihnen passen | Zum Schluss N1 mit N11 vergleichen | V4 am Ende: Probeklausur, gut für zu Hause",
   "checkliste": [
     {
       "id": "g1",
@@ -151,7 +151,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "WTR zugelassen, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeiten Sie die Blöcke, bei denen Sie in der Selbsteinschätzung unsicher sind. Lücken schließen Sie danach mit G2.",
+      "hinweis": "Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeiten Sie die Blöcke, bei denen Sie in der Selbsteinschätzung unsicher sind. Lücken schließen Sie danach mit G2.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -263,7 +263,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "WTR zugelassen, 15 Minuten. Übt typische Lücken aus G1: Einheiten umrechnen, Formeln umstellen, sinnvoll runden, Steigungen aus Diagrammen bestimmen.",
+      "hinweis": "Übt typische Lücken aus G1: Einheiten umrechnen, Formeln umstellen, sinnvoll runden, Steigungen aus Diagrammen bestimmen.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Auffrischen_Basics.pdf",
       "aufgaben": [
@@ -327,7 +327,7 @@
         "c1"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Hilfsmittel, 8 Minuten. Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung.",
+      "hinweis": "Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung.",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Diagnose.pdf",
       "aufgaben": [
@@ -817,7 +817,7 @@
         "c5"
       ],
       "kategorie": "neu",
-      "hinweis": "Zwei Personen, zwei Tablets, WTR. Wer die Nummer hat, rechnet laut vor; das Gegenüber kontrolliert mit der Lösung und gibt bei Bedarf den Tipp. Rechnen Sie mit $g = 9{,}81\\,\\mathrm{m/s^2}$.",
+      "hinweis": "Rechnen Sie mit $g = 9{,}81\\,\\mathrm{m/s^2}$.",
       "bild": "img/st_N9.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -971,7 +971,7 @@
         "c1"
       ],
       "kategorie": "neu",
-      "hinweis": "Am Ende der Lerntheke bearbeiten. Ohne Hilfsmittel, 8 Minuten. Jede Aufgabe gehört zur gleichnummerigen Aufgabe aus N1 – vergleichen Sie in der Auswertung Ihre Punkte in N1 und N11.",
+      "hinweis": "Am Ende der Lerntheke bearbeiten. Jede Aufgabe gehört zur gleichnummerigen Aufgabe aus N1 – vergleichen Sie in der Auswertung Ihre Punkte in N1 und N11.",
       "bild": "img/st_N11.svg",
       "pdf": "pdf/N11_Check-out.pdf",
       "aufgaben": [
@@ -1050,7 +1050,7 @@
         "g3"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR zugelassen, 20 Minuten. Vernetzt die Grundlagen mit Phase 1 (Bewegungen beschreiben: Gesetze, Diagramme, Beschleunigung, Begegnung) – am besten nach N2 bis N3.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 (Bewegungen beschreiben: Gesetze, Diagramme, Beschleunigung, Begegnung) – am besten nach N2 bis N3.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_E-Scooter.pdf",
       "aufgaben": [
@@ -1118,7 +1118,7 @@
         "g3"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR zugelassen, 20 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 2 (Bewegungen beschreiben, Messen und Auswerten) – am besten nach N4 bis N5.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 2 (Bewegungen beschreiben, Messen und Auswerten) – am besten nach N4 bis N5.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Beschleunigungsrennen.pdf",
       "aufgaben": [
@@ -1185,7 +1185,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 25 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 3 (Bewegungen beschreiben, Messen und Auswerten, Fall und Wurf) – am besten nach N6 bis N9.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 3 (Bewegungen beschreiben, Messen und Auswerten, Fall und Wurf) – am besten nach N6 bis N9.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Dartwurf.pdf",
       "aufgaben": [

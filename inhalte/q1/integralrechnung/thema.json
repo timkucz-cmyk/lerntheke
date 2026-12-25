@@ -3,7 +3,7 @@
   "titel": "Integralrechnung",
   "fach": "mathe",
   "anrede": "sie",
-  "hinweis": "Alle Stationen sind klausurrelevant. Sind Sie beim Vorwissen aus Mittelstufe und Klasse E (Ableiten, Potenzen und Brüche, Graphen lesen, Flächen einfacher Figuren) unsicher, beginnen Sie mit den **Grundlagen**: G1 (Check-in) zeigt Ihnen, welcher Block noch fehlt, G2 frischt das Vorwissen auf. Die **neuen Themen** beginnen mit N1 (Ober- und Untersumme) und folgen dem Lernweg bis N9 (grafisch ableiten und integrieren). Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N1 bis N3 (das Integral), V2 nach N4 bis N8 (Flächen und Sachkontexte), V3 nach N9 als Komplexaufgabe auf Klausurniveau. Die Probeklausur V4 schreiben Sie ganz zum Schluss unter Klausurbedingungen.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | V4 am Ende: Probeklausur",
   "checkliste": [
     {
       "id": "g1",
@@ -145,7 +145,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Ohne Taschenrechner, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeiten Sie die Blöcke, bei denen Sie in der Selbsteinschätzung unsicher sind. Lücken schließen Sie danach mit G2.",
+      "hinweis": "Ohne Taschenrechner. Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeiten Sie die Blöcke, bei denen Sie in der Selbsteinschätzung unsicher sind. Lücken schließen Sie danach mit G2.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -270,7 +270,7 @@
         "g5"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Ohne Taschenrechner, 15 Minuten. Grundlagen aus Mittelstufe und Klasse E, die Sie in der Integralrechnung ständig brauchen: Ableiten, Rechnen mit Brüchen, Graphen lesen, Flächen zerlegen.",
+      "hinweis": "Ohne Taschenrechner. Grundlagen aus Mittelstufe und Klasse E, die Sie in der Integralrechnung ständig brauchen: Ableiten, Rechnen mit Brüchen, Graphen lesen, Flächen zerlegen.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Ableiten_Brueche_Graphen.pdf",
       "aufgaben": [
@@ -330,7 +330,7 @@
         "c2"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR zugelassen, 15 Minuten. Rechtecke unter und über dem Graphen, Grenzwert der Summen.",
+      "hinweis": "Rechtecke unter und über dem Graphen, Grenzwert der Summen.",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Ober-Untersumme.pdf",
       "aufgaben": [
@@ -382,7 +382,7 @@
         "c3"
       ],
       "kategorie": "neu",
-      "hinweis": "Zwei Personen, zwei Tablets, ohne Hilfsmittel. Wer die Nummer hat, antwortet laut; das Gegenüber kontrolliert mit der Lösung und gibt bei Fehlern den Tipp, nicht die Lösung. Die Integrationskonstante C darf weggelassen werden, außer in 11 und 12.",
+      "hinweis": "Bei Fehlern den Tipp geben, nicht die Lösung. Die Integrationskonstante C darf weggelassen werden, außer in 11 und 12.",
       "bild": "img/st_N2.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -519,7 +519,7 @@
         "c4"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Taschenrechner, 12 Minuten. Auswertungsregel, typische Fehler, Aussagen beurteilen.",
+      "hinweis": "Ohne Taschenrechner. Auswertungsregel, typische Fehler, Aussagen beurteilen.",
       "bild": "img/st_N3.svg",
       "pdf": "pdf/N3_Hauptsatz.pdf",
       "aufgaben": [
@@ -578,7 +578,7 @@
         "c5"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten. Bilanz und Flächeninhalt unterscheiden, an den Nullstellen zerlegen.",
+      "hinweis": "Formeldokument zugelassen. Bilanz und Flächeninhalt unterscheiden, an den Nullstellen zerlegen.",
       "bild": "img/st_N4.svg",
       "pdf": "pdf/N4_Flaechen_unter_Graphen.pdf",
       "aufgaben": [
@@ -637,7 +637,7 @@
         "c6"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten. Schnittstellen, Differenzfunktion, Teilflächen.",
+      "hinweis": "Formeldokument zugelassen. Schnittstellen, Differenzfunktion, Teilflächen.",
       "bild": "img/st_N5.svg",
       "pdf": "pdf/N5_Flaechen_zwischen_Graphen.pdf",
       "aufgaben": [
@@ -696,7 +696,7 @@
         "c7"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten, allein oder zu zweit. Lösungsplan und Größentabelle nutzen.",
+      "hinweis": "Formeldokument zugelassen. Lösungsplan und Größentabelle nutzen.",
       "bild": "img/st_N6.svg",
       "pdf": "pdf/N6_Aenderungsrate_Bestand.pdf",
       "aufgaben": [
@@ -756,7 +756,7 @@
         "c8"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 25 Minuten, allein oder zu zweit. Plausibilitäts-Check nutzen.",
+      "hinweis": "Formeldokument zugelassen. Plausibilitäts-Check nutzen.",
       "bild": "img/st_N7.svg",
       "pdf": "pdf/N7_Mittelwerte.pdf",
       "aufgaben": [
@@ -831,7 +831,7 @@
         "c4"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Taschenrechner und Formeldokument, 20 Minuten – wie Teil A der Klausur.",
+      "hinweis": "Wie Teil A der Klausur.",
       "bild": "img/st_N8.svg",
       "pdf": "pdf/N8_HMF.pdf",
       "aufgaben": [
@@ -891,7 +891,7 @@
         "c3"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Taschenrechner, 15 Minuten. In die Abbildungen einzeichnen (Ausdruck) oder in Ihren Notizen skizzieren.",
+      "hinweis": "Ohne Taschenrechner. In die Abbildungen einzeichnen (Ausdruck) oder in Ihren Notizen skizzieren.",
       "bild": "img/st_N9.svg",
       "pdf": "pdf/N9_grafisch_ableiten_integrieren.pdf",
       "aufgaben": [
@@ -952,7 +952,7 @@
         "g6"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten. Vernetzt die Grundlagen mit Phase 1 (Ober- und Untersumme, Grenzwert, Stammfunktion, Hauptsatz) – am besten nach N1 bis N3.",
+      "hinweis": "Formeldokument zugelassen. Vernetzt die Grundlagen mit Phase 1 (Ober- und Untersumme, Grenzwert, Stammfunktion, Hauptsatz) – am besten nach N1 bis N3.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Bachquerschnitt.pdf",
       "aufgaben": [
@@ -1026,7 +1026,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 25 Minuten. Vernetzt die Grundlagen mit Phase 1 und 2 (Hauptsatz, Flächen unter und zwischen Graphen, Änderungsrate und Bestand, Mittelwert) – am besten nach N4 bis N8.",
+      "hinweis": "Formeldokument zugelassen. Vernetzt die Grundlagen mit Phase 1 und 2 (Hauptsatz, Flächen unter und zwischen Graphen, Änderungsrate und Bestand, Mittelwert) – am besten nach N4 bis N8.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Sandaufspuelung.pdf",
       "aufgaben": [
@@ -1091,7 +1091,7 @@
         "g4"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 35 Minuten. Klausurniveau, Teil mit Hilfsmitteln. Vernetzt die Grundlagen mit allen drei Phasen – am besten nach N9.",
+      "hinweis": "Formeldokument zugelassen. Klausurniveau, Teil mit Hilfsmitteln. Vernetzt die Grundlagen mit allen drei Phasen – am besten nach N9.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Komplexaufgabe_Skatepark.pdf",
       "aufgaben": [

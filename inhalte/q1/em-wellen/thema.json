@@ -3,7 +3,7 @@
   "titel": "Elektromagnetische Wellen und Licht",
   "fach": "physik",
   "anrede": "sie",
-  "hinweis": "Alle Stationen sind testrelevant. Sind Sie beim Vorwissen unsicher (Wellen, Interferenz, Induktion, Winkel im Dreieck, Zehnerpotenzen), beginnen Sie mit den **Grundlagen**: G1 (Check-in) zeigt Ihnen, welcher Block noch fehlt, G2 frischt die typischen Lücken auf. Die **neuen Themen** beginnen mit N1 (Diagnose) – die Lösungen von N1 empfehlen Ihnen passende Stationen – und folgen dem Lernweg bis N10. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N2 (Licht als elektromagnetische Welle), V2 nach N3 bis N5 (Doppelspalt und Gitter), V3 nach N6 bis N10 (Spektren). N11 (Check-out) bearbeiten Sie am Ende – vergleichen Sie dann Ihre Punkte in N1 und N11. Stationen mit der Marke eA (N12 bis N14 und V4) gehören zum erhöhten Niveau. Stellen Sie den Taschenrechner auf Gradmaß (DEG). Ganz zum Schluss prüft V5 (Probeklausur, 90 Minuten, grundlegendes Niveau) alles unter Klausurbedingungen.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | N1 zeigt, welche Stationen zu Ihnen passen | Zum Schluss N1 mit N11 vergleichen | eA: N12 bis N14 und V4 | Taschenrechner auf Gradmaß (DEG) | V5 am Ende: Probeklausur (grundlegendes Niveau)",
   "checkliste": [
     {
       "id": "g1",
@@ -156,7 +156,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten für alle Blöcke. Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeiten Sie die Blöcke, bei denen Sie in der Selbsteinschätzung unsicher sind. Lücken schließen Sie danach mit G2.",
+      "hinweis": "Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeiten Sie die Blöcke, bei denen Sie in der Selbsteinschätzung unsicher sind. Lücken schließen Sie danach mit G2.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -263,7 +263,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "WTR und Formeldokument zugelassen, 13 Minuten. Übt die typischen Lücken aus G1: c = λ · f, Verstärkung und Auslöschung, Winkel im Dreieck (Gradmaß), Einheiten, Induktion und Beugung.",
+      "hinweis": "Übt die typischen Lücken aus G1: c = λ · f, Verstärkung und Auslöschung, Winkel im Dreieck (Gradmaß), Einheiten, Induktion und Beugung.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Auffrischen.pdf",
       "aufgaben": [
@@ -343,7 +343,7 @@
         "c9"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Hilfsmittel, 8 Minuten. Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung.",
+      "hinweis": "Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung.",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Diagnose.pdf",
       "aufgaben": [
@@ -420,7 +420,7 @@
         "g6"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten. $c = 3{,}00 \\cdot 10^{8}\\,\\frac{\\mathrm{m}}{\\mathrm{s}}$.",
+      "hinweis": "$c = 3{,}00 \\cdot 10^{8}\\,\\frac{\\mathrm{m}}{\\mathrm{s}}$.",
       "bild": "img/st_N2.svg",
       "pdf": "pdf/N2_Entstehung_Eigenschaften.pdf",
       "aufgaben": [
@@ -497,7 +497,7 @@
       ],
       "kategorie": "neu",
       "niveau": "ea",
-      "hinweis": "Station für das erhöhte Niveau (eA). WTR und Formeldokument zugelassen, 16 Minuten. Am besten nach N2. $c = 3{,}00 \\cdot 10^{8}\\,\\frac{\\mathrm{m}}{\\mathrm{s}}$.",
+      "hinweis": "Station für das erhöhte Niveau (eA). Am besten nach N2. $c = 3{,}00 \\cdot 10^{8}\\,\\frac{\\mathrm{m}}{\\mathrm{s}}$.",
       "bild": "img/st_N12.svg",
       "pdf": "pdf/N12_eA_Dipol.pdf",
       "aufgaben": [
@@ -575,7 +575,7 @@
         "g5"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR (Gradmaß) und Formeldokument zugelassen, 21 Minuten.",
+      "hinweis": "WTR im Gradmaß.",
       "bild": "img/st_N3.svg",
       "pdf": "pdf/N3_Doppelspalt.pdf",
       "aufgaben": [
@@ -651,7 +651,7 @@
         "c3"
       ],
       "kategorie": "neu",
-      "hinweis": "Partnerarbeit, 18 Minuten, WTR. Material: Laser, Doppelspalt-Dia, Schirm, Maßband – oder die Simulation „Wellen-Interferenz“ (PhET, Bildschirm mit Spalten, Licht). Ohne Material und Simulation überspringen Sie Aufgabe 2 und werten in Aufgabe 3 die Beispielmessung aus. Nie in den Laserstrahl blicken.",
+      "hinweis": "Material: Laser, Doppelspalt-Dia, Schirm, Maßband – oder die Simulation „Wellen-Interferenz“ (PhET, Bildschirm mit Spalten, Licht). Ohne Material und Simulation überspringen Sie Aufgabe 2 und werten in Aufgabe 3 die Beispielmessung aus. Nie in den Laserstrahl blicken.",
       "bild": "img/st_N4.svg",
       "pdf": "pdf/N4_Wellenlaenge_messen.pdf",
       "aufgaben": [
@@ -727,7 +727,7 @@
         "g5"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR (Gradmaß) und Formeldokument zugelassen, 20 Minuten.",
+      "hinweis": "WTR im Gradmaß.",
       "bild": "img/st_N5.svg",
       "pdf": "pdf/N5_Gitter.pdf",
       "aufgaben": [
@@ -804,7 +804,7 @@
       ],
       "kategorie": "neu",
       "niveau": "ea",
-      "hinweis": "Station für das erhöhte Niveau (eA). WTR (Gradmaß) und Formeldokument zugelassen, 16 Minuten. Am besten nach N3.",
+      "hinweis": "WTR im Gradmaß. Station für das erhöhte Niveau (eA). Am besten nach N3.",
       "bild": "img/st_N13.svg",
       "pdf": "pdf/N13_eA_Einzelspalt.pdf",
       "aufgaben": [
@@ -881,7 +881,7 @@
       ],
       "kategorie": "neu",
       "niveau": "ea",
-      "hinweis": "Station für das erhöhte Niveau (eA). WTR und Formeldokument zugelassen, 18 Minuten. Am besten nach N4.",
+      "hinweis": "Station für das erhöhte Niveau (eA). Am besten nach N4.",
       "bild": "img/st_N14.svg",
       "pdf": "pdf/N14_eA_Michelson.pdf",
       "aufgaben": [
@@ -956,7 +956,7 @@
         "g5"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR (Gradmaß) und Formeldokument zugelassen, 16 Minuten.",
+      "hinweis": "WTR im Gradmaß.",
       "bild": "img/st_N6.svg",
       "pdf": "pdf/N6_Weisses_Licht.pdf",
       "aufgaben": [
@@ -1032,7 +1032,7 @@
         "g6"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 18 Minuten. $c = 3{,}00 \\cdot 10^{8}\\,\\frac{\\mathrm{m}}{\\mathrm{s}}$, $h = 6{,}63 \\cdot 10^{-34}\\,\\mathrm{Js}$, $1\\,\\mathrm{eV} = 1{,}60 \\cdot 10^{-19}\\,\\mathrm{J}$.",
+      "hinweis": "$c = 3{,}00 \\cdot 10^{8}\\,\\frac{\\mathrm{m}}{\\mathrm{s}}$, $h = 6{,}63 \\cdot 10^{-34}\\,\\mathrm{Js}$, $1\\,\\mathrm{eV} = 1{,}60 \\cdot 10^{-19}\\,\\mathrm{J}$.",
       "bild": "img/st_N7.svg",
       "pdf": "pdf/N7_EM_Spektrum.pdf",
       "aufgaben": [
@@ -1108,7 +1108,7 @@
         "c6"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR (Gradmaß) und Formeldokument zugelassen, 21 Minuten. $c = 3{,}00 \\cdot 10^{8}\\,\\frac{\\mathrm{m}}{\\mathrm{s}}$, $h = 6{,}63 \\cdot 10^{-34}\\,\\mathrm{Js}$, $1\\,\\mathrm{eV} = 1{,}60 \\cdot 10^{-19}\\,\\mathrm{J}$.",
+      "hinweis": "WTR im Gradmaß. $c = 3{,}00 \\cdot 10^{8}\\,\\frac{\\mathrm{m}}{\\mathrm{s}}$, $h = 6{,}63 \\cdot 10^{-34}\\,\\mathrm{Js}$, $1\\,\\mathrm{eV} = 1{,}60 \\cdot 10^{-19}\\,\\mathrm{J}$.",
       "bild": "img/st_N8.svg",
       "pdf": "pdf/N8_Spektren.pdf",
       "aufgaben": [
@@ -1185,7 +1185,7 @@
         "c7"
       ],
       "kategorie": "neu",
-      "hinweis": "Zwei Personen, zwei Tablets, WTR im Gradmaß. Wer die Nummer hat, rechnet laut vor; das Gegenüber kontrolliert mit der Lösung und gibt bei Bedarf den Tipp. $c = 3{,}00 \\cdot 10^{8}\\,\\frac{\\mathrm{m}}{\\mathrm{s}}$, $h = 6{,}63 \\cdot 10^{-34}\\,\\mathrm{Js}$, $1\\,\\mathrm{eV} = 1{,}60 \\cdot 10^{-19}\\,\\mathrm{J}$.",
+      "hinweis": "WTR im Gradmaß. $c = 3{,}00 \\cdot 10^{8}\\,\\frac{\\mathrm{m}}{\\mathrm{s}}$, $h = 6{,}63 \\cdot 10^{-34}\\,\\mathrm{Js}$, $1\\,\\mathrm{eV} = 1{,}60 \\cdot 10^{-19}\\,\\mathrm{J}$.",
       "bild": "img/st_N9.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -1286,7 +1286,7 @@
         "c6"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR (Gradmaß) und Formeldokument zugelassen, 16 Minuten. Jede Lösung A bis E enthält genau einen typischen Fehler. $c = 3{,}00 \\cdot 10^{8}\\,\\frac{\\mathrm{m}}{\\mathrm{s}}$.",
+      "hinweis": "WTR im Gradmaß. Jede Lösung A bis E enthält genau einen typischen Fehler. $c = 3{,}00 \\cdot 10^{8}\\,\\frac{\\mathrm{m}}{\\mathrm{s}}$.",
       "bild": "img/st_N10.svg",
       "pdf": "pdf/N10_Fehler_finden.pdf",
       "aufgaben": [
@@ -1345,7 +1345,7 @@
         "c7"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Hilfsmittel, 8 Minuten. Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung. Vergleichen Sie danach mit N1.",
+      "hinweis": "Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung. Vergleichen Sie danach mit N1.",
       "bild": "img/st_N11.svg",
       "pdf": "pdf/N11_Check-out.pdf",
       "aufgaben": [
@@ -1423,7 +1423,7 @@
         "g6"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten. $c = 3{,}00 \\cdot 10^{8}\\,\\frac{\\mathrm{m}}{\\mathrm{s}}$. Vernetzt die Grundlagen mit Phase 1 (Licht als elektromagnetische Welle) – am besten nach N2.",
+      "hinweis": "$c = 3{,}00 \\cdot 10^{8}\\,\\frac{\\mathrm{m}}{\\mathrm{s}}$. Vernetzt die Grundlagen mit Phase 1 (Licht als elektromagnetische Welle) – am besten nach N2.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Funkuhr.pdf",
       "aufgaben": [
@@ -1518,7 +1518,7 @@
         "g6"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR (Gradmaß) und Formeldokument zugelassen, 22 Minuten. $c = 3{,}00 \\cdot 10^{8}\\,\\frac{\\mathrm{m}}{\\mathrm{s}}$. Vernetzt die Grundlagen mit Phase 1 bis 2 (Licht als elektromagnetische Welle, Doppelspalt und Gitter) – am besten nach N3 bis N5.",
+      "hinweis": "WTR im Gradmaß. $c = 3{,}00 \\cdot 10^{8}\\,\\frac{\\mathrm{m}}{\\mathrm{s}}$. Vernetzt die Grundlagen mit Phase 1 bis 2 (Licht als elektromagnetische Welle, Doppelspalt und Gitter) – am besten nach N3 bis N5.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_CD_DVD_Bluray.pdf",
       "aufgaben": [
@@ -1613,7 +1613,7 @@
       ],
       "kategorie": "vernetzen",
       "niveau": "ea",
-      "hinweis": "Station für das erhöhte Niveau (eA). WTR (Gradmaß) und Formeldokument zugelassen, 22 Minuten. $c = 3{,}00 \\cdot 10^{8}\\,\\frac{\\mathrm{m}}{\\mathrm{s}}$. Vernetzt die Grundlagen mit Phase 1 bis 2 (Licht als elektromagnetische Welle, Doppelspalt und Gitter) auf erhöhtem Niveau – am besten nach N13 bis N14.",
+      "hinweis": "WTR im Gradmaß. Station für das erhöhte Niveau (eA). $c = 3{,}00 \\cdot 10^{8}\\,\\frac{\\mathrm{m}}{\\mathrm{s}}$. Vernetzt die Grundlagen mit Phase 1 bis 2 (Licht als elektromagnetische Welle, Doppelspalt und Gitter) auf erhöhtem Niveau – am besten nach N13 bis N14.",
       "bild": "img/st_V4.svg",
       "pdf": "pdf/V4_eA_Chipfabrik.pdf",
       "aufgaben": [
@@ -1708,7 +1708,7 @@
         "g6"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR (Gradmaß) und Formeldokument zugelassen, 24 Minuten. $c = 3{,}00 \\cdot 10^{8}\\,\\frac{\\mathrm{m}}{\\mathrm{s}}$, $h = 6{,}63 \\cdot 10^{-34}\\,\\mathrm{Js}$, $1\\,\\mathrm{eV} = 1{,}60 \\cdot 10^{-19}\\,\\mathrm{J}$. Vernetzt die Grundlagen mit Phase 1 bis 3 (Licht als elektromagnetische Welle, Doppelspalt und Gitter, Spektren) – am besten nach N6 bis N10.",
+      "hinweis": "WTR im Gradmaß. $c = 3{,}00 \\cdot 10^{8}\\,\\frac{\\mathrm{m}}{\\mathrm{s}}$, $h = 6{,}63 \\cdot 10^{-34}\\,\\mathrm{Js}$, $1\\,\\mathrm{eV} = 1{,}60 \\cdot 10^{-19}\\,\\mathrm{J}$. Vernetzt die Grundlagen mit Phase 1 bis 3 (Licht als elektromagnetische Welle, Doppelspalt und Gitter, Spektren) – am besten nach N6 bis N10.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Exoplanet.pdf",
       "aufgaben": [

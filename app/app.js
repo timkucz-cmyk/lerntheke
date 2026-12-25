@@ -35,12 +35,12 @@ function stufenWort(stufe) {
 
 const TEXTE = {
   diagnoseIntro: {
-    du: 'Schätze zuerst ein, wie sicher du dich bei den folgenden Punkten fühlst. Danach siehst du, welche Wahlstationen für dich besonders sinnvoll sind.',
-    sie: 'Schätzen Sie zuerst ein, wie sicher Sie sich bei den folgenden Punkten fühlen. Danach sehen Sie, welche Wahlstationen für Sie besonders sinnvoll sind.'
+    du: 'Wie sicher fühlst du dich? Danach siehst du passende Stationen.',
+    sie: 'Wie sicher fühlen Sie sich? Danach sehen Sie passende Stationen.'
   },
   stationVorher: {
-    du: 'Bearbeite zuerst alle Aufgaben auf dem Blatt. Danach schaltest du die Lösungen frei.',
-    sie: 'Bearbeiten Sie zuerst alle Aufgaben auf dem Blatt. Danach schalten Sie die Lösungen frei.'
+    du: 'Erst alle Aufgaben, dann die Lösungen.',
+    sie: 'Erst alle Aufgaben, dann die Lösungen.'
   },
   freischaltenBtn: { du: 'Fertig – Lösungen freischalten', sie: 'Fertig – Lösungen freischalten' },
   stationFrage: {
@@ -48,8 +48,8 @@ const TEXTE = {
     sie: 'Wie sicher waren Sie bei dieser Station?'
   },
   stationFrageHinweis: {
-    du: 'Schätze dich ein, bevor du die Lösungen siehst. Danach werden sie freigeschaltet.',
-    sie: 'Schätzen Sie sich ein, bevor Sie die Lösungen sehen. Danach werden sie freigeschaltet.'
+    du: 'Auf die Linie tippen, dann erscheinen die Lösungen.',
+    sie: 'Auf die Linie tippen, dann erscheinen die Lösungen.'
   },
   stationFrageSpaeter: {
     du: 'Gemeint ist deine Einschätzung vor dem Blick in die Lösungen. Ändern kannst du sie trotzdem.',
@@ -75,24 +75,20 @@ const TEXTE = {
     sie: 'Ihre Einschätzung passt gut zu Ihrem Ergebnis.'
   },
   tandemIntro: {
-    du: 'Ihr arbeitet zu zweit mit zwei Geräten – ohne Papier. Bei jeder Nummer löst eine Person laut, die andere hat die Lösung und gibt bei Bedarf einen Tipp. Danach wechselt ihr.',
-    sie: 'Sie arbeiten zu zweit mit zwei Geräten – ohne Papier. Bei jeder Nummer löst eine Person laut, die andere hat die Lösung und gibt bei Bedarf einen Tipp. Danach wird gewechselt.'
+    du: 'Zwei Geräte, kein Papier | Eine Person löst laut, die andere prüft | Einigt euch: Wer ist A, wer B?',
+    sie: 'Zwei Geräte, kein Papier | Eine Person löst laut, die andere prüft | Einigen Sie sich: Wer ist A, wer B?'
   },
   rolleFrage: {
     du: 'Wer bist du in diesem Tandem?',
     sie: 'Welche Rolle übernehmen Sie in diesem Tandem?'
   },
   taktHinweis: {
-    du: 'Auf beiden Geräten muss dieselbe Zahl stehen. „Weiter“ schaltet nur dein eigenes Gerät.',
-    sie: 'Auf beiden Geräten muss dieselbe Zahl stehen. „Weiter“ schaltet nur Ihr eigenes Gerät.'
+    du: 'Beide Geräte: gleiche Nummer',
+    sie: 'Beide Geräte: gleiche Nummer'
   },
   partnerKarte: {
     du: 'Diese Nummer löst dein Gegenüber laut. Du hast die Lösung – hör zu, gib bei Bedarf den Tipp und sag am Ende, ob es gestimmt hat.',
     sie: 'Diese Nummer löst Ihr Gegenüber laut. Sie haben die Lösung – hören Sie zu, geben Sie bei Bedarf den Tipp und melden Sie am Ende zurück, ob es gestimmt hat.'
-  },
-  eigeneKarte: {
-    du: 'Diese Nummer löst du laut. Die Lösung liegt bei deinem Gegenüber.',
-    sie: 'Diese Nummer lösen Sie laut. Die Lösung liegt bei Ihrem Gegenüber.'
   },
   kontrolleFrage: {
     du: 'Was sagt dein Gegenüber?',
@@ -105,14 +101,6 @@ const TEXTE = {
   tandemFertig: {
     du: 'Alle Nummern sind durch. Räumt auf und schaut euch die Auswertung an.',
     sie: 'Alle Nummern sind durch. Sehen Sie sich zum Abschluss die Auswertung an.'
-  },
-  skalaTipp: {
-    du: 'Tippe auf die Stelle der Linie, die passt.',
-    sie: 'Tippen Sie auf die Stelle der Linie, die passt.'
-  },
-  loesungenGleich: {
-    du: 'Die Lösungen zu # Aufgaben erscheinen, sobald du getippt hast.',
-    sie: 'Die Lösungen zu # Aufgaben erscheinen, sobald Sie getippt haben.'
   },
   punkteFrage: { du: 'Wie viele Punkte hast du?', sie: 'Wie viele Punkte haben Sie?' },
   nichtBearbeitet: {
@@ -521,8 +509,7 @@ function ansichtStart(fokus) {
     '<header class="st-held"><div class="st-held-innen">' +
     '<p class="st-kicker">Fachschaft Mathematik und Physik</p>' +
     '<h1 class="st-titel">Lerntheke</h1>' +
-    '<p class="st-lead">Lerntheken für Mathematik und Physik, eigenverantwortlich und lernbegleitend: Stationen bearbeiten, ' +
-    'Lösungen freischalten und den eigenen Stand im Blick behalten. Wähle deine Klassenstufe, dein Fach und dein Thema.</p>' +
+    '<p class="st-lead">Stationen bearbeiten, Lösungen freischalten, eigenen Stand sehen.</p>' +
     '</div></header></div>' +
     '<div class="st-main">';
 
@@ -801,10 +788,7 @@ function ansichtDiagnose() {
   let html = band({
     unter: esc(thema.titel || ''),
     titel: 'Selbsteinschätzung',
-    // Mit Kategorien gibt es keine Wahlstationen mehr (Tim, 16.11.2026)
-    lead: esc(thema.stationen.some((s) => 'kategorie' in s)
-      ? t('diagnoseIntro').replace('Wahlstationen', 'Stationen')
-      : t('diagnoseIntro')),
+    lead: esc(t('diagnoseIntro')),
     rechts: '<p class="band-zahl"><span>eingeschätzt</span><b id="ck-zaehler">' + gesetzt + '</b> von ' + punkte.length + '</p>'
   });
   html += '<div class="seite">';
@@ -879,8 +863,7 @@ function ansichtStationen() {
 
   if (thema.hinweis) html += '<p class="hinweis">' + markdownZeile(thema.hinweis) + '</p>';
   if (!diagnoseGemacht && aktiveCheckliste(thema).length) {
-    html += '<p class="hinweis">Noch keine Selbsteinschätzung. Sie hilft dabei, die passenden ' +
-      (mitKategorien ? 'Stationen' : 'Wahlstationen') + ' zu erkennen.</p>';
+    html += '<p class="hinweis">Selbsteinschätzung machen: zeigt passende Stationen.</p>';
   }
 
   // Werkzeugleiste: Filter (nur mit Kategorien), Auswertung, Selbsteinschätzung
@@ -905,9 +888,9 @@ function ansichtStationen() {
 
   if (mitKategorien) {
     // Mit Kategorien keine Trennung Pflicht/Wahl: alles ist prüfungsrelevant (Tim, 16.11.2026).
-    html += abschnitt('grundlagen', 'Grundlagen', 'Vorwissen auffrischen – am besten vor den neuen Themen', grundlagen);
-    html += abschnitt('neu', 'Neue Themen', 'in der Reihenfolge des Lernwegs', neu);
-    html += abschnitt('vernetzen', 'Vernetzen', 'nach jeder Phase eine Aufgabe, die alles verbindet', vernetzen);
+    html += abschnitt('grundlagen', 'Grundlagen', 'Vorwissen', grundlagen);
+    html += abschnitt('neu', 'Neue Themen', '', neu);
+    html += abschnitt('vernetzen', 'Vernetzen', 'nach jeder Phase eine', vernetzen);
   } else {
     html += abschnitt('pflicht', 'Pflichtstationen', '', neu.filter((s) => s.typ !== 'wahl'));
     html += abschnitt('wahl', 'Wahlstationen', '', neu.filter((s) => s.typ === 'wahl'));
@@ -1297,7 +1280,7 @@ function ansichtStation(stationId) {
   html += '<div class="seite"><div class="zweispaltig">';
 
   if (schritt === 1) {
-    html += '<section class="karte karte-gross"><p class="lbl lbl-fach">Schritt 1 von 3</p>' +
+    html += '<section class="karte karte-gross">' +
       '<h2>Blatt bearbeiten</h2><p>' + esc(t('stationVorher')) + '</p>' +
       (pdfURL ? pdfKnoepfe(pdfURL) : '<p class="hinweis hinweis-warn">Zu dieser Station ist kein Arbeitsblatt hinterlegt.</p>') +
       (station.hinweis ? '<p class="hinweis">' + markdownZeile(station.hinweis) + '</p>' : '') +
@@ -1307,14 +1290,13 @@ function ansichtStation(stationId) {
       symbol('loesung') + esc(t('freischaltenBtn')) + '</button></div></section>' +
       '<aside class="seitenleiste">' + blattListe(station) + '</aside>';
   } else if (schritt === 2) {
-    html += '<section class="karte karte-gross karte-fach station-einschaetzung"><p class="lbl lbl-fach">Schritt 2 von 3</p>' +
+    html += '<section class="karte karte-gross karte-fach station-einschaetzung">' +
       '<h2 class="frage-gross">' + esc(t('stationFrage')) + '</h2>' +
       '<p>' + esc(t('stationFrageHinweis')) + '</p>' +
       '<div class="skala-gross">' +
       skala({ feld: 'station-' + station.id, stufe: null, lage: null, label: t('stationFrage') })
         .replace('<fieldset', '<fieldset data-stationskala="' + esc(station.id) + '"') +
-      '<p class="meta skala-tipp">' + esc(t('skalaTipp')) + '</p></div>' +
-      '<p class="karte-fuss meta">' + symbol('loesung') + esc(t('loesungenGleich').replace('#', String(station.aufgaben.length))) + '</p>' +
+      '</div>' +
       '</section>' +
       '<aside class="seitenleiste">' +
       (station.hinweis ? '<section class="karte"><p class="lbl">Hinweis zur Station</p><p>' + markdownZeile(station.hinweis) + '</p></section>' : '') +
@@ -1453,7 +1435,6 @@ function ansichtTandem(station) {
       '<button type="button" class="btn btn-primaer btn-gross" data-aktion="rolle" data-wert="A">Ich bin Partner A</button>' +
       '<button type="button" class="btn btn-primaer btn-gross" data-aktion="rolle" data-wert="B">Ich bin Partner B</button>' +
       '</div>' +
-      '<p class="meta">Wichtig: Einigt euch vorher, wer A und wer B ist – sonst habt ihr beide dieselben Aufgaben.</p>' +
       '</section></div>';
     zeichne(html);
     return;
@@ -1530,7 +1511,6 @@ function tandemEigene(a, z, schritt) {
     '<span class="chip">' + pkt(maxA) + ' ' + (maxA === 1 ? 'Punkt' : 'Punkte') + '</span>' +
     (a.afb ? '<span class="chip">AFB ' + esc(a.afb) + '</span>' : '') +
     '</div>' +
-    '<p class="meta">' + esc(t('eigeneKarte')) + '</p>' +
     '<div class="aufgabentext">' + (a.aufgabe ? markdown(a.aufgabe) : '<p class="m-fehler">Für diese Nummer fehlt der Aufgabentext.</p>') + '</div>';
 
   if (!e.bearbeitet) {
@@ -1717,28 +1697,29 @@ function ausgangsKarte(thema, z) {
       '</div>';
   }
 
-  html += '<h3>Vorher / Nachher</h3><div class="tab-umbruch"><table class="tab"><thead><tr>' +
+  // Die Tabelle erscheint erst, wenn etwas eingeschätzt ist (uebernimmSkala blendet sie ein).
+  const leer = !punkte.some((c) => z.diagnose.eingang[c.id] || z.diagnose.ausgang[c.id]);
+  html += '<div data-vergleich' + (leer ? ' hidden' : '') + '><h3>Vorher / Nachher</h3><div class="tab-umbruch"><table class="tab"><thead><tr>' +
     '<th>Kompetenz</th><th>vorher</th><th>nachher</th></tr></thead><tbody>';
   for (const c of punkte) {
     html += '<tr><td>' + markdownZeile(c.text) + '</td>' +
       '<td data-vorher="' + esc(c.id) + '">' + stufeZelle(z.diagnose.eingang[c.id]) + '</td>' +
       '<td data-nachher="' + esc(c.id) + '">' + stufeZelle(z.diagnose.ausgang[c.id]) + '</td></tr>';
   }
-  return html + '</tbody></table></div></section>';
+  return html + '</tbody></table></div></div></section>';
 }
 
 function zusammenfassungsKarte(thema, z) {
   return '<section class="karte"><h2>Zusammenfassung</h2>' +
     '<label class="feld nicht-drucken"><span>' + esc(t('nameLabel')) + '</span>' +
     '<input type="text" value="' + esc(z.name || '') + '" data-name autocomplete="off" maxlength="80"></label>' +
-    '<p class="meta">Für Screenshot oder Abgabe: Diese Seite lässt sich als Ganzes drucken oder als PDF sichern.</p>' +
     '<div class="btn-reihe nicht-drucken"><button type="button" class="btn" data-aktion="drucken">Drucken / als PDF sichern</button></div>' +
     '</section>';
 }
 
 function sicherungsKarte() {
   return '<section class="karte nicht-drucken"><h2>Sicherung</h2>' +
-    '<p class="meta">Der Fortschritt liegt nur in diesem Browser. Vor dem Wechsel des Geräts oder dem Löschen der Browserdaten hilft ein Export.</p>' +
+    '<p class="meta">Fortschritt nur in diesem Browser. Vor Gerätewechsel oder Löschen der Browserdaten exportieren.</p>' +
     '<div class="btn-reihe">' +
     '<button type="button" class="btn" data-aktion="export">Als Datei exportieren</button>' +
     '<button type="button" class="btn" data-aktion="import">Datei importieren</button>' +
@@ -1817,6 +1798,8 @@ function uebernimmSkala(regler) {
     const spalte = phase === 'eingang' ? 'vorher' : 'nachher';
     const zelle = document.querySelector('[data-' + spalte + '="' + punktId + '"]');
     if (zelle) zelle.innerHTML = stufeZelle(stufe);
+    const vergleich = document.querySelector('[data-vergleich]');
+    if (vergleich) vergleich.hidden = false;
     const zaehler = document.getElementById('ck-zaehler');
     if (zaehler && phase === 'eingang') {
       const ids = new Set(aktiveCheckliste(aktuell.thema).map((c) => c.id));

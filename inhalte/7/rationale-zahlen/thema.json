@@ -3,7 +3,7 @@
   "titel": "Rechnen mit ganzen und rationalen Zahlen",
   "fach": "mathe",
   "anrede": "du",
-  "hinweis": "Alle Stationen sind wichtig für die Klassenarbeit. Bist du bei Brüchen, Kommazahlen oder der Rechenreihenfolge unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt ihn auf. Die **neuen Themen** beginnen mit N1 und folgen dem Lernweg bis N12. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N1 und N2 (negative und rationale Zahlen), V2 nach N3 bis N5 (Addieren und Subtrahieren), V3 nach N6 bis N8 (Multiplizieren und Dividieren), V4 nach N9 bis N12 (Rechenarten verbinden und Rechengesetze). Ohne Taschenrechner, dein Regelheft darfst du benutzen. Rechenwege und Nebenrechnungen schreibst du in deine Notizen. Ganz zum Schluss kannst du mit V5 (Probearbeit, 60 Minuten) wie in der Klassenarbeit üben – dort ohne Regelheft.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | Ohne Taschenrechner | V5 am Ende: Probearbeit wie in der Klassenarbeit, dort ohne Regelheft",
   "checkliste": [
     {
       "id": "g1",
@@ -145,7 +145,7 @@
         "g5"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 5 gehören zu den Grundlagen g1 bis g5 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2.",
+      "hinweis": "Die Aufgaben 1 bis 5 gehören zu den Grundlagen g1 bis g5 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -250,7 +250,7 @@
         "g5"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 20 Minuten. Hier schließt du die Lücken aus G1: Aufgabe 1 Brüche und Dezimalzahlen ordnen, Aufgabe 2 Bruchrechnen, Aufgabe 3 Dezimalzahlen und Überschlag, Aufgabe 4 Rechenregeln, Aufgabe 5 Koordinaten.",
+      "hinweis": "Hier schließt du die Lücken aus G1: Aufgabe 1 Brüche und Dezimalzahlen ordnen, Aufgabe 2 Bruchrechnen, Aufgabe 3 Dezimalzahlen und Überschlag, Aufgabe 4 Rechenregeln, Aufgabe 5 Koordinaten.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Auffrischen.pdf",
       "aufgaben": [
@@ -338,7 +338,7 @@
         "c2"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Negative Zahlen im Alltag, an der Zahlengeraden und im Koordinatensystem; Gegenzahl und Betrag.",
+      "hinweis": "Negative Zahlen im Alltag, an der Zahlengeraden und im Koordinatensystem; Gegenzahl und Betrag.",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Negative_Zahlen.pdf",
       "aufgaben": [
@@ -419,7 +419,7 @@
         "c2"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Brüche und Dezimalzahlen mit Vorzeichen ordnen, Zahlenmengen.",
+      "hinweis": "Brüche und Dezimalzahlen mit Vorzeichen ordnen, Zahlenmengen.",
       "bild": "img/st_N2.svg",
       "pdf": "pdf/N2_Rationale_Zahlen.pdf",
       "aufgaben": [
@@ -471,7 +471,7 @@
         "c4"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Plus geht nach rechts, Minus nach links – achte auf den Nulldurchgang.",
+      "hinweis": "Plus geht nach rechts, Minus nach links – achte auf den Nulldurchgang.",
       "bild": "img/st_N3.svg",
       "pdf": "pdf/N3_Positive_Zahlen_addieren.pdf",
       "aufgaben": [
@@ -524,7 +524,7 @@
         "c4"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Negative Zahlen addieren und subtrahieren, Kurzschreibweise.",
+      "hinweis": "Negative Zahlen addieren und subtrahieren, Kurzschreibweise.",
       "bild": "img/st_N4.svg",
       "pdf": "pdf/N4_Negative_Zahlen_addieren.pdf",
       "aufgaben": [
@@ -578,7 +578,7 @@
         "c5"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Brüche und Dezimalzahlen mit Vorzeichen addieren und subtrahieren.",
+      "hinweis": "Brüche und Dezimalzahlen mit Vorzeichen addieren und subtrahieren.",
       "bild": "img/st_N5.svg",
       "pdf": "pdf/N5_Brueche_Dezimalzahlen_addieren.pdf",
       "aufgaben": [
@@ -644,7 +644,7 @@
         "c7"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Vorzeichenregeln beim Multiplizieren und Dividieren.",
+      "hinweis": "Vorzeichenregeln beim Multiplizieren und Dividieren.",
       "bild": "img/st_N6.svg",
       "pdf": "pdf/N6_Ganze_Zahlen_multiplizieren.pdf",
       "aufgaben": [
@@ -704,7 +704,7 @@
         "c7"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Brüche und Dezimalzahlen mit Vorzeichen multiplizieren und dividieren, Kehrwert.",
+      "hinweis": "Brüche und Dezimalzahlen mit Vorzeichen multiplizieren und dividieren, Kehrwert.",
       "bild": "img/st_N7.svg",
       "pdf": "pdf/N7_Brueche_Dezimalzahlen_multiplizieren.pdf",
       "aufgaben": [
@@ -773,7 +773,6 @@
         "c6"
       ],
       "kategorie": "neu",
-      "hinweis": "Zu zweit mit zwei Tablets, ohne Taschenrechner. Eine Person wählt A, die andere B. A löst die ungeraden, B die geraden Nummern laut. Die andere Person sieht die Lösung, gibt bei Bedarf den Tipp und kontrolliert. Nach jeder Nummer wird gewechselt.",
       "bild": "img/st_N8.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -872,7 +871,7 @@
         "c7"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Klammer vor Punkt vor Strich und Minusklammer.",
+      "hinweis": "Klammer vor Punkt vor Strich und Minusklammer.",
       "bild": "img/st_N9.svg",
       "pdf": "pdf/N9_Rechenarten_Minusklammer.pdf",
       "aufgaben": [
@@ -946,7 +945,7 @@
         "c9"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Kommutativ-, Assoziativ- und Distributivgesetz geschickt nutzen.",
+      "hinweis": "Kommutativ-, Assoziativ- und Distributivgesetz geschickt nutzen.",
       "bild": "img/st_N10.svg",
       "pdf": "pdf/N10_Rechengesetze.pdf",
       "aufgaben": [
@@ -1024,7 +1023,7 @@
         "c2"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. In jeder Rechnung steckt ein typischer Fehler.",
+      "hinweis": "In jeder Rechnung steckt ein typischer Fehler.",
       "bild": "img/st_N11.svg",
       "pdf": "pdf/N11_Fehler_finden.pdf",
       "aufgaben": [
@@ -1086,7 +1085,7 @@
         "c7"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Sachaufgaben: Rechnung aufstellen, rechnen, deuten.",
+      "hinweis": "Sachaufgaben: Rechnung aufstellen, rechnen, deuten.",
       "bild": "img/st_N12.svg",
       "pdf": "pdf/N12_Sachaufgaben.pdf",
       "aufgaben": [
@@ -1156,7 +1155,7 @@
         "g2"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 (negative und rationale Zahlen) – am besten nach N1 und N2.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 (negative und rationale Zahlen) – am besten nach N1 und N2.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Uhrzeiten.pdf",
       "aufgaben": [
@@ -1223,7 +1222,7 @@
         "g3"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 bis 2 (negative und rationale Zahlen, Addieren und Subtrahieren) – am besten nach N3 bis N5.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 2 (negative und rationale Zahlen, Addieren und Subtrahieren) – am besten nach N3 bis N5.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Talsperre.pdf",
       "aufgaben": [
@@ -1281,7 +1280,7 @@
         "g4"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 bis 3 (negative und rationale Zahlen, Addieren und Subtrahieren, Multiplizieren und Dividieren) – am besten nach N6 bis N8.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 3 (negative und rationale Zahlen, Addieren und Subtrahieren, Multiplizieren und Dividieren) – am besten nach N6 bis N8.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Wetterballon.pdf",
       "aufgaben": [
@@ -1348,7 +1347,7 @@
         "g4"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 bis 4 (negative und rationale Zahlen, Addieren und Subtrahieren, Multiplizieren und Dividieren, Rechenarten verbinden und Rechengesetze) – am besten nach N9 bis N12.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 4 (negative und rationale Zahlen, Addieren und Subtrahieren, Multiplizieren und Dividieren, Rechenarten verbinden und Rechengesetze) – am besten nach N9 bis N12.",
       "bild": "img/st_V4.svg",
       "pdf": "pdf/V4_Strom_vom_Dach.pdf",
       "aufgaben": [

@@ -146,7 +146,7 @@ git push
   "titel": "Würfe",
   "fach": "physik",              // mathe | physik  (bestimmt die Farbe)
   "anrede": "sie",               // du (Sek I) | sie (ab E-Phase)
-  "hinweis": "optionaler Satz, der oben auf der Übersicht steht",
+  "hinweis": "eine Zeile in Stichpunkten, getrennt mit |",
 
   "checkliste": [
     { "id": "c1", "text": "Waagerechten Wurf in Teilbewegungen zerlegen" },

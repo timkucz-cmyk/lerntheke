@@ -3,7 +3,7 @@
   "titel": "Quadratische Funktionen und Gleichungen",
   "fach": "mathe",
   "anrede": "du",
-  "hinweis": "Alle Stationen sind wichtig für die Klassenarbeit. Bist du bei Funktionen, binomischen Formeln, Termen oder Gleichungen unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt genau diese Lücken auf. Die **neuen Themen** beginnen mit N1 und folgen dem Lernweg bis N14. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N1 bis N4, V2 nach N5 bis N7, V3 nach N8 bis N12, V4 nach N13 bis N14. Schreibst du nur über Teil 1, reichen Phase 1 und 2 mit V1 und V2. N1 bis N12 ohne Taschenrechner, N13, N14 und V4 mit Taschenrechner. Geodreieck bereitlegen; dein Regelheft darfst du benutzen. Ganz zum Schluss kannst du mit V5 (Probearbeit, 60 Minuten) wie in der Klassenarbeit üben – dort ohne Regelheft.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | Klassenarbeit nur über Teil 1: Phase 1 und 2 | Taschenrechner nur in N13, N14 und V4 | V5 am Ende: Probearbeit wie in der Klassenarbeit, dort ohne Regelheft",
   "checkliste": [
     {
       "id": "g1",
@@ -161,7 +161,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2.",
+      "hinweis": "Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -274,7 +274,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Wähle die Aufgaben, die zu deinen Lücken aus G1 passen: 1 Funktionswerte, 2 lineare Funktionen, 3 binomische Formeln, 4 Terme, 5 Gleichungen, 6 Wurzeln.",
+      "hinweis": "Wähle die Aufgaben, die zu deinen Lücken aus G1 passen: 1 Funktionswerte, 2 lineare Funktionen, 3 binomische Formeln, 4 Terme, 5 Gleichungen, 6 Wurzeln.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Auffrischen.pdf",
       "aufgaben": [
@@ -361,7 +361,7 @@
         "c1"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 15 Minuten, ohne Taschenrechner. Lege das Geodreieck bereit.",
+      "hinweis": "Lege das Geodreieck bereit.",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Normalparabel.pdf",
       "aufgaben": [
@@ -415,7 +415,7 @@
         "c1"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Merkregel: Minus nach dem x – nach rechts, Plus – nach links.",
+      "hinweis": "Merkregel: Minus nach dem x – nach rechts, Plus – nach links.",
       "bild": "img/st_N2.svg",
       "pdf": "pdf/N2_Scheitelpunktform.pdf",
       "aufgaben": [
@@ -469,7 +469,7 @@
         "c2"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Achte beim Faktor a auf den Betrag und das Vorzeichen.",
+      "hinweis": "Achte beim Faktor a auf den Betrag und das Vorzeichen.",
       "bild": "img/st_N3.svg",
       "pdf": "pdf/N3_Strecken_Stauchen.pdf",
       "aufgaben": [
@@ -538,7 +538,7 @@
         "c2"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Das Rezept aus dem Regelheft hilft: Scheitelpunkt plus ein weiterer Punkt.",
+      "hinweis": "Das Rezept aus dem Regelheft hilft: Scheitelpunkt plus ein weiterer Punkt.",
       "bild": "img/st_N4.svg",
       "pdf": "pdf/N4_Parabelgleichungen.pdf",
       "aufgaben": [
@@ -598,7 +598,7 @@
         "c6"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Binomische Formel – ausmultiplizieren – zusammenfassen.",
+      "hinweis": "Binomische Formel – ausmultiplizieren – zusammenfassen.",
       "bild": "img/st_N5.svg",
       "pdf": "pdf/N5_Normalform.pdf",
       "aufgaben": [
@@ -658,7 +658,7 @@
         "c5"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Ein Beispiel für die quadratische Ergänzung steht auf dem Blatt.",
+      "hinweis": "Ein Beispiel für die quadratische Ergänzung steht auf dem Blatt.",
       "bild": "img/st_N6.svg",
       "pdf": "pdf/N6_Quadratische_Ergaenzung.pdf",
       "aufgaben": [
@@ -713,7 +713,7 @@
         "c1"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Du wechselst zwischen Gleichung, Wertetabelle, Graph und Worten.",
+      "hinweis": "Du wechselst zwischen Gleichung, Wertetabelle, Graph und Worten.",
       "bild": "img/st_N7.svg",
       "pdf": "pdf/N7_Darstellungen.pdf",
       "aufgaben": [
@@ -788,7 +788,7 @@
         "c9"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Level 1 bis 3: Wurzel ziehen, Ausklammern, Nullproduktsatz.",
+      "hinweis": "Level 1 bis 3: Wurzel ziehen, Ausklammern, Nullproduktsatz.",
       "bild": "img/st_N8.svg",
       "pdf": "pdf/N8_Einfache_Gleichungen.pdf",
       "aufgaben": [
@@ -855,7 +855,7 @@
         "c8"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Level 4: Erst die Voraussetzungen prüfen, dann einsetzen.",
+      "hinweis": "Level 4: Erst die Voraussetzungen prüfen, dann einsetzen.",
       "bild": "img/st_N9.svg",
       "pdf": "pdf/N9_pq-Formel.pdf",
       "aufgaben": [
@@ -923,7 +923,7 @@
         "c9"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Nullstellen: f(x) = 0. Schnittpunkte: f(x) = g(x).",
+      "hinweis": "Nullstellen: f(x) = 0. Schnittpunkte: f(x) = g(x).",
       "bild": "img/st_N10.svg",
       "pdf": "pdf/N10_Nullstellen_Schnittpunkte.pdf",
       "aufgaben": [
@@ -999,7 +999,6 @@
         "c9"
       ],
       "kategorie": "neu",
-      "hinweis": "Zu zweit mit zwei Tablets, ohne Taschenrechner. Eine Person wählt A, die andere B. A löst die ungeraden, B die geraden Nummern laut. Die andere Person sieht die Lösung, gibt bei Bedarf den Tipp und kontrolliert. Nach jeder Nummer wird gewechselt.",
       "bild": "img/st_N11.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -1100,7 +1099,7 @@
         "c9"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. In jeder Aufgabe steckt ein typischer Fehler – finde ihn und begründe.",
+      "hinweis": "In jeder Aufgabe steckt ein typischer Fehler – finde ihn und begründe.",
       "bild": "img/st_N12.svg",
       "pdf": "pdf/N12_Fehler_finden.pdf",
       "aufgaben": [
@@ -1157,7 +1156,7 @@
         "g5"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 25 Minuten, Taschenrechner erlaubt. Schreibe zu jedem Ergebnis einen Antwortsatz.",
+      "hinweis": "Schreibe zu jedem Ergebnis einen Antwortsatz.",
       "bild": "img/st_N13.svg",
       "pdf": "pdf/N13_Modellieren.pdf",
       "aufgaben": [
@@ -1226,7 +1225,7 @@
         "c11"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, Taschenrechner erlaubt. Schreibe zu jedem Ergebnis einen Antwortsatz.",
+      "hinweis": "Schreibe zu jedem Ergebnis einen Antwortsatz.",
       "bild": "img/st_N14.svg",
       "pdf": "pdf/N14_Sachprobleme.pdf",
       "aufgaben": [
@@ -1297,7 +1296,7 @@
         "g6"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 (Parabeln und Scheitelpunktform) – am besten nach N1 bis N4.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 (Parabeln und Scheitelpunktform) – am besten nach N1 bis N4.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Halfpipe.pdf",
       "aufgaben": [
@@ -1372,7 +1371,7 @@
         "g6"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 bis 2 (Parabeln und Scheitelpunktform, Normalform und Formwechsel) – am besten nach N5 bis N7.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 2 (Parabeln und Scheitelpunktform, Normalform und Formwechsel) – am besten nach N5 bis N7.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Solarkocher.pdf",
       "aufgaben": [
@@ -1446,7 +1445,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 bis 3 (Parabeln, Normalform und Formwechsel, quadratische Gleichungen) – am besten nach N8 bis N12.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 3 (Parabeln, Normalform und Formwechsel, quadratische Gleichungen) – am besten nach N8 bis N12.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Lichterkette.pdf",
       "aufgaben": [
@@ -1522,7 +1521,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 25 Minuten, Taschenrechner erlaubt. Vernetzt die Grundlagen mit Phase 1 bis 4 (Parabeln, Formwechsel, quadratische Gleichungen, Modellieren) – am besten nach N13 bis N14.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 4 (Parabeln, Formwechsel, quadratische Gleichungen, Modellieren) – am besten nach N13 bis N14.",
       "bild": "img/st_V4.svg",
       "pdf": "pdf/V4_Waffelstand.pdf",
       "aufgaben": [

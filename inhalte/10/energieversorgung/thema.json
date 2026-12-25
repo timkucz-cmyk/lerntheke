@@ -3,7 +3,7 @@
   "titel": "Energieversorgung",
   "fach": "physik",
   "anrede": "du",
-  "hinweis": "Alle Stationen sind testrelevant. Bist du beim Vorwissen unsicher (Energieformen, Leistung und Wirkungsgrad, potenzielle und kinetische Energie aus dem Thema Energie; Atomkern, Strahlungsarten und Halbwertszeit aus Klasse 9), beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt ihn auf. Die **neuen Themen** beginnen mit N1 (Diagnose) – die Lösungen von N1 empfehlen dir passende Stationen – und folgen dem Lernweg bis N10. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N2 bis N4 (Kraftwerke), V2 nach N5 bis N6 (Kernenergie), V3 nach N7 bis N10 (Strahlung). N11 (Check-out) bearbeitest du am Ende – vergleiche dann deine Punkte in N1 und N11. Ganz zum Schluss prüft V4 (Probearbeit, 60 Minuten) alles wie im Test.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | N1 zeigt, welche Stationen zu dir passen | Zum Schluss N1 mit N11 vergleichen | V4 am Ende: Probearbeit wie im Test",
   "checkliste": [
     {
       "id": "g1",
@@ -138,7 +138,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Taschenrechner und Regelheft, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2. Ortsfaktor $g = 9{,}81\\,\\mathrm{N/kg}$.",
+      "hinweis": "Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2. Ortsfaktor $g = 9{,}81\\,\\mathrm{N/kg}$.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -243,7 +243,7 @@
         "g2"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Taschenrechner und Regelheft, 15 Minuten. Übt typische Lücken aus G1: Nuklidschreibweise, Zerfallsgleichung, Abschirmung, Halbwertszeit und Leistung.",
+      "hinweis": "Übt typische Lücken aus G1: Nuklidschreibweise, Zerfallsgleichung, Abschirmung, Halbwertszeit und Leistung.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Auffrischen_Grundlagen.pdf",
       "aufgaben": [
@@ -309,7 +309,7 @@
         "c10"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Hilfsmittel, 8 Minuten. Je Teilaufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Schreibe Buchstabe, Begründung (ein Stichwort oder ein Satz) und „sicher“ oder „unsicher“ in deine Notizen. Achte besonders auf Aufgaben, die du falsch und zugleich „sicher“ gelöst hast: Dahinter steckt meist eine Fehlvorstellung.",
+      "hinweis": "Je Teilaufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Schreibe Buchstabe, Begründung (ein Stichwort oder ein Satz) und „sicher“ oder „unsicher“ in deine Notizen. Achte besonders auf Aufgaben, die du falsch und zugleich „sicher“ gelöst hast: Dahinter steckt meist eine Fehlvorstellung.",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Diagnose.pdf",
       "aufgaben": [
@@ -507,7 +507,7 @@
         "c3"
       ],
       "kategorie": "neu",
-      "hinweis": "Partnerarbeit. Die Werte in der Tabelle sind gerundet und vereinfacht. Bei Bewertungen zählt, dass ihr Kriterien nennt und abwägt – es gibt nicht nur eine richtige Entscheidung.",
+      "hinweis": "Die Werte in der Tabelle sind gerundet und vereinfacht. Bei Bewertungen zählt, dass ihr Kriterien nennt und abwägt – es gibt nicht nur eine richtige Entscheidung.",
       "bild": "img/st_N4.svg",
       "pdf": "pdf/N4_Vergleichen_und_bewerten.pdf",
       "aufgaben": [
@@ -768,7 +768,7 @@
         "g6"
       ],
       "kategorie": "neu",
-      "hinweis": "Partnerarbeit. Bei Bewertungen zählt, dass ihr Argumente für beide Seiten nennt und zu einem begründeten Urteil kommt.",
+      "hinweis": "Bei Bewertungen zählt, dass ihr Argumente für beide Seiten nennt und zu einem begründeten Urteil kommt.",
       "bild": "img/st_N8.svg",
       "pdf": "pdf/N8_Nutzen_und_Gefahren.pdf",
       "aufgaben": [
@@ -833,7 +833,7 @@
         "g6"
       ],
       "kategorie": "neu",
-      "hinweis": "Zwei Personen, zwei Tablets, Taschenrechner. Wer die Nummer hat, rechnet oder erklärt laut; das Gegenüber kontrolliert mit der Lösung und gibt bei Bedarf den Tipp. $1\\,\\mathrm{kWh} = 3{,}6\\,\\mathrm{MJ}$.",
+      "hinweis": "$1\\,\\mathrm{kWh} = 3{,}6\\,\\mathrm{MJ}$.",
       "bild": "img/st_N9.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -994,7 +994,7 @@
         "c7"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Hilfsmittel, 8 Minuten. Je Teilaufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Schreibe Buchstabe, Begründung (ein Stichwort oder ein Satz) und „sicher“ oder „unsicher“ in deine Notizen. Achte besonders auf Aufgaben, die du falsch und zugleich „sicher“ gelöst hast: Dahinter steckt meist eine Fehlvorstellung. Vergleiche danach mit deinem Ergebnis in N1.",
+      "hinweis": "Je Teilaufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Schreibe Buchstabe, Begründung (ein Stichwort oder ein Satz) und „sicher“ oder „unsicher“ in deine Notizen. Achte besonders auf Aufgaben, die du falsch und zugleich „sicher“ gelöst hast: Dahinter steckt meist eine Fehlvorstellung. Vergleiche danach mit deinem Ergebnis in N1.",
       "bild": "img/st_N11.svg",
       "pdf": "pdf/N11_Check-out.pdf",
       "aufgaben": [
@@ -1073,7 +1073,7 @@
         "g3"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Taschenrechner und Regelheft, 20 Minuten. Vernetzt die Grundlagen mit Phase 1 (Kraftwerke) – am besten nach N2 bis N4.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 (Kraftwerke) – am besten nach N2 bis N4.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Wassermuehle.pdf",
       "aufgaben": [
@@ -1133,7 +1133,7 @@
         "g4"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Taschenrechner und Regelheft, 24 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 2 (Kraftwerke und Kernenergie) – am besten nach N5 bis N6.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 2 (Kraftwerke und Kernenergie) – am besten nach N5 bis N6.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Eisbrecher.pdf",
       "aufgaben": [
@@ -1207,7 +1207,7 @@
         "g2"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Taschenrechner und Regelheft, 24 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 3 (Kraftwerke, Kernenergie und Strahlung) – am besten nach N7 bis N10.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 3 (Kraftwerke, Kernenergie und Strahlung) – am besten nach N7 bis N10.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Kernkraftwerk_Windpark.pdf",
       "aufgaben": [

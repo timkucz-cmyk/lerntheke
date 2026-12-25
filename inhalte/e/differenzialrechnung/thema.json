@@ -3,7 +3,7 @@
   "titel": "Differenzialrechnung",
   "fach": "mathe",
   "anrede": "sie",
-  "hinweis": "Alle Stationen sind klausurrelevant (Klausur 2). Sind Sie bei Grenzverhalten, Symmetrie, Nullstellen, Ableiten, Tangenten oder Änderungsraten unsicher, beginnen Sie mit den **Grundlagen**: G1 (Check-in) zeigt Ihnen, welcher Block noch fehlt, G2 frischt Ableiten und Tangenten auf. Die **neuen Themen** beginnen mit N1 (Diagnose) – die Lösungen von N1 empfehlen Ihnen passende Stationen – und folgen dem Lernweg bis N9. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N2 (Ableitung und Graph), V2 nach N3 (Funktionen untersuchen), V3 nach N4 bis N6 (Funktionen bestimmen), V4 nach N7 bis N9 (Anwenden) als Komplexaufgabe. N10 (Check-out) bearbeiten Sie am Ende – vergleichen Sie dann Ihre Punkte in N1 und N10. Ganz zum Schluss können Sie mit V5 (Probeklausur, 90 Minuten) unter Klausurbedingungen üben.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | N1 zeigt, welche Stationen zu Ihnen passen | Zum Schluss N1 mit N10 vergleichen | Klausur 2 | V5 am Ende: Probeklausur",
   "checkliste": [
     {
       "id": "g1",
@@ -141,7 +141,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Ohne Hilfsmittel, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeiten Sie die Blöcke, bei denen Sie in der Selbsteinschätzung unsicher sind. Lücken beim Ableiten und bei Tangenten schließen Sie danach mit G2; zu den übrigen Blöcken nennt die Lösung passende Übungen.",
+      "hinweis": "Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeiten Sie die Blöcke, bei denen Sie in der Selbsteinschätzung unsicher sind. Lücken beim Ableiten und bei Tangenten schließen Sie danach mit G2; zu den übrigen Blöcken nennt die Lösung passende Übungen.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -315,7 +315,7 @@
         "c8"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Hilfsmittel, 8 Minuten. Je Teilaufgabe 1 Punkt (insgesamt 8), wenn Antwort und Begründung stimmen; als Begründung genügt ein Satz oder ein Stichwort. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung.",
+      "hinweis": "Je Teilaufgabe 1 Punkt (insgesamt 8), wenn Antwort und Begründung stimmen; als Begründung genügt ein Satz oder ein Stichwort. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung.",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Diagnose.pdf",
       "aufgaben": [
@@ -570,7 +570,6 @@
         "c5"
       ],
       "kategorie": "neu",
-      "hinweis": "Zwei Personen, zwei Tablets, ohne Hilfsmittel. Wer die Nummer hat, antwortet laut; das Gegenüber kontrolliert mit der Lösung und gibt bei Bedarf den Tipp.",
       "bild": "img/st_N5.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -935,7 +934,7 @@
         "c9"
       ],
       "kategorie": "neu",
-      "hinweis": "Am Ende der Lerntheke bearbeiten. Ohne Hilfsmittel, 8 Minuten. Jede Aufgabe gehört zur gleich nummerierten Aufgabe aus N1 – vergleichen Sie in der Auswertung Ihre Punkte in N1 und N10.",
+      "hinweis": "Am Ende der Lerntheke bearbeiten. Jede Aufgabe gehört zur gleich nummerierten Aufgabe aus N1 – vergleichen Sie in der Auswertung Ihre Punkte in N1 und N10.",
       "bild": "img/st_N10.svg",
       "pdf": "pdf/N10_Check-out.pdf",
       "aufgaben": [
@@ -1013,7 +1012,7 @@
         "g1"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Ohne Hilfsmittel, 20 Minuten. Vernetzt die Grundlagen mit Phase 1 (Ableitungen bilden, Graphen von f, f′ und f″ lesen) – am besten nach N2.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 (Ableitungen bilden, Graphen von f, f′ und f″ lesen) – am besten nach N2.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Regenrueckhaltebecken.pdf",
       "aufgaben": [
@@ -1086,7 +1085,7 @@
         "g3"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR zugelassen, 25 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 2 (Ableitungen, Extrem- und Wendepunkte, Monotonie, Krümmung, Kurvendiskussion) – am besten nach N3.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 2 (Ableitungen, Extrem- und Wendepunkte, Monotonie, Krümmung, Kurvendiskussion) – am besten nach N3.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Pumptrack.pdf",
       "aufgaben": [
@@ -1160,7 +1159,7 @@
         "g1"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR zugelassen, 25 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 3 (Ableitungen, besondere Punkte, Steckbriefaufgaben) – am besten nach N4 bis N6.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 3 (Ableitungen, besondere Punkte, Steckbriefaufgaben) – am besten nach N4 bis N6.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Wirkstoff.pdf",
       "aufgaben": [
@@ -1235,7 +1234,7 @@
         "g1"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR zugelassen, 35 Minuten, Klausurniveau (Teil B). Vernetzt die Grundlagen mit Phase 1 bis 4 (Ableitungen, besondere Punkte, Kurvendiskussion, Steckbrief, Deuten im Sachzusammenhang) – am besten nach N7 bis N9.",
+      "hinweis": "Klausurniveau (Teil B). Vernetzt die Grundlagen mit Phase 1 bis 4 (Ableitungen, besondere Punkte, Kurvendiskussion, Steckbrief, Deuten im Sachzusammenhang) – am besten nach N7 bis N9.",
       "bild": "img/st_V4.svg",
       "pdf": "pdf/V4_Komplexaufgabe_Parkhaus.pdf",
       "aufgaben": [

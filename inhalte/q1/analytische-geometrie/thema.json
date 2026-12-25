@@ -3,7 +3,7 @@
   "titel": "Analytische Geometrie",
   "fach": "mathe",
   "anrede": "sie",
-  "hinweis": "Alle Stationen sind testrelevant (Test 1–3). Sind Sie bei Vektoren und Geraden aus Klasse E unsicher, beginnen Sie mit den **Grundlagen**: G1 (Check-in) zeigt Ihnen, welcher Block noch fehlt, G2 frischt Vektoren und Geraden auf. Die **neuen Themen** beginnen mit N1 (Diagnose) – die Lösungen von N1 empfehlen Ihnen passende Stationen – und folgen dem Lernweg bis N10. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N2 und N12 (Produkte, Projektion und Winkel), V2 nach N3 bis N5 (Ebenen), V3 nach N6 bis N8 (Lage, Schnitt, Winkel), V4 nach N9 und N10 (Scharen, Anwendungen) als Komplexaufgabe. N11 (Check-out) bearbeiten Sie am Ende – vergleichen Sie dann Ihre Punkte in N1 und N11. Ganz zum Schluss prüft V5 (Probeklausur, 90 Minuten) alles zusammen wie in einer Klausur.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | N1 zeigt, welche Stationen zu Ihnen passen | Zum Schluss N1 mit N11 vergleichen | Test 1 bis 3 | V5 am Ende: Probeklausur",
   "checkliste": [
     {
       "id": "g1",
@@ -156,7 +156,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "WTR und Formeldokument zugelassen, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeiten Sie die Blöcke, bei denen Sie in der Selbsteinschätzung unsicher sind. Lücken schließen Sie danach mit G2.",
+      "hinweis": "Formeldokument zugelassen. Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeiten Sie die Blöcke, bei denen Sie in der Selbsteinschätzung unsicher sind. Lücken schließen Sie danach mit G2.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -274,7 +274,7 @@
         "c1"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Ohne Taschenrechner, 15 Minuten. Grundlagen aus Klasse E: lineare Abhängigkeit, Linearkombination, Vektorgleichung, Lage zweier Geraden.",
+      "hinweis": "Ohne Taschenrechner. Grundlagen aus Klasse E: lineare Abhängigkeit, Linearkombination, Vektorgleichung, Lage zweier Geraden.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Vektoren_Geraden.pdf",
       "aufgaben": [
@@ -339,7 +339,7 @@
         "c10"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Hilfsmittel, 8 Minuten. Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung.",
+      "hinweis": "Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung.",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Diagnose.pdf",
       "aufgaben": [
@@ -414,7 +414,7 @@
         "c4"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Taschenrechner, 15 Minuten. Rechnen Sie alle Produkte von Hand.",
+      "hinweis": "Ohne Taschenrechner. Rechnen Sie alle Produkte von Hand.",
       "bild": "img/st_N2.svg",
       "pdf": "pdf/N2_Skalarprodukt_Vektorprodukt.pdf",
       "aufgaben": [
@@ -480,7 +480,7 @@
         "c2"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten. Aufgabe 1 lösen Sie ohne Taschenrechner.",
+      "hinweis": "Formeldokument zugelassen. Aufgabe 1 lösen Sie ohne Taschenrechner.",
       "bild": "img/st_N12.svg",
       "pdf": "pdf/N12_Projektion_Winkel.pdf",
       "aufgaben": [
@@ -555,7 +555,7 @@
         "c7"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten. Das Vektorprodukt dürfen Sie mit dem Vektormodus berechnen; notieren Sie Ansatz und Ergebnis.",
+      "hinweis": "Formeldokument zugelassen. Das Vektorprodukt dürfen Sie mit dem Vektormodus berechnen; notieren Sie Ansatz und Ergebnis.",
       "bild": "img/st_N3.svg",
       "pdf": "pdf/N3_Ebenen_drei_Formen.pdf",
       "aufgaben": [
@@ -633,7 +633,6 @@
         "c5"
       ],
       "kategorie": "neu",
-      "hinweis": "Zwei Personen, zwei Tablets, ohne Hilfsmittel. Wer die Nummer hat, antwortet laut; das Gegenüber kontrolliert mit der Lösung und gibt bei Bedarf den Tipp.",
       "bild": "img/st_N4.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -771,7 +770,7 @@
         "c8"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Hilfsmittel, 15 Minuten. Lesen Sie Ebenengleichungen, ohne zu rechnen.",
+      "hinweis": "Lesen Sie Ebenengleichungen, ohne zu rechnen.",
       "bild": "img/st_N5.svg",
       "pdf": "pdf/N5_Ebenen_sehen.pdf",
       "aufgaben": [
@@ -826,7 +825,7 @@
         "c12"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 25 Minuten. Bei Lagebeziehungen hilft die Koordinatenform: Gerade einsetzen und das Ergebnis lesen.",
+      "hinweis": "Formeldokument zugelassen. Bei Lagebeziehungen hilft die Koordinatenform: Gerade einsetzen und das Ergebnis lesen.",
       "bild": "img/st_N6.svg",
       "pdf": "pdf/N6_Lage_Schnitt_Winkel.pdf",
       "aufgaben": [
@@ -903,7 +902,7 @@
         "c9"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Hilfsmittel, 20 Minuten. Jede Lösung enthält genau einen Fehler.",
+      "hinweis": "Jede Lösung enthält genau einen Fehler.",
       "bild": "img/st_N7.svg",
       "pdf": "pdf/N7_Fehler_finden.pdf",
       "aufgaben": [
@@ -974,7 +973,7 @@
         "c10"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Taschenrechner und Formeldokument, 20 Minuten – im Format des hilfsmittelfreien Teils im Abitur.",
+      "hinweis": "Im Format des hilfsmittelfreien Teils im Abitur.",
       "bild": "img/st_N8.svg",
       "pdf": "pdf/N8_HMF.pdf",
       "aufgaben": [
@@ -1034,7 +1033,7 @@
         "c8"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten. Die Aufgaben werden nach hinten schwerer. Empfohlen für alle: Scharen kommen in jeder Abiturprüfung vor.",
+      "hinweis": "Formeldokument zugelassen. Die Aufgaben werden nach hinten schwerer. Empfohlen für alle: Scharen kommen in jeder Abiturprüfung vor.",
       "bild": "img/st_N9.svg",
       "pdf": "pdf/N9_Scharen.pdf",
       "aufgaben": [
@@ -1110,7 +1109,7 @@
         "c10"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 25 Minuten, Partnerarbeit: a) bis d) zuerst allein, dann vergleichen.",
+      "hinweis": "Formeldokument zugelassen. a) bis d) zuerst allein, dann vergleichen.",
       "bild": "img/st_N10.svg",
       "pdf": "pdf/N10_Flugbahnen.pdf",
       "aufgaben": [
@@ -1182,7 +1181,7 @@
         "c6"
       ],
       "kategorie": "neu",
-      "hinweis": "Am Ende der Lerntheke bearbeiten. Ohne Hilfsmittel, 8 Minuten. Jede Aufgabe gehört zur Aufgabe mit derselben Nummer in N1 – vergleichen Sie in der Auswertung Ihre Punkte in N1 und N11.",
+      "hinweis": "Am Ende der Lerntheke bearbeiten. Jede Aufgabe gehört zur Aufgabe mit derselben Nummer in N1 – vergleichen Sie in der Auswertung Ihre Punkte in N1 und N11.",
       "bild": "img/st_N11.svg",
       "pdf": "pdf/N11_Check-out.pdf",
       "aufgaben": [
@@ -1262,7 +1261,7 @@
         "g4"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten. Vernetzt die Grundlagen mit Phase 1 (Linearkombination, Skalarprodukt, Vektorprodukt, Flächen) – am besten nach N2.",
+      "hinweis": "Formeldokument zugelassen. Vernetzt die Grundlagen mit Phase 1 (Linearkombination, Skalarprodukt, Vektorprodukt, Flächen) – am besten nach N2.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Akustikpaneel.pdf",
       "aufgaben": [
@@ -1330,7 +1329,7 @@
         "g4"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 25 Minuten. Vernetzt die Grundlagen mit Phase 1 und Phase 2 (Ebenen) – am besten nach N3 bis N5.",
+      "hinweis": "Formeldokument zugelassen. Vernetzt die Grundlagen mit Phase 1 und Phase 2 (Ebenen) – am besten nach N3 bis N5.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Glasskulptur.pdf",
       "aufgaben": [
@@ -1409,7 +1408,7 @@
         "g6"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 30 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 3 (Lage, Schnitt, Winkel) – am besten nach N6 bis N8.",
+      "hinweis": "Formeldokument zugelassen. Vernetzt die Grundlagen mit Phase 1 bis 3 (Lage, Schnitt, Winkel) – am besten nach N6 bis N8.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Bohrungen.pdf",
       "aufgaben": [
@@ -1499,7 +1498,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 35 Minuten. Abiturniveau, Teil mit Hilfsmitteln. Vernetzt die Grundlagen mit allen vier Phasen – am besten nach N9 und N10.",
+      "hinweis": "Formeldokument zugelassen. Abiturniveau, Teil mit Hilfsmitteln. Vernetzt die Grundlagen mit allen vier Phasen – am besten nach N9 und N10.",
       "bild": "img/st_V4.svg",
       "pdf": "pdf/V4_Komplexaufgabe_Seilbahn.pdf",
       "aufgaben": [

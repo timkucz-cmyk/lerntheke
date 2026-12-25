@@ -3,7 +3,7 @@
   "titel": "Reelle Zahlen",
   "fach": "mathe",
   "anrede": "du",
-  "hinweis": "Alle Stationen sind wichtig für die Klassenarbeit. Bist du bei Brüchen, Quadratzahlen oder der Primfaktorzerlegung unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt genau diese Lücken auf. Die **neuen Themen** beginnen mit N1 und folgen dem Lernweg bis N9. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N1 bis N2, V2 nach N3 bis N5, V3 nach N6 bis N9. Du rechnest ohne Taschenrechner. Nur in N3 und V2 darfst du ihn zum Multiplizieren und Quadrieren benutzen – die Wurzeltaste bleibt aus. Dein Regelheft darfst du benutzen. Ganz zum Schluss kannst du mit V4 (Probearbeit, 60 Minuten) wie in der Klassenarbeit üben – dort Teil B mit Taschenrechner, ohne Regelheft.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | Taschenrechner nur in N3 und V2, Wurzeltaste bleibt aus | V4 am Ende: Probearbeit wie in der Klassenarbeit, dort ohne Regelheft, Teil B mit Taschenrechner",
   "checkliste": [
     {
       "id": "g1",
@@ -138,7 +138,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2.",
+      "hinweis": "Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -244,7 +244,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 15 Minuten. Aufgabe k übt die Lücken aus Block k von G1 – wähle die Aufgaben, die zu deinen Lücken passen.",
+      "hinweis": "Aufgabe k übt die Lücken aus Block k von G1 – wähle die Aufgaben, die zu deinen Lücken passen.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Auffrischen.pdf",
       "aufgaben": [
@@ -318,7 +318,7 @@
         "c2"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 15 Minuten. Kontrolliere jede Wurzel durch Quadrieren.",
+      "hinweis": "Kontrolliere jede Wurzel durch Quadrieren.",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Quadratwurzel.pdf",
       "aufgaben": [
@@ -394,7 +394,7 @@
         "g5"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 20 Minuten. Denk an die negative Lösung – außer bei Längen.",
+      "hinweis": "Denk an die negative Lösung – außer bei Längen.",
       "bild": "img/st_N2.svg",
       "pdf": "pdf/N2_Gleichungen_und_Quadrate.pdf",
       "aufgaben": [
@@ -483,7 +483,7 @@
         "g3"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten. Taschenrechner nur zum Multiplizieren und Quadrieren – die Wurzeltaste bleibt aus.",
+      "hinweis": "Taschenrechner nur zum Multiplizieren und Quadrieren – die Wurzeltaste bleibt aus.",
       "bild": "img/st_N3.svg",
       "pdf": "pdf/N3_Wurzeln_annaehern.pdf",
       "aufgaben": [
@@ -559,7 +559,7 @@
         "g6"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 20 Minuten. Die Primfaktorzerlegung hilft beim Beweis.",
+      "hinweis": "Die Primfaktorzerlegung hilft beim Beweis.",
       "bild": "img/st_N4.svg",
       "pdf": "pdf/N4_Irrationale_Zahlen.pdf",
       "aufgaben": [
@@ -648,7 +648,7 @@
         "g4"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 15 Minuten. Rechne jede Zahl erst aus, dann ordne zu.",
+      "hinweis": "Rechne jede Zahl erst aus, dann ordne zu.",
       "bild": "img/st_N5.svg",
       "pdf": "pdf/N5_Zahlenmengen.pdf",
       "aufgaben": [
@@ -722,7 +722,7 @@
         "c2"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 15 Minuten. Suche Quadratzahlen unter der Wurzel.",
+      "hinweis": "Suche Quadratzahlen unter der Wurzel.",
       "bild": "img/st_N6.svg",
       "pdf": "pdf/N6_Produkt_und_Quotientenregel.pdf",
       "aufgaben": [
@@ -797,7 +797,7 @@
         "g2"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 20 Minuten. Suche immer die größte Quadratzahl im Radikanden.",
+      "hinweis": "Suche immer die größte Quadratzahl im Radikanden.",
       "bild": "img/st_N7.svg",
       "pdf": "pdf/N7_Wurzeln_vereinfachen.pdf",
       "aufgaben": [
@@ -887,7 +887,7 @@
         "c3"
       ],
       "kategorie": "neu",
-      "hinweis": "Zu zweit mit zwei Tablets, ohne Taschenrechner. Eine Person wählt A, die andere B. A löst die ungeraden, B die geraden Nummern laut und sagt dabei, welche Regel sie benutzt. Die andere Person sieht die Lösung, gibt bei Bedarf den Tipp und kontrolliert. Nach jeder Nummer wird gewechselt.",
+      "hinweis": "Sagt beim Lösen dazu, welche Regel ihr benutzt.",
       "bild": "img/st_N8.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -988,7 +988,7 @@
         "c2"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 20 Minuten. In jeder Lösung steckt ein typischer Fehler.",
+      "hinweis": "In jeder Lösung steckt ein typischer Fehler.",
       "bild": "img/st_N9.svg",
       "pdf": "pdf/N9_Fehler_finden.pdf",
       "aufgaben": [
@@ -1058,7 +1058,7 @@
         "g2"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 20 Minuten. Vernetzt die Grundlagen mit Phase 1 (Die Quadratwurzel) – am besten nach N1 bis N2.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 (Die Quadratwurzel) – am besten nach N1 bis N2.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Brunnen.pdf",
       "aufgaben": [
@@ -1152,7 +1152,7 @@
         "g2"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 20 Minuten, Taschenrechner nur zum Multiplizieren und Quadrieren. Vernetzt die Grundlagen mit Phase 1 bis 2 (Quadratwurzel, Näherungswerte und reelle Zahlen) – am besten nach N3 bis N5.",
+      "hinweis": "Taschenrechner nur zum Multiplizieren und Quadrieren. Vernetzt die Grundlagen mit Phase 1 bis 2 (Quadratwurzel, Näherungswerte und reelle Zahlen) – am besten nach N3 bis N5.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Sichtweite.pdf",
       "aufgaben": [
@@ -1234,7 +1234,7 @@
         "g2"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 25 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 3 (Quadratwurzel, Näherungswerte und reelle Zahlen, Rechnen mit Wurzeln) – am besten nach N6 bis N9.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 3 (Quadratwurzel, Näherungswerte und reelle Zahlen, Rechnen mit Wurzeln) – am besten nach N6 bis N9.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Blendenreihe.pdf",
       "aufgaben": [

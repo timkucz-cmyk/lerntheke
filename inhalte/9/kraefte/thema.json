@@ -3,7 +3,7 @@
   "titel": "Kräfte",
   "fach": "physik",
   "anrede": "du",
-  "hinweis": "Alle Stationen sind testrelevant, auch die Grundlagen. Bist du beim Umrechnen von Einheiten, beim Zeichnen mit Maßstab, bei proportionalen Funktionen, beim Auflösen von Gleichungen oder bei Magneten unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt genau diese Lücken auf. Die **neuen Themen** beginnen mit N1 (Diagnose) – die Lösungen von N1 empfehlen dir passende Stationen – und folgen dem Lernweg. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N2 bis N4, V2 nach N5 bis N6, V3 nach N7 bis N10. N11 (Check-out) bearbeitest du am Ende – vergleiche dann deine Punkte in N1 und N11. Ganz zum Schluss prüft V4 (Probearbeit, 60 Minuten) alles wie im Test. Lege Taschenrechner und Geodreieck bereit; dein Regelheft darfst du benutzen. Zeichnungen machst du direkt in den Vorlagen im Arbeitsblatt auf dem iPad: Längen bestimmst du durch Kästchenzählen oder an den Messkreisen um den Angriffspunkt, Winkel an der vorgedruckten Winkelskala.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | N1 zeigt, welche Stationen zu dir passen | Zum Schluss N1 mit N11 vergleichen | In die Vorlagen zeichnen: Längen an Kästchen oder Messkreisen, Winkel an der Skala ablesen | V4 am Ende: Probearbeit wie im Test",
   "checkliste": [
     {
       "id": "g1",
@@ -132,7 +132,7 @@
         "g5"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Geodreieck, Taschenrechner und Regelheft, 20 Minuten. Die Aufgaben 1 bis 5 gehören zu den Grundlagen g1 bis g5 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2.",
+      "hinweis": "Die Aufgaben 1 bis 5 gehören zu den Grundlagen g1 bis g5 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -224,7 +224,7 @@
         "g5"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Geodreieck, Taschenrechner und Regelheft, 15 Minuten. Aufgabe k übt Block k aus G1.",
+      "hinweis": "Aufgabe k übt Block k aus G1.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Auffrischen_Einheiten_Massstab.pdf",
       "aufgaben": [
@@ -298,7 +298,7 @@
         "c9"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Hilfsmittel, 8 Minuten. Je Teilaufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Schreibe Buchstabe, Begründung (ein Stichwort oder ein Satz) und „sicher“ oder „unsicher“ in deine Notizen. Achte besonders auf Aufgaben, die du falsch und zugleich „sicher“ gelöst hast: Dahinter steckt meist eine Fehlvorstellung.",
+      "hinweis": "Je Teilaufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Schreibe Buchstabe, Begründung (ein Stichwort oder ein Satz) und „sicher“ oder „unsicher“ in deine Notizen. Achte besonders auf Aufgaben, die du falsch und zugleich „sicher“ gelöst hast: Dahinter steckt meist eine Fehlvorstellung.",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Diagnose.pdf",
       "aufgaben": [
@@ -376,7 +376,7 @@
         "g1"
       ],
       "kategorie": "neu",
-      "hinweis": "Geodreieck, Taschenrechner und Regelheft, 20 Minuten. Eine Kraft ist festgelegt durch Angriffspunkt, Richtung und Betrag.",
+      "hinweis": "Eine Kraft ist festgelegt durch Angriffspunkt, Richtung und Betrag.",
       "bild": "img/st_N2.svg",
       "pdf": "pdf/N2_Kraefte_erkennen_messen_zeichnen.pdf",
       "aufgaben": [
@@ -453,7 +453,7 @@
         "g4"
       ],
       "kategorie": "neu",
-      "hinweis": "Geodreieck, Taschenrechner und Regelheft, 18 Minuten. Auf der Erde gilt der Ortsfaktor $g = 9{,}81\\,\\frac{\\mathrm{N}}{\\mathrm{kg}}$.",
+      "hinweis": "Auf der Erde gilt der Ortsfaktor $g = 9{,}81\\,\\frac{\\mathrm{N}}{\\mathrm{kg}}$.",
       "bild": "img/st_N3.svg",
       "pdf": "pdf/N3_Masse_Gewichtskraft.pdf",
       "aufgaben": [
@@ -514,7 +514,7 @@
         "g3"
       ],
       "kategorie": "neu",
-      "hinweis": "Geodreieck, Taschenrechner und Regelheft, 20 Minuten. $s$ ist die Verlängerung der Feder, nicht ihre Länge.",
+      "hinweis": "$s$ ist die Verlängerung der Feder, nicht ihre Länge.",
       "bild": "img/st_N4.svg",
       "pdf": "pdf/N4_Hookesches_Gesetz.pdf",
       "aufgaben": [
@@ -591,7 +591,7 @@
         "c4"
       ],
       "kategorie": "neu",
-      "hinweis": "Geodreieck, Taschenrechner und Regelheft, 16 Minuten. Auf der Erde gilt $g = 9{,}81\\,\\frac{\\mathrm{N}}{\\mathrm{kg}}$.",
+      "hinweis": "Auf der Erde gilt $g = 9{,}81\\,\\frac{\\mathrm{N}}{\\mathrm{kg}}$.",
       "bild": "img/st_N5.svg",
       "pdf": "pdf/N5_Kraefte_Linie_Gleichgewicht.pdf",
       "aufgaben": [
@@ -661,7 +661,7 @@
         "g2"
       ],
       "kategorie": "neu",
-      "hinweis": "Geodreieck, Taschenrechner und Regelheft, 20 Minuten. Um den Angriffspunkt sind Messkreise im Abstand von 1 Kästchen und eine Winkelskala gedruckt.",
+      "hinweis": "Um den Angriffspunkt sind Messkreise im Abstand von 1 Kästchen und eine Winkelskala gedruckt.",
       "bild": "img/st_N6.svg",
       "pdf": "pdf/N6_Kraefteparallelogramm.pdf",
       "aufgaben": [
@@ -738,7 +738,7 @@
         "g4"
       ],
       "kategorie": "neu",
-      "hinweis": "Partnerarbeit mit der PhET-Simulation „Balanceakt“ (https://phet.colorado.edu/de/simulations/balancing-act), Bildschirm „Ausgleichslabor“, 20 Minuten. Notiere deine Vermutung in Aufgabe 3, bevor du ausprobierst.",
+      "hinweis": "PhET-Simulation „Balanceakt“ (https://phet.colorado.edu/de/simulations/balancing-act), Bildschirm „Ausgleichslabor“. Notiere deine Vermutung in Aufgabe 3, bevor du ausprobierst.",
       "bild": "img/st_N7.svg",
       "pdf": "pdf/N7_Simulation_Hebel.pdf",
       "aufgaben": [
@@ -800,7 +800,7 @@
         "g4"
       ],
       "kategorie": "neu",
-      "hinweis": "Geodreieck, Taschenrechner und Regelheft, 20 Minuten. Hebelgesetz: $F_1 \\cdot a_1 = F_2 \\cdot a_2$. Das Gewicht der Hebel selbst vernachlässigst du.",
+      "hinweis": "Hebelgesetz: $F_1 \\cdot a_1 = F_2 \\cdot a_2$. Das Gewicht der Hebel selbst vernachlässigst du.",
       "bild": "img/st_N8.svg",
       "pdf": "pdf/N8_Hebelgesetz_Werkzeuge.pdf",
       "aufgaben": [
@@ -873,7 +873,7 @@
         "c1"
       ],
       "kategorie": "neu",
-      "hinweis": "Zwei Personen, zwei Tablets. Wer die Nummer hat, erklärt laut; das Gegenüber kontrolliert mit der Lösung und gibt bei Bedarf den Tipp. Ortsfaktor auf der Erde: 9,81 N/kg.",
+      "hinweis": "Ortsfaktor auf der Erde: 9,81 N/kg.",
       "bild": "img/st_N9.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -974,7 +974,7 @@
         "c8"
       ],
       "kategorie": "neu",
-      "hinweis": "Geodreieck, Taschenrechner und Regelheft, 20 Minuten. Jede Lösung enthält genau einen Fehler. Benenne ihn und stelle ihn richtig.",
+      "hinweis": "Jede Lösung enthält genau einen Fehler. Benenne ihn und stelle ihn richtig.",
       "bild": "img/st_N10.svg",
       "pdf": "pdf/N10_Fehler_finden.pdf",
       "aufgaben": [
@@ -1041,7 +1041,7 @@
         "c1"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Hilfsmittel, 8 Minuten. Je Teilaufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Schreibe Buchstabe, Begründung (ein Stichwort oder ein Satz) und „sicher“ oder „unsicher“ in deine Notizen. Achte besonders auf Aufgaben, die du falsch und zugleich „sicher“ gelöst hast: Dahinter steckt meist eine Fehlvorstellung.",
+      "hinweis": "Je Teilaufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Schreibe Buchstabe, Begründung (ein Stichwort oder ein Satz) und „sicher“ oder „unsicher“ in deine Notizen. Achte besonders auf Aufgaben, die du falsch und zugleich „sicher“ gelöst hast: Dahinter steckt meist eine Fehlvorstellung.",
       "bild": "img/st_N11.svg",
       "pdf": "pdf/N11_Check-out.pdf",
       "aufgaben": [
@@ -1120,7 +1120,7 @@
         "g3"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Geodreieck, Taschenrechner und Regelheft, 20 Minuten. Vernetzt die Grundlagen mit Phase 1 (Kraft, Gewichtskraft und Federkraft) – am besten nach N2 bis N4.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 (Kraft, Gewichtskraft und Federkraft) – am besten nach N2 bis N4.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Haengesessel.pdf",
       "aufgaben": [
@@ -1208,7 +1208,7 @@
         "g3"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Geodreieck, Taschenrechner und Regelheft, 20 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 2 (Kraft, Gewichtskraft und Federkraft; Mehrere Kräfte) – am besten nach N5 bis N6.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 2 (Kraft, Gewichtskraft und Federkraft; Mehrere Kräfte) – am besten nach N5 bis N6.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Slackline.pdf",
       "aufgaben": [
@@ -1281,7 +1281,7 @@
         "g4"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Geodreieck, Taschenrechner und Regelheft, 20 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 3 (Kraft, Gewichtskraft und Federkraft; Mehrere Kräfte; Hebel) – am besten nach N7 bis N10.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 3 (Kraft, Gewichtskraft und Federkraft; Mehrere Kräfte; Hebel) – am besten nach N7 bis N10.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Klappbruecke.pdf",
       "aufgaben": [

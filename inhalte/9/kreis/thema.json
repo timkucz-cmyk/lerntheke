@@ -3,7 +3,7 @@
   "titel": "Der Kreis",
   "fach": "mathe",
   "anrede": "du",
-  "hinweis": "Alle Stationen sind wichtig für die Klassenarbeit. Bist du bei Anteilen, Einheiten, Flächen von Vielecken, Umstellen oder Wurzeln unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt genau diese Lücken auf. Die **neuen Themen** beginnen mit N1 und folgen dem Lernweg bis N9. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N1 bis N4, V2 nach N5 bis N6, V3 nach N7 bis N9. Ohne Taschenrechner arbeitest du in G1, G2, N1 und N9 – dort lässt du π im Ergebnis stehen. In allen anderen Stationen rechnest du mit der π-Taste des Taschenrechners. Dein Regelheft darfst du benutzen. Ganz zum Schluss kannst du mit V4 (Probearbeit, 60 Minuten) wie in der Klassenarbeit üben – dort ohne Regelheft.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | G1, G2, N1 und N9 ohne Taschenrechner: π stehen lassen | Sonst mit der π-Taste rechnen | V4 am Ende: Probearbeit wie in der Klassenarbeit, dort ohne Regelheft",
   "checkliste": [
     {
       "id": "g1",
@@ -132,7 +132,7 @@
         "g5"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 5 gehören zu den Grundlagen g1 bis g5 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2.",
+      "hinweis": "Die Aufgaben 1 bis 5 gehören zu den Grundlagen g1 bis g5 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -237,7 +237,7 @@
         "g5"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 15 Minuten. Aufgabe k übt die Lücken aus Block k von G1 – wähle die Aufgaben, die zu deinen Lücken passen.",
+      "hinweis": "Aufgabe k übt die Lücken aus Block k von G1 – wähle die Aufgaben, die zu deinen Lücken passen.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Auffrischen.pdf",
       "aufgaben": [
@@ -313,7 +313,7 @@
         "g3"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 20 Minuten. Zum Schätzen reicht π ≈ 3.",
+      "hinweis": "Zum Schätzen reicht π ≈ 3.",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Begriffe_Kreiszahl.pdf",
       "aufgaben": [
@@ -404,7 +404,7 @@
         "g5"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, Taschenrechner erlaubt, 20 Minuten. Kläre zuerst: Ist r oder d gegeben?",
+      "hinweis": "Kläre zuerst: Ist r oder d gegeben?",
       "bild": "img/st_N2.svg",
       "pdf": "pdf/N2_Umfang_Flaeche.pdf",
       "aufgaben": [
@@ -472,7 +472,7 @@
         "c1"
       ],
       "kategorie": "neu",
-      "hinweis": "Zu zweit mit zwei Tablets und Taschenrechner. Eine Person wählt A, die andere B. A löst die ungeraden, B die geraden Nummern laut und sagt dabei, ob r oder d gegeben ist. Die andere Person sieht die Lösung, gibt bei Bedarf den Tipp und kontrolliert. Nach jeder Nummer wird gewechselt.",
+      "hinweis": "Sagt beim Lösen dazu, ob r oder d gegeben ist.",
       "bild": "img/st_N3.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -574,7 +574,7 @@
         "g5"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, Taschenrechner erlaubt, 25 Minuten. Zu jeder Aufgabe ein Antwortsatz.",
+      "hinweis": "Zu jeder Aufgabe ein Antwortsatz.",
       "bild": "img/st_N4.svg",
       "pdf": "pdf/N4_Kreise_Alltag.pdf",
       "aufgaben": [
@@ -663,7 +663,7 @@
         "g4"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, Taschenrechner erlaubt, 20 Minuten. Erst den Anteil des Vollwinkels, dann rechnen.",
+      "hinweis": "Erst den Anteil des Vollwinkels, dann rechnen.",
       "bild": "img/st_N5.svg",
       "pdf": "pdf/N5_Kreisausschnitt.pdf",
       "aufgaben": [
@@ -741,7 +741,7 @@
         "g2"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, Taschenrechner erlaubt, 20 Minuten. Großer Kreis minus kleiner Kreis.",
+      "hinweis": "Großer Kreis minus kleiner Kreis.",
       "bild": "img/st_N6.svg",
       "pdf": "pdf/N6_Kreisringe.pdf",
       "aufgaben": [
@@ -817,7 +817,7 @@
         "g3"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, Taschenrechner erlaubt, 20 Minuten. Beschreibe zuerst in Worten, woraus die Figur besteht.",
+      "hinweis": "Beschreibe zuerst in Worten, woraus die Figur besteht.",
       "bild": "img/st_N7.svg",
       "pdf": "pdf/N7_Zusammengesetzte_Flaechen.pdf",
       "aufgaben": [
@@ -879,7 +879,7 @@
         "g4"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, Taschenrechner erlaubt, 20 Minuten. Fahre den Rand mit dem Finger ab: Welche Strecken und Bögen gehören dazu?",
+      "hinweis": "Fahre den Rand mit dem Finger ab: Welche Strecken und Bögen gehören dazu?",
       "bild": "img/st_N8.svg",
       "pdf": "pdf/N8_Randlaengen_Formeln.pdf",
       "aufgaben": [
@@ -943,7 +943,7 @@
         "c7"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 20 Minuten. In jeder Lösung steckt ein typischer Fehler.",
+      "hinweis": "In jeder Lösung steckt ein typischer Fehler.",
       "bild": "img/st_N9.svg",
       "pdf": "pdf/N9_Fehler_finden.pdf",
       "aufgaben": [
@@ -1002,7 +1002,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, Taschenrechner erlaubt, 20 Minuten. Vernetzt die Grundlagen mit Phase 1 (Umfang und Flächeninhalt) – am besten nach N1 bis N4.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 (Umfang und Flächeninhalt) – am besten nach N1 bis N4.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Zirkusmanege.pdf",
       "aufgaben": [
@@ -1073,7 +1073,7 @@
         "g2"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, Taschenrechner erlaubt, 20 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 2 (Umfang und Flächeninhalt, Kreisausschnitt und Kreisring) – am besten nach N5 bis N6.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 2 (Umfang und Flächeninhalt, Kreisausschnitt und Kreisring) – am besten nach N5 bis N6.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Dartscheibe.pdf",
       "aufgaben": [
@@ -1148,7 +1148,7 @@
         "g4"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, Taschenrechner erlaubt, 25 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 3 (Umfang und Flächeninhalt, Kreisausschnitt und Kreisring, zusammengesetzte Figuren) – am besten nach N7 bis N9.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 3 (Umfang und Flächeninhalt, Kreisausschnitt und Kreisring, zusammengesetzte Figuren) – am besten nach N7 bis N9.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Laufbahn.pdf",
       "aufgaben": [

@@ -3,7 +3,7 @@
   "titel": "Mechanische Wellen",
   "fach": "physik",
   "anrede": "sie",
-  "hinweis": "Alle Stationen sind klausurrelevant; in der Klausur kommen die Schwingungen dazu (Lerntheke Schwingungen). Sind Sie beim Vorwissen unsicher, beginnen Sie mit den **Grundlagen**: G1 (Check-in) zeigt Ihnen, welcher Block noch fehlt, G2 frischt Schwingungsgleichung, Laufzeiten und Funktionsgraphen auf. Die **neuen Themen** beginnen mit N1 (Diagnose) – die Lösungen von N1 empfehlen Ihnen passende Stationen – und folgen dem Lernweg bis N13. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N2 bis N4 (Wellen beschreiben), V2 nach N5 bis N8 (Überlagerung und stehende Wellen), V3 nach N9 bis N13 (Dopplereffekt, Huygens und Beugung). N14 (Check-out) bearbeiten Sie am Ende – vergleichen Sie dann Ihre Punkte in N1 und N14. Stationen mit der Marke eA (N15 bis N17 und V4) gehören zum erhöhten Niveau. Die Ausbreitungsgeschwindigkeit heißt hier wie im Formeldokument $c$ (im Skript $v$). Ganz zum Schluss prüft V5 (Probeklausur, 90 Minuten, grundlegendes Niveau) alles unter Klausurbedingungen.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | N1 zeigt, welche Stationen zu Ihnen passen | Zum Schluss N1 mit N14 vergleichen | Klausur: Schwingungen gehören dazu | eA: N15 bis N17 und V4 | Ausbreitungsgeschwindigkeit: hier $c$, im Skript $v$ | V5 am Ende: Probeklausur (grundlegendes Niveau)",
   "checkliste": [
     {
       "id": "g1",
@@ -155,7 +155,7 @@
         "g5"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "WTR und Formeldokument zugelassen, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 5 gehören zu den Grundlagen g1 bis g5 der Selbsteinschätzung. Bearbeiten Sie die Blöcke, bei denen Sie in der Selbsteinschätzung unsicher sind. Lücken schließen Sie danach mit G2.",
+      "hinweis": "Die Aufgaben 1 bis 5 gehören zu den Grundlagen g1 bis g5 der Selbsteinschätzung. Bearbeiten Sie die Blöcke, bei denen Sie in der Selbsteinschätzung unsicher sind. Lücken schließen Sie danach mit G2.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -261,7 +261,7 @@
         "g5"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "WTR und Formeldokument zugelassen, 13 Minuten. Übt die typischen Lücken aus G1: Schwingungsgleichung, Bogenmaß, Laufzeit, Abstandsdifferenzen und Funktionsgraphen.",
+      "hinweis": "Übt die typischen Lücken aus G1: Schwingungsgleichung, Bogenmaß, Laufzeit, Abstandsdifferenzen und Funktionsgraphen.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Auffrischen.pdf",
       "aufgaben": [
@@ -334,7 +334,7 @@
         "c11"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Hilfsmittel, 8 Minuten. Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung.",
+      "hinweis": "Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung.",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Diagnose.pdf",
       "aufgaben": [
@@ -408,7 +408,6 @@
         "c3"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 18 Minuten.",
       "bild": "img/st_N2.svg",
       "pdf": "pdf/N2_Was_ist_eine_Welle.pdf",
       "aufgaben": [
@@ -484,7 +483,7 @@
         "g1"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 18 Minuten. Im Skript heißt die Ausbreitungsgeschwindigkeit $v$, im Formeldokument und hier $c$.",
+      "hinweis": "Im Skript heißt die Ausbreitungsgeschwindigkeit $v$, im Formeldokument und hier $c$.",
       "bild": "img/st_N3.svg",
       "pdf": "pdf/N3_Wellengroessen.pdf",
       "aufgaben": [
@@ -553,7 +552,7 @@
         "g5"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten. Taschenrechner im Bogenmaß.",
+      "hinweis": "Taschenrechner im Bogenmaß.",
       "bild": "img/st_N4.svg",
       "pdf": "pdf/N4_Harmonische_Welle.pdf",
       "aufgaben": [
@@ -631,7 +630,7 @@
       ],
       "kategorie": "neu",
       "niveau": "ea",
-      "hinweis": "Station für das erhöhte Niveau (eA). WTR und Formeldokument zugelassen, 16 Minuten. Am besten nach N4.",
+      "hinweis": "Station für das erhöhte Niveau (eA). Am besten nach N4.",
       "bild": "img/st_N15.svg",
       "pdf": "pdf/N15_eA_Wellengleichung.pdf",
       "aufgaben": [
@@ -699,7 +698,7 @@
         "g5"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 18 Minuten. Zeichnen Sie in Ihre Notizen ein Raster wie in Abb. 1 ab.",
+      "hinweis": "Zeichnen Sie in Ihre Notizen ein Raster wie in Abb. 1 ab.",
       "bild": "img/st_N5.svg",
       "pdf": "pdf/N5_Reflexion_Ueberlagerung.pdf",
       "aufgaben": [
@@ -778,7 +777,6 @@
         "g4"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten.",
       "bild": "img/st_N6.svg",
       "pdf": "pdf/N6_Interferenz.pdf",
       "aufgaben": [
@@ -853,7 +851,6 @@
         "c2"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten.",
       "bild": "img/st_N7.svg",
       "pdf": "pdf/N7_Stehende_Wellen.pdf",
       "aufgaben": [
@@ -929,7 +926,7 @@
         "c2"
       ],
       "kategorie": "neu",
-      "hinweis": "Partnerarbeit, 20 Minuten. Material: Kundt’sches Rohr (Glasrohr mit Korkmehl, kleiner Lautsprecher am Tongenerator) **oder** die Simulation „Wellen auf einer Saite“ von PhET (phet.colorado.edu, HTML5). Teil a mit Rohr oder Simulation, die übrigen Teile mit der Beispielmessung.",
+      "hinweis": "Material: Kundt’sches Rohr (Glasrohr mit Korkmehl, kleiner Lautsprecher am Tongenerator) **oder** die Simulation „Wellen auf einer Saite“ von PhET (phet.colorado.edu, HTML5). Teil a mit Rohr oder Simulation, die übrigen Teile mit der Beispielmessung.",
       "bild": "img/st_N8.svg",
       "pdf": "pdf/N8_Experiment_Wellenlaenge.pdf",
       "aufgaben": [
@@ -993,7 +990,7 @@
       ],
       "kategorie": "neu",
       "niveau": "ea",
-      "hinweis": "Station für das erhöhte Niveau (eA). WTR und Formeldokument zugelassen, 16 Minuten. Am besten nach N15 und N7.",
+      "hinweis": "Station für das erhöhte Niveau (eA). Am besten nach N15 und N7.",
       "bild": "img/st_N16.svg",
       "pdf": "pdf/N16_eA_Stehende_Welle_Funktion.pdf",
       "aufgaben": [
@@ -1063,7 +1060,7 @@
       ],
       "kategorie": "neu",
       "niveau": "ea",
-      "hinweis": "Station für das erhöhte Niveau (eA). WTR und Formeldokument zugelassen, 18 Minuten. Am besten nach N6.",
+      "hinweis": "Station für das erhöhte Niveau (eA). Am besten nach N6.",
       "bild": "img/st_N17.svg",
       "pdf": "pdf/N17_eA_Interferometer.pdf",
       "aufgaben": [
@@ -1131,7 +1128,6 @@
         "g3"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten.",
       "bild": "img/st_N9.svg",
       "pdf": "pdf/N9_Dopplereffekt.pdf",
       "aufgaben": [
@@ -1206,7 +1202,7 @@
         "c2"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten. Zeichnen Sie Abb. 1 grob in Ihre Notizen ab.",
+      "hinweis": "Zeichnen Sie Abb. 1 grob in Ihre Notizen ab.",
       "bild": "img/st_N10.svg",
       "pdf": "pdf/N10_Huygens.pdf",
       "aufgaben": [
@@ -1270,7 +1266,6 @@
         "c2"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 18 Minuten.",
       "bild": "img/st_N11.svg",
       "pdf": "pdf/N11_Beugung.pdf",
       "aufgaben": [
@@ -1340,7 +1335,7 @@
         "c8"
       ],
       "kategorie": "neu",
-      "hinweis": "Zwei Personen, zwei Tablets, WTR. Wer die Nummer hat, rechnet laut vor; das Gegenüber kontrolliert mit der Lösung und gibt bei Bedarf den Tipp. Schall in Luft: $c_{\\mathrm{Luft}} = 343\\,\\frac{\\mathrm{m}}{\\mathrm{s}}$.",
+      "hinweis": "Schall in Luft: $c_{\\mathrm{Luft}} = 343\\,\\frac{\\mathrm{m}}{\\mathrm{s}}$.",
       "bild": "img/st_N12.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -1442,7 +1437,7 @@
         "c11"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten. Jede Lösung A bis F enthält genau einen typischen Fehler.",
+      "hinweis": "Jede Lösung A bis F enthält genau einen typischen Fehler.",
       "bild": "img/st_N13.svg",
       "pdf": "pdf/N13_Fehler_finden.pdf",
       "aufgaben": [
@@ -1508,7 +1503,7 @@
         "c11"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Hilfsmittel, 8 Minuten. Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung. Vergleichen Sie danach mit Ihren Punkten in N1.",
+      "hinweis": "Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung. Vergleichen Sie danach mit Ihren Punkten in N1.",
       "bild": "img/st_N14.svg",
       "pdf": "pdf/N14_Check-out.pdf",
       "aufgaben": [
@@ -1587,7 +1582,7 @@
         "g3"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 24 Minuten. Vernetzt die Grundlagen mit Phase 1 (Wellen beschreiben) – am besten nach N2 bis N4.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 (Wellen beschreiben) – am besten nach N2 bis N4.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Schienenpruefung.pdf",
       "aufgaben": [
@@ -1676,7 +1671,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 26 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 2 (Wellen beschreiben, Überlagerung und stehende Wellen) – am besten nach N5 bis N8.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 2 (Wellen beschreiben, Überlagerung und stehende Wellen) – am besten nach N5 bis N8.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Tonstudio.pdf",
       "aufgaben": [
@@ -1774,7 +1769,7 @@
       ],
       "kategorie": "vernetzen",
       "niveau": "ea",
-      "hinweis": "Station für das erhöhte Niveau (eA). WTR und Formeldokument zugelassen, 24 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 2 (Wellen beschreiben, Überlagerung und stehende Wellen) auf erhöhtem Niveau – am besten nach N15 bis N17.",
+      "hinweis": "Station für das erhöhte Niveau (eA). Vernetzt die Grundlagen mit Phase 1 bis 2 (Wellen beschreiben, Überlagerung und stehende Wellen) auf erhöhtem Niveau – am besten nach N15 bis N17.",
       "bild": "img/st_V4.svg",
       "pdf": "pdf/V4_eA_Levitation.pdf",
       "aufgaben": [
@@ -1867,7 +1862,7 @@
         "g3"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 28 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 3 (Wellen beschreiben, Überlagerung und stehende Wellen, Dopplereffekt, Huygens und Beugung) – am besten nach N9 bis N13.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 3 (Wellen beschreiben, Überlagerung und stehende Wellen, Dopplereffekt, Huygens und Beugung) – am besten nach N9 bis N13.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Echolot.pdf",
       "aufgaben": [

@@ -3,7 +3,7 @@
   "titel": "Proportionale und antiproportionale Funktionen",
   "fach": "mathe",
   "anrede": "du",
-  "hinweis": "Alle Stationen sind wichtig für die Klassenarbeit. Bist du bei Kommazahlen, im Koordinatensystem oder bei Größen aus Klasse 5 und 6 unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt Zahlen, Koordinaten, Größen und Rechtecke auf. Die **neuen Themen** beginnen mit N1 und folgen dem Lernweg bis N12. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N1 (Diagramme und Graphen), V2 nach N2 (Funktionsgleichungen), V3 nach N3 bis N8 (proportionale Funktionen), V4 nach N9 bis N12 (antiproportionale Funktionen und Dreisatz). Ganz zum Schluss kannst du mit V5 (Probearbeit, 60 Minuten) wie in der Klassenarbeit üben – dort ohne Regelheft. Ohne Taschenrechner – nur in N7 und N8 darfst du ihn benutzen. Geodreieck bereitlegen; dein Regelheft darfst du benutzen.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | Taschenrechner nur in N7 und N8 | V5 am Ende: Probearbeit wie in der Klassenarbeit, dort ohne Regelheft",
   "checkliste": [
     {
       "id": "g1",
@@ -155,7 +155,7 @@
         "g5"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 5 gehören zu den Grundlagen g1 bis g5 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2.",
+      "hinweis": "Die Aufgaben 1 bis 5 gehören zu den Grundlagen g1 bis g5 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -261,7 +261,7 @@
         "g5"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Hier übst du die Grundlagen aus Klasse 5 und 6. Wähle die Aufgaben, die zu deinen Lücken passen: 1 und 2 Koordinaten, 3 Größen umwandeln, 4 mit Größen rechnen, 5 Kommazahlen und Brüche, 6 Rechtecke, 7 durch Kommazahlen teilen.",
+      "hinweis": "Hier übst du die Grundlagen aus Klasse 5 und 6. Wähle die Aufgaben, die zu deinen Lücken passen: 1 und 2 Koordinaten, 3 Größen umwandeln, 4 mit Größen rechnen, 5 Kommazahlen und Brüche, 6 Rechtecke, 7 durch Kommazahlen teilen.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Startklar.pdf",
       "aufgaben": [
@@ -330,7 +330,7 @@
         "c4"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Öffne das Arbeitsblatt. Graphen zeichnest du in deine Notizen (Karopapier, Geodreieck).",
+      "hinweis": "Öffne das Arbeitsblatt. Graphen zeichnest du in deine Notizen (Karopapier, Geodreieck).",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Diagramme_lesen.pdf",
       "aufgaben": [
@@ -399,7 +399,7 @@
         "c6"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Tabellen und Graphen in deine Notizen.",
+      "hinweis": "Tabellen und Graphen in deine Notizen.",
       "bild": "img/st_N2.svg",
       "pdf": "pdf/N2_Funktionsgleichung_Tabelle_Graph.pdf",
       "aufgaben": [
@@ -468,7 +468,7 @@
         "c9"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 30 Minuten, ohne Taschenrechner. Schreibe bei jeder Begründung den Quotienten oder das Gegenbeispiel auf.",
+      "hinweis": "Schreibe bei jeder Begründung den Quotienten oder das Gegenbeispiel auf.",
       "bild": "img/st_N3.svg",
       "pdf": "pdf/N3_Proportionale_Funktionen.pdf",
       "aufgaben": [
@@ -558,7 +558,7 @@
         "c6"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Zu jeder Funktion ergänzt du die fehlenden Darstellungen.",
+      "hinweis": "Zu jeder Funktion ergänzt du die fehlenden Darstellungen.",
       "bild": "img/st_N4.svg",
       "pdf": "pdf/N4_Darstellungen_wechseln.pdf",
       "aufgaben": [
@@ -627,7 +627,6 @@
         "c8"
       ],
       "kategorie": "neu",
-      "hinweis": "Zu zweit mit zwei Tablets, ohne Taschenrechner. Eine Person wählt A, die andere B. A löst die ungeraden, B die geraden Nummern laut. Die andere Person sieht die Lösung, gibt bei Bedarf den Tipp und kontrolliert. Nach jeder Nummer wird gewechselt.",
       "bild": "img/st_N5.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -727,7 +726,7 @@
         "c4"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. In jeder Aufgabe steckt ein typischer Fehler.",
+      "hinweis": "In jeder Aufgabe steckt ein typischer Fehler.",
       "bild": "img/st_N6.svg",
       "pdf": "pdf/N6_Fehler_finden.pdf",
       "aufgaben": [
@@ -788,7 +787,7 @@
         "c10"
       ],
       "kategorie": "neu",
-      "hinweis": "Partnerarbeit, 20 Minuten, mit Taschenrechner. Simulation öffnen: [Wasserstrahl](https://timkucz-cmyk.github.io/Simulationen/sims/mathe/wasserstrahl/)",
+      "hinweis": "Simulation öffnen: [Wasserstrahl](https://timkucz-cmyk.github.io/Simulationen/sims/mathe/wasserstrahl/)",
       "bild": "img/st_N7.svg",
       "pdf": "pdf/N7_Simulation_Wasserstrahl.pdf",
       "aufgaben": [
@@ -835,7 +834,7 @@
         "c6"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 25 Minuten. Hier darfst du den Taschenrechner benutzen. Schreibe den Rechenweg auf.",
+      "hinweis": "Hier darfst du den Taschenrechner benutzen. Schreibe den Rechenweg auf.",
       "bild": "img/st_N8.svg",
       "pdf": "pdf/N8_Sachprobleme.pdf",
       "aufgaben": [
@@ -925,7 +924,7 @@
         "c14"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Schreibe beim Dreisatz die Tabelle mit den Rechenzeichen links und rechts auf.",
+      "hinweis": "Schreibe beim Dreisatz die Tabelle mit den Rechenzeichen links und rechts auf.",
       "bild": "img/st_N9.svg",
       "pdf": "pdf/N9_Antiproportional_Dreisatz.pdf",
       "aufgaben": [
@@ -985,7 +984,7 @@
         "c11"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Für den Graphen brauchst du Karopapier und ein Geodreieck.",
+      "hinweis": "Für den Graphen brauchst du Karopapier und ein Geodreieck.",
       "bild": "img/st_N10.svg",
       "pdf": "pdf/N10_Graph_und_Funktionsgleichung.pdf",
       "aufgaben": [
@@ -1048,7 +1047,7 @@
         "c14"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. In jeder Lösung steckt ein typischer Fehler – oft werden proportional und antiproportional verwechselt.",
+      "hinweis": "In jeder Lösung steckt ein typischer Fehler – oft werden proportional und antiproportional verwechselt.",
       "bild": "img/st_N11.svg",
       "pdf": "pdf/N11_Fehler_finden_Dreisatz.pdf",
       "aufgaben": [
@@ -1108,7 +1107,6 @@
         "c11"
       ],
       "kategorie": "neu",
-      "hinweis": "Zu zweit mit zwei Tablets, ohne Taschenrechner. Eine Person wählt A, die andere B. A löst die ungeraden, B die geraden Nummern laut. Die andere Person sieht die Lösung, gibt bei Bedarf den Tipp und kontrolliert. Nach jeder Nummer wird gewechselt.",
       "bild": "img/st_N12.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -1210,7 +1208,7 @@
         "g4"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 (Diagramme und Graphen) – am besten nach N1.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 (Diagramme und Graphen) – am besten nach N1.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Tauchgang.pdf",
       "aufgaben": [
@@ -1277,7 +1275,7 @@
         "g4"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 bis 2 (Diagramme und Graphen, Funktionsgleichungen) – am besten nach N2.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 2 (Diagramme und Graphen, Funktionsgleichungen) – am besten nach N2.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Sponsorenlauf.pdf",
       "aufgaben": [
@@ -1352,7 +1350,7 @@
         "g1"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 bis 3 (Diagramme und Graphen, Funktionsgleichungen, proportionale Funktionen) – am besten nach N3 bis N8.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 3 (Diagramme und Graphen, Funktionsgleichungen, proportionale Funktionen) – am besten nach N3 bis N8.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Rasen.pdf",
       "aufgaben": [
@@ -1422,7 +1420,7 @@
         "g3"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 bis 4 (Diagramme und Graphen, Funktionsgleichungen, proportionale Funktionen, antiproportionale Funktionen und Dreisatz) – am besten nach N9 bis N12.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 4 (Diagramme und Graphen, Funktionsgleichungen, proportionale Funktionen, antiproportionale Funktionen und Dreisatz) – am besten nach N9 bis N12.",
       "bild": "img/st_V4.svg",
       "pdf": "pdf/V4_Smoothies.pdf",
       "aufgaben": [

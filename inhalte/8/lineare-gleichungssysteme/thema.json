@@ -3,7 +3,7 @@
   "titel": "Lineare Gleichungssysteme",
   "fach": "mathe",
   "anrede": "du",
-  "hinweis": "Alle Stationen sind wichtig für die Klassenarbeit. Bist du bei Geraden, beim Aufstellen oder Lösen von Gleichungen oder beim Auflösen von Klammern unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt genau diese Lücken auf. Die **neuen Themen** beginnen mit N1 und folgen dem Lernweg bis N8. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N1 bis N2 (Gleichungen mit zwei Variablen), V2 nach N3 bis N4 (Gleichsetzen und Einsetzen), V3 nach N5 bis N8 (Additionsverfahren und Sachaufgaben). Ohne Taschenrechner. Geodreieck bereitlegen; dein Regelheft darfst du benutzen. Ganz zum Schluss kannst du mit V4 (Probearbeit, 60 Minuten) wie in der Klassenarbeit üben – dort ohne Regelheft.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | Ohne Taschenrechner | V4 am Ende: Probearbeit wie in der Klassenarbeit, dort ohne Regelheft",
   "checkliste": [
     {
       "id": "g1",
@@ -128,7 +128,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2.",
+      "hinweis": "Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -235,7 +235,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Hier übst du das Vorwissen aus „Lineare Funktionen“ und „Terme und Gleichungen“. Wähle die Aufgaben, die zu deinen Lücken aus G1 passen: 1 Geraden zeichnen, 2 Geraden ablesen, 3 Gleichung aufstellen, 4 Probe, 5 Gleichungen lösen, 6 Klammern.",
+      "hinweis": "Hier übst du das Vorwissen aus „Lineare Funktionen“ und „Terme und Gleichungen“. Wähle die Aufgaben, die zu deinen Lücken aus G1 passen: 1 Geraden zeichnen, 2 Geraden ablesen, 3 Gleichung aufstellen, 4 Probe, 5 Gleichungen lösen, 6 Klammern.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Auffrischen_Geraden_Gleichungen.pdf",
       "aufgaben": [
@@ -311,7 +311,6 @@
         "g1"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner, Geodreieck.",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Gleichungen_zwei_Variablen.pdf",
       "aufgaben": [
@@ -396,7 +395,7 @@
         "g4"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner, Geodreieck. Gezeichnet wird nur in Aufgabe 1.",
+      "hinweis": "Gezeichnet wird nur in Aufgabe 1.",
       "bild": "img/st_N2.svg",
       "pdf": "pdf/N2_Grafisch_loesen.pdf",
       "aufgaben": [
@@ -481,7 +480,7 @@
         "g6"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Weitere Übung zu zweit: Tandem N4.",
+      "hinweis": "Weitere Übung zu zweit: Tandem N4.",
       "bild": "img/st_N3.svg",
       "pdf": "pdf/N3_Gleichsetzen_Einsetzen.pdf",
       "aufgaben": [
@@ -534,7 +533,6 @@
         "c5"
       ],
       "kategorie": "neu",
-      "hinweis": "Zu zweit mit zwei Tablets, ohne Taschenrechner. Eine Person wählt A, die andere B. A löst die ungeraden, B die geraden Nummern laut. Die andere Person sieht die Lösung, gibt bei Bedarf den Tipp und kontrolliert. Nach jeder Nummer wird gewechselt.",
       "bild": "img/st_N4.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -613,7 +611,6 @@
         "c3"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner.",
       "bild": "img/st_N5.svg",
       "pdf": "pdf/N5_Additionsverfahren.pdf",
       "aufgaben": [
@@ -675,7 +672,6 @@
         "c6"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner.",
       "bild": "img/st_N6.svg",
       "pdf": "pdf/N6_Passendes_Verfahren.pdf",
       "aufgaben": [
@@ -730,7 +726,6 @@
         "g3"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner.",
       "bild": "img/st_N7.svg",
       "pdf": "pdf/N7_Sachaufgaben.pdf",
       "aufgaben": [
@@ -801,7 +796,6 @@
         "c2"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner.",
       "bild": "img/st_N8.svg",
       "pdf": "pdf/N8_Fehler_finden.pdf",
       "aufgaben": [
@@ -866,7 +860,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner, Geodreieck. Vernetzt die Grundlagen mit Phase 1 (Gleichungen mit zwei Variablen) – am besten nach N1 bis N2.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 (Gleichungen mit zwei Variablen) – am besten nach N1 bis N2.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Solarmodule.pdf",
       "aufgaben": [
@@ -931,7 +925,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 bis 2 (Gleichungen mit zwei Variablen, Gleichsetzen und Einsetzen) – am besten nach N3 bis N4.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 2 (Gleichungen mit zwei Variablen, Gleichsetzen und Einsetzen) – am besten nach N3 bis N4.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Federn.pdf",
       "aufgaben": [
@@ -998,7 +992,7 @@
         "g6"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 bis 3 (Gleichungen mit zwei Variablen, Gleichsetzen und Einsetzen, Additionsverfahren und Sachaufgaben) – am besten nach N5 bis N8.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 3 (Gleichungen mit zwei Variablen, Gleichsetzen und Einsetzen, Additionsverfahren und Sachaufgaben) – am besten nach N5 bis N8.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Messing.pdf",
       "aufgaben": [

@@ -3,7 +3,7 @@
   "titel": "Körper",
   "fach": "mathe",
   "anrede": "du",
-  "hinweis": "Alle Stationen sind klassenarbeitsrelevant. Bist du bei Pythagoras, Kreis, Prisma und Zylinder, beim Umstellen von Formeln oder bei Sinus, Kosinus und Tangens unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt Zylinder, Prisma und das Umstellen auf. Die **neuen Themen** beginnen mit N1 und folgen dem Lernweg bis N8. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N2 (Pyramide), V2 nach N3 bis N5 (Kegel und Kugel), V3 nach N6 bis N8 (zusammengesetzte Körper). Taschenrechner und Geodreieck sind erlaubt, außer im Tandem N5 (ohne Taschenrechner, Ergebnisse mit π). Dein Regelheft darfst du benutzen. Ganz zum Schluss kannst du mit V4 (Probearbeit, 60 Minuten) wie in der Klassenarbeit üben – dort ohne Regelheft.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | Taschenrechner erlaubt, außer im Tandem N5 (Ergebnisse mit π) | V4 am Ende: Probearbeit wie in der Klassenarbeit, dort ohne Regelheft",
   "checkliste": [
     {
       "id": "g1",
@@ -138,7 +138,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit mit Taschenrechner, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2; zu jedem Block nennt die Lösung, wo du das Wissen wieder brauchst.",
+      "hinweis": "Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2; zu jedem Block nennt die Lösung, wo du das Wissen wieder brauchst.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -831,7 +831,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 20 Minuten, mit Taschenrechner. Vernetzt die Grundlagen mit Phase 1 (Pyramide) – am besten nach N2.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 (Pyramide) – am besten nach N2.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Spielturm.pdf",
       "aufgaben": [
@@ -907,7 +907,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 20 Minuten, mit Taschenrechner. Vernetzt die Grundlagen mit Phase 1 bis 2 (Pyramide, Kegel und Kugel) – am besten nach N3 bis N5.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 2 (Pyramide, Kegel und Kugel) – am besten nach N3 bis N5.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Kerzen.pdf",
       "aufgaben": [
@@ -969,7 +969,7 @@
         "g6"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 25 Minuten, mit Taschenrechner. Vernetzt die Grundlagen mit Phase 1 bis 3 (Pyramide, Kegel und Kugel, zusammengesetzte Körper) – am besten nach N6 bis N8.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 3 (Pyramide, Kegel und Kugel, zusammengesetzte Körper) – am besten nach N6 bis N8.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Getreidesilo.pdf",
       "aufgaben": [

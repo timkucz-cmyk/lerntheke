@@ -3,7 +3,7 @@
   "titel": "Winkel, Dreiecke und Konstruktionen",
   "fach": "mathe",
   "anrede": "du",
-  "hinweis": "Alle Stationen sind wichtig für die Klassenarbeit. Bist du beim Messen und Zeichnen von Winkeln, bei Dreiecksarten, Kreisen oder Koordinaten unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt ihn auf. Die **neuen Themen** folgen dem Lernweg von N1 bis N10. Wenig Zeit? Dann zuerst N1, N3, N4 und N7. Bist du bei Winkelsummen unsicher, nimm N2 dazu. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N1 und N2, V2 nach N3 bis N6, V3 nach N7 bis N10. N9 und V3 bearbeitest du, sobald Umkreis und Inkreis im Unterricht dran waren. Winkelaufgaben rechnest und begründest du in deinen Notizen. **Konstruktionen** machst du auf Papier mit Zirkel und Geodreieck – wie in der Arbeit (1 LE = 1 cm = 2 Kästchen). Ohne Taschenrechner; dein Regelheft darfst du benutzen. Ganz zum Schluss kannst du mit V4 (Probearbeit, 60 Minuten) wie in der Klassenarbeit üben – dort ohne Regelheft.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | Wenig Zeit? Zuerst N1, N3, N4 und N7 | N9 und V3 erst nach Umkreis und Inkreis im Unterricht | Konstruktionen auf Papier: 1 LE = 1 cm = 2 Kästchen | V4 am Ende: Probearbeit wie in der Klassenarbeit, dort ohne Regelheft",
   "checkliste": [
     {
       "id": "g1",
@@ -159,7 +159,7 @@
         "g5"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit, Geodreieck, Zirkel und Karopapier, ohne Taschenrechner, 25 Minuten für alle Blöcke. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2.",
+      "hinweis": "Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -272,7 +272,7 @@
         "g5"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit, 20 Minuten, Geodreieck, Zirkel und Karopapier. Übt die Lücken aus G1: Aufgabe 1 und 2 Winkel messen, Aufgabe 3 Dreiecksarten, Aufgabe 4 Kreise und Koordinaten, Aufgabe 5 Senkrechte, Parallele und Abstand.",
+      "hinweis": "Übt die Lücken aus G1: Aufgabe 1 und 2 Winkel messen, Aufgabe 3 Dreiecksarten, Aufgabe 4 Kreise und Koordinaten, Aufgabe 5 Senkrechte, Parallele und Abstand.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Auffrischen.pdf",
       "aufgaben": [
@@ -334,7 +334,7 @@
         "c3"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Begründe jeden Winkel mit dem Fachbegriff.",
+      "hinweis": "Begründe jeden Winkel mit dem Fachbegriff.",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Winkel_an_Geraden.pdf",
       "aufgaben": [
@@ -388,7 +388,7 @@
         "c2"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Innenwinkelsumme (IWS) im Dreieck, im Viereck und im Vieleck.",
+      "hinweis": "Innenwinkelsumme (IWS) im Dreieck, im Viereck und im Vieleck.",
       "bild": "img/st_N2.svg",
       "pdf": "pdf/N2_Winkelsummen.pdf",
       "aufgaben": [
@@ -456,7 +456,7 @@
         "c4"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Basiswinkelsatz (BWS) und seine Umkehrung.",
+      "hinweis": "Basiswinkelsatz (BWS) und seine Umkehrung.",
       "bild": "img/st_N3.svg",
       "pdf": "pdf/N3_Gleichschenklige_Dreiecke.pdf",
       "aufgaben": [
@@ -524,7 +524,7 @@
         "c4"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Aufgabe 3 zeichnest du auf Papier mit Zirkel und Geodreieck.",
+      "hinweis": "Aufgabe 3 zeichnest du auf Papier mit Zirkel und Geodreieck.",
       "bild": "img/st_N4.svg",
       "pdf": "pdf/N4_Satz_des_Thales.pdf",
       "aufgaben": [
@@ -579,7 +579,7 @@
         "c2"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Beweis des Satzes des Thales, Umkehrungen und allgemeine Begründungen.",
+      "hinweis": "Beweis des Satzes des Thales, Umkehrungen und allgemeine Begründungen.",
       "bild": "img/st_N5.svg",
       "pdf": "pdf/N5_Begruenden_und_beweisen.pdf",
       "aufgaben": [
@@ -642,7 +642,7 @@
         "c1"
       ],
       "kategorie": "neu",
-      "hinweis": "Zu zweit mit zwei Tablets, ohne Taschenrechner. Eine Person wählt A, die andere B. A löst die ungeraden, B die geraden Nummern laut und nennt zu jedem Winkel den Satz. Die andere Person sieht die Lösung, gibt bei Bedarf den Tipp und kontrolliert. Nach jeder Nummer wird gewechselt. Skizzen helfen.",
+      "hinweis": "Nennt zu jedem Winkel den Satz. Skizzen helfen.",
       "bild": "img/st_N6.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -740,7 +740,7 @@
         "c11"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 25 Minuten, Zirkel, Geodreieck (nur als Lineal) und Papier. Konstruieren heißt: nur mit Zirkel und Lineal, ohne zu messen. Lass die Kreisbögen stehen.",
+      "hinweis": "Geodreieck nur als Lineal benutzen. Konstruieren heißt: nur mit Zirkel und Lineal, ohne zu messen. Lass die Kreisbögen stehen.",
       "bild": "img/st_N7.svg",
       "pdf": "pdf/N7_Grundkonstruktionen.pdf",
       "aufgaben": [
@@ -796,7 +796,7 @@
         "c10"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, Zirkel, Geodreieck und Karopapier. Mittelsenkrechte, Winkelhalbierende, Seitenhalbierende und Höhe.",
+      "hinweis": "Mittelsenkrechte, Winkelhalbierende, Seitenhalbierende und Höhe.",
       "bild": "img/st_N8.svg",
       "pdf": "pdf/N8_Besondere_Linien.pdf",
       "aufgaben": [
@@ -865,7 +865,7 @@
         "c10"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 25 Minuten, Zirkel, Geodreieck und Karopapier. Bearbeite N9, sobald Umkreis und Inkreis im Unterricht dran waren.",
+      "hinweis": "Bearbeite N9, sobald Umkreis und Inkreis im Unterricht dran waren.",
       "bild": "img/st_N9.svg",
       "pdf": "pdf/N9_Umkreis_und_Inkreis.pdf",
       "aufgaben": [
@@ -924,7 +924,7 @@
         "c8"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. In jeder Lösung steckt ein typischer Fehler.",
+      "hinweis": "In jeder Lösung steckt ein typischer Fehler.",
       "bild": "img/st_N10.svg",
       "pdf": "pdf/N10_Fehler_finden.pdf",
       "aufgaben": [
@@ -983,7 +983,7 @@
         "g3"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 20 Minuten, Geodreieck, ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 (Winkel an Geraden und Winkelsummen) – am besten nach N1 und N2.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 (Winkel an Geraden und Winkelsummen) – am besten nach N1 und N2.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Treppengelaender.pdf",
       "aufgaben": [
@@ -1050,7 +1050,7 @@
         "g4"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 bis 2 (Winkel an Geraden und Winkelsummen, Gleichschenklige Dreiecke und Thales) – am besten nach N3 bis N6.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 2 (Winkel an Geraden und Winkelsummen, Gleichschenklige Dreiecke und Thales) – am besten nach N3 bis N6.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Rundbogenfenster.pdf",
       "aufgaben": [
@@ -1118,7 +1118,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 25 Minuten, Zirkel, Geodreieck und Karopapier, ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 bis 3 (Winkel an Geraden und Winkelsummen, Gleichschenklige Dreiecke und Thales, Konstruktionen und besondere Linien) – am besten nach N7 bis N10.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 3 (Winkel an Geraden und Winkelsummen, Gleichschenklige Dreiecke und Thales, Konstruktionen und besondere Linien) – am besten nach N7 bis N10.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Trinkbrunnen.pdf",
       "aufgaben": [

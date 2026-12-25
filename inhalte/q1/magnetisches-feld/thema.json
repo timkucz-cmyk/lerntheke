@@ -3,7 +3,7 @@
   "titel": "Magnetisches Feld und Induktion",
   "fach": "physik",
   "anrede": "sie",
-  "hinweis": "Alle Stationen sind klausurrelevant. Sind Sie beim Vorwissen aus der E-Phase unsicher, beginnen Sie mit den **Grundlagen**: G1 (Check-in) zeigt Ihnen, welcher Block noch fehlt, G2 frischt Energie, Kreisbewegung und Ladung auf. Die **neuen Themen** beginnen mit N1 (Diagnose) – die Lösungen von N1 empfehlen Ihnen passende Stationen – und folgen dem Lernweg bis N13. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N2 (Magnete und Magnetfelder), V2 nach N3 bis N5 (Kraft und Flussdichte), V3 nach N6 bis N8 (geladene Teilchen), V4 nach N9 bis N13 (Induktion). N14 (Check-out) bearbeiten Sie am Ende – vergleichen Sie dann Ihre Punkte in N1 und N14. Die Probeklausur V5 (grundlegendes Niveau) schreiben Sie ganz am Ende unter Klausurbedingungen. Stationen mit der Marke eA (N15 bis N17, am besten nach N11) gehören zum erhöhten Niveau. Alle Richtungsangaben verwenden die Elektronenflussrichtung wie im Skript.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | N1 zeigt, welche Stationen zu Ihnen passen | Zum Schluss N1 mit N14 vergleichen | eA: N15 bis N17, am besten nach N11 | Richtungen immer mit Elektronenfluss | V5 am Ende: Probeklausur (grundlegendes Niveau)",
   "checkliste": [
     {
       "id": "g1",
@@ -189,7 +189,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "WTR und Formeldokument zugelassen, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeiten Sie die Blöcke, bei denen Sie in der Selbsteinschätzung unsicher sind. Lücken schließen Sie danach mit G2. Konstanten: $e = 1{,}602 \\cdot 10^{-19}\\,\\mathrm{C}$, $m_e = 9{,}109 \\cdot 10^{-31}\\,\\mathrm{kg}$.",
+      "hinweis": "Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeiten Sie die Blöcke, bei denen Sie in der Selbsteinschätzung unsicher sind. Lücken schließen Sie danach mit G2. Konstanten: $e = 1{,}602 \\cdot 10^{-19}\\,\\mathrm{C}$, $m_e = 9{,}109 \\cdot 10^{-31}\\,\\mathrm{kg}$.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -295,7 +295,7 @@
         "g3"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "WTR und Formeldokument zugelassen, 13 Minuten. Übt die typischen Lücken aus G1: Energie im elektrischen Feld, Kreisbewegung, Zerlegen von Vektoren und Ladung. Konstanten: $e = 1{,}602 \\cdot 10^{-19}\\,\\mathrm{C}$, $m_e = 9{,}109 \\cdot 10^{-31}\\,\\mathrm{kg}$, $m_p = 1{,}673 \\cdot 10^{-27}\\,\\mathrm{kg}$.",
+      "hinweis": "Übt die typischen Lücken aus G1: Energie im elektrischen Feld, Kreisbewegung, Zerlegen von Vektoren und Ladung. Konstanten: $e = 1{,}602 \\cdot 10^{-19}\\,\\mathrm{C}$, $m_e = 9{,}109 \\cdot 10^{-31}\\,\\mathrm{kg}$, $m_p = 1{,}673 \\cdot 10^{-27}\\,\\mathrm{kg}$.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Auffrischen.pdf",
       "aufgaben": [
@@ -376,7 +376,7 @@
         "c14"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Hilfsmittel, 8 Minuten. Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung.",
+      "hinweis": "Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung.",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Diagnose.pdf",
       "aufgaben": [
@@ -453,7 +453,6 @@
         "g6"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten.",
       "bild": "img/st_N2.svg",
       "pdf": "pdf/N2_Stoffe_und_Feldlinien.pdf",
       "aufgaben": [
@@ -534,7 +533,7 @@
         "g6"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 18 Minuten. Beispielmessung: Eine elektronische Waage ersetzt den Kraftmesser. Rechnen Sie mit $g = 9{,}81\\,\\mathrm{N/kg}$.",
+      "hinweis": "Beispielmessung: Eine elektronische Waage ersetzt den Kraftmesser. Rechnen Sie mit $g = 9{,}81\\,\\mathrm{N/kg}$.",
       "bild": "img/st_N3.svg",
       "pdf": "pdf/N3_Kraft_auf_Leiter.pdf",
       "aufgaben": [
@@ -597,7 +596,7 @@
         "g1"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 18 Minuten. Konstante: $\\mu_0 = 1{,}257 \\cdot 10^{-6}\\,\\frac{\\mathrm{V \\cdot s}}{\\mathrm{A \\cdot m}}$.",
+      "hinweis": "Konstante: $\\mu_0 = 1{,}257 \\cdot 10^{-6}\\,\\frac{\\mathrm{V \\cdot s}}{\\mathrm{A \\cdot m}}$.",
       "bild": "img/st_N4.svg",
       "pdf": "pdf/N4_Spule.pdf",
       "aufgaben": [
@@ -667,7 +666,7 @@
         "g6"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 18 Minuten. Hall-Konstanten werden als Betrag angegeben; das Vorzeichen im Formeldokument zeigt die Art der Ladungsträger.",
+      "hinweis": "Hall-Konstanten werden als Betrag angegeben; das Vorzeichen im Formeldokument zeigt die Art der Ladungsträger.",
       "bild": "img/st_N5.svg",
       "pdf": "pdf/N5_Hall-Effekt.pdf",
       "aufgaben": [
@@ -744,7 +743,7 @@
         "g6"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 18 Minuten. Konstanten: $e = 1{,}602 \\cdot 10^{-19}\\,\\mathrm{C}$, $m_e = 9{,}109 \\cdot 10^{-31}\\,\\mathrm{kg}$, $c = 3{,}00 \\cdot 10^{8}\\,\\frac{\\mathrm{m}}{\\mathrm{s}}$.",
+      "hinweis": "Konstanten: $e = 1{,}602 \\cdot 10^{-19}\\,\\mathrm{C}$, $m_e = 9{,}109 \\cdot 10^{-31}\\,\\mathrm{kg}$, $c = 3{,}00 \\cdot 10^{8}\\,\\frac{\\mathrm{m}}{\\mathrm{s}}$.",
       "bild": "img/st_N6.svg",
       "pdf": "pdf/N6_Lorentzkraft_Kreisbahn.pdf",
       "aufgaben": [
@@ -821,7 +820,7 @@
         "g5"
       ],
       "kategorie": "neu",
-      "hinweis": "Zu zweit, WTR, Formeldokument und Tabellenkalkulation, 20 Minuten. Beispielmessung mit dem Fadenstrahlrohr (im Skript: Thomson-Röhre). Konstante: $e = 1{,}602 \\cdot 10^{-19}\\,\\mathrm{C}$.",
+      "hinweis": "Beispielmessung mit dem Fadenstrahlrohr (im Skript: Thomson-Röhre). Konstante: $e = 1{,}602 \\cdot 10^{-19}\\,\\mathrm{C}$.",
       "bild": "img/st_N7.svg",
       "pdf": "pdf/N7_Fadenstrahlrohr.pdf",
       "aufgaben": [
@@ -893,7 +892,7 @@
         "g5"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 21 Minuten. Konstanten: $e = 1{,}602 \\cdot 10^{-19}\\,\\mathrm{C}$, $m_p = 1{,}673 \\cdot 10^{-27}\\,\\mathrm{kg}$, $1\\,\\mathrm{u} = 1{,}661 \\cdot 10^{-27}\\,\\mathrm{kg}$, $c = 3{,}00 \\cdot 10^{8}\\,\\frac{\\mathrm{m}}{\\mathrm{s}}$.",
+      "hinweis": "Konstanten: $e = 1{,}602 \\cdot 10^{-19}\\,\\mathrm{C}$, $m_p = 1{,}673 \\cdot 10^{-27}\\,\\mathrm{kg}$, $1\\,\\mathrm{u} = 1{,}661 \\cdot 10^{-27}\\,\\mathrm{kg}$, $c = 3{,}00 \\cdot 10^{8}\\,\\frac{\\mathrm{m}}{\\mathrm{s}}$.",
       "bild": "img/st_N8.svg",
       "pdf": "pdf/N8_Massenspektrometer_Beschleuniger.pdf",
       "aufgaben": [
@@ -968,7 +967,7 @@
         "c3"
       ],
       "kategorie": "neu",
-      "hinweis": "Zu zweit, 18 Minuten. Material: Spule mit 600 Windungen, Stabmagnet, Spannungsmessgerät mit Nullpunkt in der Mitte (Millivolt-Bereich), ein geschlossener und ein geschlitzter Aluminiumring an Fäden. Ohne Material: Aufgabe 1 mit der PhET-Simulation „Faradays elektromagnetisches Labor“ (Bildschirm Spule), Aufgabe 2 mit den Beobachtungen im Kasten. Erst vorhersagen, dann beobachten, dann erklären.",
+      "hinweis": "Material: Spule mit 600 Windungen, Stabmagnet, Spannungsmessgerät mit Nullpunkt in der Mitte (Millivolt-Bereich), ein geschlossener und ein geschlitzter Aluminiumring an Fäden. Ohne Material: Aufgabe 1 mit der PhET-Simulation „Faradays elektromagnetisches Labor“ (Bildschirm Spule), Aufgabe 2 mit den Beobachtungen im Kasten. Erst vorhersagen, dann beobachten, dann erklären.",
       "bild": "img/st_N9.svg",
       "pdf": "pdf/N9_VBE_Induktion.pdf",
       "aufgaben": [
@@ -1037,7 +1036,7 @@
         "g1"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 18 Minuten. Konstante: $\\mu_0 = 1{,}257 \\cdot 10^{-6}\\,\\frac{\\mathrm{V \\cdot s}}{\\mathrm{A \\cdot m}}$.",
+      "hinweis": "Konstante: $\\mu_0 = 1{,}257 \\cdot 10^{-6}\\,\\frac{\\mathrm{V \\cdot s}}{\\mathrm{A \\cdot m}}$.",
       "bild": "img/st_N10.svg",
       "pdf": "pdf/N10_Induktionsgesetz.pdf",
       "aufgaben": [
@@ -1109,7 +1108,6 @@
         "g5"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 18 Minuten.",
       "bild": "img/st_N11.svg",
       "pdf": "pdf/N11_Generator_Wirbelstroeme.pdf",
       "aufgaben": [
@@ -1186,7 +1184,7 @@
       ],
       "kategorie": "neu",
       "niveau": "ea",
-      "hinweis": "Station für das erhöhte Niveau (eA). WTR und Formeldokument zugelassen, 16 Minuten. Am besten nach N11. Konstante: $\\mu_0 = 1{,}257 \\cdot 10^{-6}\\,\\frac{\\mathrm{V \\cdot s}}{\\mathrm{A \\cdot m}}$.",
+      "hinweis": "Station für das erhöhte Niveau (eA). Am besten nach N11. Konstante: $\\mu_0 = 1{,}257 \\cdot 10^{-6}\\,\\frac{\\mathrm{V \\cdot s}}{\\mathrm{A \\cdot m}}$.",
       "bild": "img/st_N15.svg",
       "pdf": "pdf/N15_eA_Induktivitaet.pdf",
       "aufgaben": [
@@ -1248,7 +1246,7 @@
       ],
       "kategorie": "neu",
       "niveau": "ea",
-      "hinweis": "Station für das erhöhte Niveau (eA). WTR und Formeldokument zugelassen, 16 Minuten. Am besten nach N15.",
+      "hinweis": "Station für das erhöhte Niveau (eA). Am besten nach N15.",
       "bild": "img/st_N16.svg",
       "pdf": "pdf/N16_eA_Schaltvorgaenge.pdf",
       "aufgaben": [
@@ -1310,7 +1308,7 @@
       ],
       "kategorie": "neu",
       "niveau": "ea",
-      "hinweis": "Station für das erhöhte Niveau (eA). WTR und Formeldokument zugelassen, 16 Minuten. Am besten nach N16.",
+      "hinweis": "Station für das erhöhte Niveau (eA). Am besten nach N16.",
       "bild": "img/st_N17.svg",
       "pdf": "pdf/N17_eA_Schwingkreis.pdf",
       "aufgaben": [
@@ -1375,7 +1373,7 @@
         "c12"
       ],
       "kategorie": "neu",
-      "hinweis": "Zwei Personen, zwei Tablets, WTR. Wer die Nummer hat, rechnet laut vor; das Gegenüber kontrolliert mit der Lösung und gibt bei Bedarf den Tipp. Konstanten: $e = 1{,}602 \\cdot 10^{-19}\\,\\mathrm{C}$, $m_e = 9{,}109 \\cdot 10^{-31}\\,\\mathrm{kg}$, $m_p = 1{,}673 \\cdot 10^{-27}\\,\\mathrm{kg}$, $1\\,\\mathrm{u} = 1{,}661 \\cdot 10^{-27}\\,\\mathrm{kg}$, $\\mu_0 = 1{,}257 \\cdot 10^{-6}\\,\\frac{\\mathrm{V \\cdot s}}{\\mathrm{A \\cdot m}}$.",
+      "hinweis": "Konstanten: $e = 1{,}602 \\cdot 10^{-19}\\,\\mathrm{C}$, $m_e = 9{,}109 \\cdot 10^{-31}\\,\\mathrm{kg}$, $m_p = 1{,}673 \\cdot 10^{-27}\\,\\mathrm{kg}$, $1\\,\\mathrm{u} = 1{,}661 \\cdot 10^{-27}\\,\\mathrm{kg}$, $\\mu_0 = 1{,}257 \\cdot 10^{-6}\\,\\frac{\\mathrm{V \\cdot s}}{\\mathrm{A \\cdot m}}$.",
       "bild": "img/st_N12.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -1477,7 +1475,7 @@
         "c9"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten. Jede Lösung A bis F enthält genau einen typischen Fehler.",
+      "hinweis": "Jede Lösung A bis F enthält genau einen typischen Fehler.",
       "bild": "img/st_N13.svg",
       "pdf": "pdf/N13_Fehler_finden.pdf",
       "aufgaben": [
@@ -1544,7 +1542,7 @@
         "c14"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Hilfsmittel, 8 Minuten. Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung. Vergleichen Sie danach mit Ihren Punkten in N1.",
+      "hinweis": "Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung. Vergleichen Sie danach mit Ihren Punkten in N1.",
       "bild": "img/st_N14.svg",
       "pdf": "pdf/N14_Check-out.pdf",
       "aufgaben": [
@@ -1623,7 +1621,7 @@
         "g6"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten. Vernetzt die Grundlagen mit Phase 1 (Magnete und Magnetfelder) – am besten nach N2.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 (Magnete und Magnetfelder) – am besten nach N2.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Kompass_Segelboot.pdf",
       "aufgaben": [
@@ -1704,7 +1702,7 @@
         "g3"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 2 (Magnete und Magnetfelder, Kraft und Flussdichte) – am besten nach N3 bis N5.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 2 (Magnete und Magnetfelder, Kraft und Flussdichte) – am besten nach N3 bis N5.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Lautsprecher.pdf",
       "aufgaben": [
@@ -1780,7 +1778,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 26 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 3 (Magnete, Kraft und Flussdichte, geladene Teilchen) – am besten nach N6 bis N8.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 3 (Magnete, Kraft und Flussdichte, geladene Teilchen) – am besten nach N6 bis N8.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Ionenimplantation.pdf",
       "aufgaben": [
@@ -1871,7 +1869,7 @@
         "g4"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 27 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 4 (Magnete, Kraft und Flussdichte, geladene Teilchen, Induktion) – am besten nach N9 bis N13.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 4 (Magnete, Kraft und Flussdichte, geladene Teilchen, Induktion) – am besten nach N9 bis N13.",
       "bild": "img/st_V4.svg",
       "pdf": "pdf/V4_Durchflussmesser.pdf",
       "aufgaben": [

@@ -3,7 +3,7 @@
   "titel": "Exponentialfunktionen",
   "fach": "mathe",
   "anrede": "du",
-  "hinweis": "Alle Stationen sind klassenarbeitsrelevant. Bist du bei Prozenten, Potenzen, Gleichungen oder Eigenschaften von Funktionen unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt Prozente, Wachstumsfaktoren und Potenzen auf. Die **neuen Themen** beginnen mit N1 und folgen dem Lernweg bis N6. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N2 (Exponentialfunktionen), V2 nach N3 bis N4 (Logarithmus), V3 nach N5 bis N6 (Anwenden). Taschenrechner ist erlaubt, außer im Tandem N4 und in den Aufgaben, die mit „ohne Taschenrechner“ markiert sind (N2, G1 Aufgabe 2, G2 Aufgabe 3). Ganz zum Schluss kannst du mit V4 (Probearbeit, 60 Minuten) wie in der Klassenarbeit üben – Teil A dort ohne Taschenrechner, Teil B beginnt mit Termen und Gleichungen ohne Sachzusammenhang.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | Taschenrechner erlaubt, außer in N4 und wo „ohne Taschenrechner“ steht | V4 am Ende: Probearbeit wie in der Klassenarbeit, Teil A ohne Taschenrechner",
   "checkliste": [
     {
       "id": "g1",
@@ -117,7 +117,7 @@
         "g5"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit mit Taschenrechner, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 5 gehören zu den Grundlagen g1 bis g5 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken bei Prozenten, Potenzen und Potenzgleichungen schließt du danach mit G2; zu den übrigen Blöcken nennt die Lösung, wo du das Wissen wieder brauchst.",
+      "hinweis": "Die Aufgaben 1 bis 5 gehören zu den Grundlagen g1 bis g5 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken bei Prozenten, Potenzen und Potenzgleichungen schließt du danach mit G2; zu den übrigen Blöcken nennt die Lösung, wo du das Wissen wieder brauchst.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -213,7 +213,7 @@
         "g3"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit, 15 Minuten. Frischt Prozente als Faktoren, Potenzgleichungen und Potenzen mit negativen und rationalen Exponenten auf – passend zu den Blöcken 1 bis 3 des Check-ins G1.",
+      "hinweis": "Frischt Prozente als Faktoren, Potenzgleichungen und Potenzen mit negativen und rationalen Exponenten auf – passend zu den Blöcken 1 bis 3 des Check-ins G1.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Prozente_Faktoren_Potenzen.pdf",
       "aufgaben": [
@@ -279,7 +279,7 @@
         "c1"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, mit Taschenrechner. Prüfe bei Tabellen alle Differenzen und alle Quotienten – nicht nur die ersten beiden.",
+      "hinweis": "Prüfe bei Tabellen alle Differenzen und alle Quotienten – nicht nur die ersten beiden.",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Wachstum_erkennen.pdf",
       "aufgaben": [
@@ -333,7 +333,7 @@
         "c2"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 15 Minuten, ohne Taschenrechner. Achte auf Asymptote $y = c$, Schnittpunkt mit der $y$-Achse $(0 \\mid a + c)$ und darauf, ob der Graph steigt oder fällt.",
+      "hinweis": "Achte auf Asymptote $y = c$, Schnittpunkt mit der $y$-Achse $(0 \\mid a + c)$ und darauf, ob der Graph steigt oder fällt.",
       "bild": "img/st_N2.svg",
       "pdf": "pdf/N2_Allgemeine_Exponentialfunktion.pdf",
       "aufgaben": [
@@ -385,7 +385,7 @@
         "c4"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 15 Minuten, mit Taschenrechner. Erst die Potenz $b^x$ allein auf eine Seite bringen, dann den Logarithmus anwenden.",
+      "hinweis": "Erst die Potenz $b^x$ allein auf eine Seite bringen, dann den Logarithmus anwenden.",
       "bild": "img/st_N3.svg",
       "pdf": "pdf/N3_Exponentialgleichungen.pdf",
       "aufgaben": [
@@ -445,7 +445,6 @@
         "c3"
       ],
       "kategorie": "neu",
-      "hinweis": "Zu zweit mit zwei Tablets, ohne Taschenrechner. Eine Person wählt A, die andere B. A löst die ungeraden, B die geraden Nummern laut; die andere Person sieht die Lösung, gibt bei Bedarf den Tipp und kontrolliert.",
       "bild": "img/st_N4.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -583,7 +582,7 @@
         "c4"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, mit Taschenrechner. Halbwertszeit: $b^x = 0{,}5$; Verdopplungszeit: $b^x = 2$.",
+      "hinweis": "Halbwertszeit: $b^x = 0{,}5$; Verdopplungszeit: $b^x = 2$.",
       "bild": "img/st_N5.svg",
       "pdf": "pdf/N5_Halbwertszeit_Verdopplungszeit.pdf",
       "aufgaben": [
@@ -643,7 +642,7 @@
         "c3"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, mit Taschenrechner. Hier modellierst du: Anfangswert, Faktor und Asymptote aus dem Text bestimmen, rechnen, Ergebnis beurteilen.",
+      "hinweis": "Hier modellierst du: Anfangswert, Faktor und Asymptote aus dem Text bestimmen, rechnen, Ergebnis beurteilen.",
       "bild": "img/st_N6.svg",
       "pdf": "pdf/N6_Modellieren.pdf",
       "aufgaben": [
@@ -716,7 +715,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 20 Minuten, mit Taschenrechner. Vernetzt die Grundlagen mit Phase 1 (Wachstum, Graph und Parameter) – am besten nach N2.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 (Wachstum, Graph und Parameter) – am besten nach N2.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Badesee.pdf",
       "aufgaben": [
@@ -774,7 +773,7 @@
         "g4"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 20 Minuten, mit Taschenrechner. Vernetzt die Grundlagen mit Phase 1 bis 2 (Exponentialfunktionen, Logarithmus) – am besten nach N3 bis N4.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 2 (Exponentialfunktionen, Logarithmus) – am besten nach N3 bis N4.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Luftdruck.pdf",
       "aufgaben": [
@@ -834,7 +833,7 @@
         "g3"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 20 Minuten, mit Taschenrechner. Vernetzt die Grundlagen mit Phase 1 bis 3 (Exponentialfunktionen, Logarithmus, Anwenden) – am besten nach N5 bis N6.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 3 (Exponentialfunktionen, Logarithmus, Anwenden) – am besten nach N5 bis N6.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Gletscher.pdf",
       "aufgaben": [

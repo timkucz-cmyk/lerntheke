@@ -3,7 +3,7 @@
   "titel": "Elektrizität",
   "fach": "physik",
   "anrede": "du",
-  "hinweis": "Alle Stationen sind für die Klassenarbeit relevant. Bist du beim Vorwissen aus früheren Klassen unsicher (Stromkreis, Schaltpläne, Reihen- und Parallelschaltung, UND- und ODER-Schaltung, Sicherung, Einheiten mit Vorsätzen), beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt ihn auf. Die **neuen Themen** beginnen mit N1 (Diagnose) – die Lösungen von N1 empfehlen dir passende Stationen – und folgen dem Lernweg bis N8. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N2 (Ladung, Strom und Spannung), V2 nach N3 bis N4 (Widerstand und Kennlinien), V3 nach N5 bis N8 (Schaltungen berechnen) – V3 ist die Probearbeit (60 Minuten, auch für zu Hause). N9 (Check-out) bearbeitest du am Ende – vergleiche dann deine Punkte in N1 und N9.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | N1 zeigt, welche Stationen zu dir passen | Zum Schluss N1 mit N9 vergleichen | V3 am Ende: Probearbeit, auch für zu Hause",
   "checkliste": [
     {
       "id": "g1",
@@ -128,7 +128,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Taschenrechner, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2.",
+      "hinweis": "Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -235,7 +235,7 @@
         "g1"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Taschenrechner, 15 Minuten. Übt typische Lücken aus G1: Schaltplan einer Wechselschaltung, Reihe oder parallel, Wirkungen des Stroms, Vorsätze umrechnen, Kurzschluss und Sicherung.",
+      "hinweis": "Übt typische Lücken aus G1: Schaltplan einer Wechselschaltung, Reihe oder parallel, Wirkungen des Stroms, Vorsätze umrechnen, Kurzschluss und Sicherung.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Auffrischen_Grundlagen.pdf",
       "aufgaben": [
@@ -294,7 +294,7 @@
         "c7"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Hilfsmittel, 8 Minuten. Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notiere zu jeder Antwort, ob du sicher oder unsicher bist. Achte besonders auf Aufgaben, die du falsch und zugleich „sicher“ gelöst hast: Dahinter steckt meist eine Fehlvorstellung.",
+      "hinweis": "Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notiere zu jeder Antwort, ob du sicher oder unsicher bist. Achte besonders auf Aufgaben, die du falsch und zugleich „sicher“ gelöst hast: Dahinter steckt meist eine Fehlvorstellung.",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Diagnose.pdf",
       "aufgaben": [
@@ -728,7 +728,6 @@
         "c3"
       ],
       "kategorie": "neu",
-      "hinweis": "Zwei Personen, zwei Tablets, Taschenrechner. Wer die Nummer hat, rechnet laut vor; das Gegenüber kontrolliert mit der Lösung und gibt bei Bedarf den Tipp.",
       "bild": "img/st_N7.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -894,7 +893,7 @@
         "c7"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Hilfsmittel, 8 Minuten. Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notiere zu jeder Antwort, ob du sicher oder unsicher bist. Achte besonders auf Aufgaben, die du falsch und zugleich „sicher“ gelöst hast: Dahinter steckt meist eine Fehlvorstellung. Vergleiche danach mit deinem Ergebnis in N1.",
+      "hinweis": "Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notiere zu jeder Antwort, ob du sicher oder unsicher bist. Achte besonders auf Aufgaben, die du falsch und zugleich „sicher“ gelöst hast: Dahinter steckt meist eine Fehlvorstellung. Vergleiche danach mit deinem Ergebnis in N1.",
       "bild": "img/st_N9.svg",
       "pdf": "pdf/N9_Check-out.pdf",
       "aufgaben": [
@@ -972,7 +971,7 @@
         "g6"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Taschenrechner, 25 Minuten. Elementarladung $e = 1{,}6 \\cdot 10^{-19}\\,\\mathrm{C}$. Vernetzt die Grundlagen mit Phase 1 (Ladung, Strom und Spannung) – am besten nach N2.",
+      "hinweis": "Elementarladung $e = 1{,}6 \\cdot 10^{-19}\\,\\mathrm{C}$. Vernetzt die Grundlagen mit Phase 1 (Ladung, Strom und Spannung) – am besten nach N2.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Weidezaun.pdf",
       "aufgaben": [
@@ -1037,7 +1036,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Taschenrechner, 25 Minuten. Elementarladung $e = 1{,}6 \\cdot 10^{-19}\\,\\mathrm{C}$. Vernetzt die Grundlagen mit Phase 1 bis 2 (Ladung, Strom und Spannung; Widerstand und Kennlinien) – am besten nach N3 bis N4.",
+      "hinweis": "Elementarladung $e = 1{,}6 \\cdot 10^{-19}\\,\\mathrm{C}$. Vernetzt die Grundlagen mit Phase 1 bis 2 (Ladung, Strom und Spannung; Widerstand und Kennlinien) – am besten nach N3 bis N4.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Styroporschneider.pdf",
       "aufgaben": [

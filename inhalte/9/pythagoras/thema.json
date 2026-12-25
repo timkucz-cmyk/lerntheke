@@ -3,7 +3,7 @@
   "titel": "Der Satz des Pythagoras",
   "fach": "mathe",
   "anrede": "du",
-  "hinweis": "Alle Stationen sind wichtig für die Klassenarbeit. Bist du bei Flächeninhalten, Wurzeln, Umformen oder Wenn-dann-Sätzen unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt genau diese Lücken auf. Die **neuen Themen** beginnen mit N1 und folgen dem Lernweg bis N11. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N1 bis N4, V2 nach N5 bis N9, V3 nach N10 bis N11. Den Taschenrechner benutzt du nur in N4, N7, N8 und V1 bis V3. Geodreieck bereitlegen; dein Regelheft darfst du benutzen. Ganz zum Schluss kannst du mit V4 (Probearbeit, 60 Minuten) wie in der Klassenarbeit üben – dort ohne Regelheft.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | Taschenrechner nur in N4, N7, N8 und V1 bis V3 | V4 am Ende: Probearbeit wie in der Klassenarbeit, dort ohne Regelheft",
   "checkliste": [
     {
       "id": "g1",
@@ -138,7 +138,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2.",
+      "hinweis": "Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -251,7 +251,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 20 Minuten. Aufgabe k übt die Lücken aus Block k von G1 – wähle die Aufgaben, die zu deinen Lücken passen.",
+      "hinweis": "Aufgabe k übt die Lücken aus Block k von G1 – wähle die Aufgaben, die zu deinen Lücken passen.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Auffrischen.pdf",
       "aufgaben": [
@@ -339,7 +339,7 @@
         "c2"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 15 Minuten. Suche zuerst immer den rechten Winkel.",
+      "hinweis": "Suche zuerst immer den rechten Winkel.",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Katheten_Hypotenuse.pdf",
       "aufgaben": [
@@ -401,7 +401,7 @@
         "g5"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 20 Minuten. Erst die Hypotenuse finden, dann rechnen.",
+      "hinweis": "Erst die Hypotenuse finden, dann rechnen.",
       "bild": "img/st_N2.svg",
       "pdf": "pdf/N2_Seiten_berechnen.pdf",
       "aufgaben": [
@@ -490,7 +490,7 @@
         "c2"
       ],
       "kategorie": "neu",
-      "hinweis": "Zu zweit mit zwei Tablets, ohne Taschenrechner. Eine Person wählt A, die andere B. A löst die ungeraden, B die geraden Nummern laut und sagt dabei, welche Seite die Hypotenuse ist. Die andere Person sieht die Lösung, gibt bei Bedarf den Tipp und kontrolliert. Nach jeder Nummer wird gewechselt.",
+      "hinweis": "Sagt beim Lösen dazu, welche Seite die Hypotenuse ist.",
       "bild": "img/st_N3.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -588,7 +588,7 @@
         "c3"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, Taschenrechner erlaubt, 25 Minuten. Zu jeder Aufgabe zuerst eine Skizze.",
+      "hinweis": "Zu jeder Aufgabe zuerst eine Skizze.",
       "bild": "img/st_N4.svg",
       "pdf": "pdf/N4_Sachaufgaben.pdf",
       "aufgaben": [
@@ -683,7 +683,7 @@
         "c3"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 20 Minuten. Suche in jeder Figur ein rechtwinkliges Hilfsdreieck.",
+      "hinweis": "Suche in jeder Figur ein rechtwinkliges Hilfsdreieck.",
       "bild": "img/st_N5.svg",
       "pdf": "pdf/N5_Hilfsdreiecke.pdf",
       "aufgaben": [
@@ -760,7 +760,7 @@
         "g6"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 20 Minuten. Ergebnisse als vereinfachte Wurzel.",
+      "hinweis": "Ergebnisse als vereinfachte Wurzel.",
       "bild": "img/st_N6.svg",
       "pdf": "pdf/N6_Besondere_Figuren.pdf",
       "aufgaben": [
@@ -828,7 +828,7 @@
         "g1"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, Taschenrechner erlaubt, 20 Minuten. Für den Flächeninhalt fehlt meist eine Höhe – die liefert ein Hilfsdreieck.",
+      "hinweis": "Für den Flächeninhalt fehlt meist eine Höhe – die liefert ein Hilfsdreieck.",
       "bild": "img/st_N7.svg",
       "pdf": "pdf/N7_Flaecheninhalte.pdf",
       "aufgaben": [
@@ -909,7 +909,7 @@
         "c5"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, Taschenrechner erlaubt, 20 Minuten. Im Raum brauchst du oft zwei Hilfsdreiecke nacheinander.",
+      "hinweis": "Im Raum brauchst du oft zwei Hilfsdreiecke nacheinander.",
       "bild": "img/st_N8.svg",
       "pdf": "pdf/N8_Strecken_in_Koerpern.pdf",
       "aufgaben": [
@@ -986,7 +986,7 @@
         "c7"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 20 Minuten. In jeder Lösung steckt ein typischer Fehler.",
+      "hinweis": "In jeder Lösung steckt ein typischer Fehler.",
       "bild": "img/st_N9.svg",
       "pdf": "pdf/N9_Fehler_finden.pdf",
       "aufgaben": [
@@ -1041,7 +1041,7 @@
         "g2"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 20 Minuten. Rechne mit den Buchstaben a, b und c, nicht mit Zahlen.",
+      "hinweis": "Rechne mit den Buchstaben a, b und c, nicht mit Zahlen.",
       "bild": "img/st_N10.svg",
       "pdf": "pdf/N10_Beweis.pdf",
       "aufgaben": [
@@ -1110,7 +1110,7 @@
         "g2"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 20 Minuten. Mit der Umkehrung prüfst du rechte Winkel, ohne zu messen.",
+      "hinweis": "Mit der Umkehrung prüfst du rechte Winkel, ohne zu messen.",
       "bild": "img/st_N11.svg",
       "pdf": "pdf/N11_Umkehrung.pdf",
       "aufgaben": [
@@ -1189,7 +1189,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, Taschenrechner erlaubt, 20 Minuten. Vernetzt die Grundlagen mit Phase 1 (Der Satz des Pythagoras) – am besten nach N1 bis N4.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 (Der Satz des Pythagoras) – am besten nach N1 bis N4.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Bildschirmdiagonalen.pdf",
       "aufgaben": [
@@ -1255,7 +1255,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, Taschenrechner erlaubt, 20 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 2 (Der Satz des Pythagoras, Pythagoras in Figuren und Körpern) – am besten nach N5 bis N9.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 2 (Der Satz des Pythagoras, Pythagoras in Figuren und Körpern) – am besten nach N5 bis N9.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Hauszelt.pdf",
       "aufgaben": [
@@ -1338,7 +1338,7 @@
         "g6"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, Taschenrechner erlaubt, 25 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 3 (Der Satz des Pythagoras, Pythagoras in Figuren und Körpern, Beweis und Umkehrung) – am besten nach N10 bis N11.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 3 (Der Satz des Pythagoras, Pythagoras in Figuren und Körpern, Beweis und Umkehrung) – am besten nach N10 bis N11.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Streetball.pdf",
       "aufgaben": [

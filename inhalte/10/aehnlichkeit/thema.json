@@ -3,7 +3,7 @@
   "titel": "Ähnlichkeit",
   "fach": "mathe",
   "anrede": "du",
-  "hinweis": "Alle Stationen sind testrelevant. Bist du bei Winkeln, Kongruenz, Gleichungen mit Brüchen, Flächeninhalten oder dem Satz des Pythagoras unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt Kongruenz und Verhältnisgleichungen auf. Die **neuen Themen** beginnen mit N1 und folgen dem Lernweg bis N8. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N2 (zentrische Streckung), V2 nach N3 (Ähnlichkeit), V3 nach N4 bis N8 (Strahlensätze). Taschenrechner und Geodreieck sind erlaubt, außer im Tandem N5 (ohne Taschenrechner). Dein Regelheft darfst du benutzen. Ganz zum Schluss prüft V4 (Probearbeit, 60 Minuten) alles wie im Test.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | Taschenrechner erlaubt, außer im Tandem N5 | V4 am Ende: Probearbeit wie im Test",
   "checkliste": [
     {
       "id": "g1",
@@ -122,7 +122,7 @@
         "g5"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit mit Taschenrechner und Geodreieck, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 5 gehören zu den Grundlagen g1 bis g5 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken bei Kongruenz und Gleichungen mit Brüchen schließt du danach mit G2; zu den übrigen Blöcken nennt die Lösung, wo du das Wissen wieder brauchst.",
+      "hinweis": "Die Aufgaben 1 bis 5 gehören zu den Grundlagen g1 bis g5 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken bei Kongruenz und Gleichungen mit Brüchen schließt du danach mit G2; zu den übrigen Blöcken nennt die Lösung, wo du das Wissen wieder brauchst.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -211,7 +211,7 @@
         "c1"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit, 15 Minuten. Frischt Kongruenz und Gleichungen mit Brüchen auf – passend zu den Blöcken 2 und 3 des Check-ins G1.",
+      "hinweis": "Frischt Kongruenz und Gleichungen mit Brüchen auf – passend zu den Blöcken 2 und 3 des Check-ins G1.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Kongruenz_Verhaeltnisgleichungen.pdf",
       "aufgaben": [
@@ -250,7 +250,7 @@
         "c3"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 15 Minuten, mit Taschenrechner und Geodreieck. Die k-fache Länge wird immer von S aus abgetragen: $\\overline{SP'} = k \\cdot \\overline{SP}$. Negativer Streckfaktor und Flächeninhalte: N2.",
+      "hinweis": "Die k-fache Länge wird immer von S aus abgetragen: $\\overline{SP'} = k \\cdot \\overline{SP}$. Negativer Streckfaktor und Flächeninhalte: N2.",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Zentrische_Streckung.pdf",
       "aufgaben": [
@@ -293,7 +293,7 @@
         "c4"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, mit Geodreieck. Negativer Streckfaktor und wie sich Flächeninhalte beim Strecken ändern.",
+      "hinweis": "Negativer Streckfaktor und wie sich Flächeninhalte beim Strecken ändern.",
       "bild": "img/st_N2.svg",
       "pdf": "pdf/N2_Negativer_Streckfaktor_Flaechen.pdf",
       "aufgaben": [
@@ -349,7 +349,7 @@
         "c1"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 15 Minuten. Ordne bei ähnlichen Dreiecken zuerst die Ecken über die Winkel zu.",
+      "hinweis": "Ordne bei ähnlichen Dreiecken zuerst die Ecken über die Winkel zu.",
       "bild": "img/st_N3.svg",
       "pdf": "pdf/N3_Aehnliche_Figuren.pdf",
       "aufgaben": [
@@ -395,7 +395,7 @@
         "c7"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, mit Taschenrechner. Überlege: Beginnen die Abschnitte bei S, oder liegt die gesuchte Länge auf einer Parallelen?",
+      "hinweis": "Überlege: Beginnen die Abschnitte bei S, oder liegt die gesuchte Länge auf einer Parallelen?",
       "bild": "img/st_N4.svg",
       "pdf": "pdf/N4_Strahlensaetze.pdf",
       "aufgaben": [
@@ -443,7 +443,7 @@
         "c5"
       ],
       "kategorie": "neu",
-      "hinweis": "Zu zweit mit zwei Tablets, ohne Taschenrechner. Eine Person wählt A, die andere B. A löst die ungeraden, B die geraden Nummern laut. Die andere Person sieht die Lösung, gibt bei Bedarf den Tipp und kontrolliert. Strahlensatzfiguren: Die V-Figur hat zwei Strahlen von S aus, bei der X-Figur liegt S zwischen den Parallelen.",
+      "hinweis": "Strahlensatzfiguren: Die V-Figur hat zwei Strahlen von S aus, bei der X-Figur liegt S zwischen den Parallelen.",
       "bild": "img/st_N5.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -543,7 +543,7 @@
         "c4"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten. In jeder Lösung steckt ein typischer Fehler.",
+      "hinweis": "In jeder Lösung steckt ein typischer Fehler.",
       "bild": "img/st_N6.svg",
       "pdf": "pdf/N6_Fehler_finden.pdf",
       "aufgaben": [
@@ -596,7 +596,7 @@
         "c6"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 25 Minuten, mit Taschenrechner. Hier modellierst du: Skizze machen, Strahlensatzfigur finden, rechnen, Ergebnis beurteilen.",
+      "hinweis": "Hier modellierst du: Skizze machen, Strahlensatzfigur finden, rechnen, Ergebnis beurteilen.",
       "bild": "img/st_N7.svg",
       "pdf": "pdf/N7_Modellieren.pdf",
       "aufgaben": [
@@ -650,7 +650,7 @@
         "c5"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten. Begründungen mit Ähnlichkeitssätzen und Strahlensätzen.",
+      "hinweis": "Begründungen mit Ähnlichkeitssätzen und Strahlensätzen.",
       "bild": "img/st_N8.svg",
       "pdf": "pdf/N8_Begruenden_Beweisen.pdf",
       "aufgaben": [
@@ -699,7 +699,7 @@
         "g4"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 20 Minuten, mit Taschenrechner und Geodreieck. Vernetzt die Grundlagen mit Phase 1 (zentrische Streckung, Flächeninhalte) – am besten nach N2.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 (zentrische Streckung, Flächeninhalte) – am besten nach N2.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Schulgarten.pdf",
       "aufgaben": [
@@ -762,7 +762,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 22 Minuten, mit Taschenrechner. Ein quadratisches Blatt zum Nachfalten hilft. Vernetzt die Grundlagen mit Phase 1 bis 2 (zentrische Streckung, Ähnlichkeit) – am besten nach N3.",
+      "hinweis": "Ein quadratisches Blatt zum Nachfalten hilft. Vernetzt die Grundlagen mit Phase 1 bis 2 (zentrische Streckung, Ähnlichkeit) – am besten nach N3.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Origami.pdf",
       "aufgaben": [
@@ -829,7 +829,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 20 Minuten, mit Taschenrechner. Vernetzt die Grundlagen mit Phase 1 bis 3 (zentrische Streckung, Ähnlichkeit, Strahlensätze) – am besten nach N4 bis N8.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 3 (zentrische Streckung, Ähnlichkeit, Strahlensätze) – am besten nach N4 bis N8.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Minigolf.pdf",
       "aufgaben": [

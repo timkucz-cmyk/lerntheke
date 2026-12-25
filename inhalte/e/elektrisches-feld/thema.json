@@ -3,7 +3,7 @@
   "titel": "Elektrisches Feld",
   "fach": "physik",
   "anrede": "sie",
-  "hinweis": "Alle Stationen sind klausurrelevant. Sind Sie beim Vorwissen aus Mechanik, Gravitationsfeld und Klasse 10 unsicher, beginnen Sie mit den **Grundlagen**: G1 (Check-in) zeigt Ihnen, welcher Block noch fehlt, G2 frischt Kräfte, Energie, Stromkreis und Felder auf, G3 übt Gravitationsgesetz und Satellitenbahnen. Die **neuen Themen** beginnen mit N1 (Diagnose) – die Lösungen von N1 empfehlen Ihnen passende Stationen – und folgen dem Lernweg bis N13. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N2 bis N3 (Ladung und Coulomb-Kraft), V2 nach N4 bis N5 (Feld und Feldlinien), V3 nach N6 bis N8 (Feldstärke und Energie), V5 nach N6 bis N8 (Vergleich mit dem Gravitationsfeld), V4 nach N9 bis N13 (Kondensator). N14 (Check-out) bearbeiten Sie am Ende – vergleichen Sie dann Ihre Punkte in N1 und N14. Auch das Gravitationsfeld ist klausurrelevant: als Einstieg in den Feldbegriff (G1, G3) und im Vergleich mit dem elektrischen Feld (N2, V2, V5). Die Probeklausur V6 schreiben Sie ganz zum Schluss unter Klausurbedingungen.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | N1 zeigt, welche Stationen zu Ihnen passen | Zum Schluss N1 mit N14 vergleichen | Auch das Gravitationsfeld ist klausurrelevant: G1, G3, N2, V2, V5 | V6 am Ende: Probeklausur",
   "checkliste": [
     {
       "id": "g1",
@@ -177,7 +177,7 @@
         "g7"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "WTR und Formeldokument zugelassen, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 7 gehören zu den Grundlagen g1 bis g7 der Selbsteinschätzung. Bearbeiten Sie die Blöcke, bei denen Sie in der Selbsteinschätzung unsicher sind. Lücken schließen Sie danach mit G2 und G3. Rechnen Sie mit $g = 9{,}81\\,\\mathrm{N/kg}$.",
+      "hinweis": "Die Aufgaben 1 bis 7 gehören zu den Grundlagen g1 bis g7 der Selbsteinschätzung. Bearbeiten Sie die Blöcke, bei denen Sie in der Selbsteinschätzung unsicher sind. Lücken schließen Sie danach mit G2 und G3. Rechnen Sie mit $g = 9{,}81\\,\\mathrm{N/kg}$.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -306,7 +306,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "WTR und Formeldokument zugelassen, 15 Minuten. Übt die typischen Lücken aus G1: Kräfte vektoriell, Gleichgewicht, Energie, Reihenschaltung und Feldmodell. Rechnen Sie mit $g = 9{,}81\\,\\mathrm{N/kg}$.",
+      "hinweis": "Übt die typischen Lücken aus G1: Kräfte vektoriell, Gleichgewicht, Energie, Reihenschaltung und Feldmodell. Rechnen Sie mit $g = 9{,}81\\,\\mathrm{N/kg}$.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Auffrischen.pdf",
       "aufgaben": [
@@ -383,7 +383,7 @@
         "g1"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten. Übt die Blöcke 6 und 7 aus G1: Gravitationsgesetz, Feldstärke und Kreisbahnen im Gravitationsfeld. Im Formeldokument heißt die Gravitationskonstante $G$ (hier $\\gamma$) und die Gravitationsfeldstärke $g$ (hier $G^*$).",
+      "hinweis": "Übt die Blöcke 6 und 7 aus G1: Gravitationsgesetz, Feldstärke und Kreisbahnen im Gravitationsfeld. Im Formeldokument heißt die Gravitationskonstante $G$ (hier $\\gamma$) und die Gravitationsfeldstärke $g$ (hier $G^*$).",
       "bild": "img/st_G3.svg",
       "pdf": "pdf/G3_Gravitationsgesetz_Satellitenbahnen.pdf",
       "aufgaben": [
@@ -470,7 +470,7 @@
         "c14"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Hilfsmittel, 8 Minuten. Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung.",
+      "hinweis": "Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung.",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Diagnose.pdf",
       "aufgaben": [
@@ -623,7 +623,7 @@
         "g1"
       ],
       "kategorie": "neu",
-      "hinweis": "Zu zweit, WTR, Formeldokument und Excel, 20 Minuten. Beispielmessung (Aufbau wie Experiment Nr. 50 der digitalen Messwerterfassung).",
+      "hinweis": "Beispielmessung (Aufbau wie Experiment Nr. 50 der digitalen Messwerterfassung).",
       "bild": "img/st_N3.svg",
       "pdf": "pdf/N3_Messreihe_Coulomb.pdf",
       "aufgaben": [
@@ -771,7 +771,7 @@
         "c4"
       ],
       "kategorie": "neu",
-      "hinweis": "Zu zweit, 20 Minuten. Material: Kunststoffrohr oder -lineal, Wolltuch, leere Getränkedose, Papierschnipsel, Elektroskop (oder Alufolienstreifen an einem Trinkhalm), Metallsieb. Ist das Material nicht da, sehen Sie sich die Versuche als Demonstration am Pult an. Erst vorhersagen, dann beobachten, dann erklären.",
+      "hinweis": "Material: Kunststoffrohr oder -lineal, Wolltuch, leere Getränkedose, Papierschnipsel, Elektroskop (oder Alufolienstreifen an einem Trinkhalm), Metallsieb. Ist das Material nicht da, sehen Sie sich die Versuche als Demonstration am Pult an. Erst vorhersagen, dann beobachten, dann erklären.",
       "bild": "img/st_N5.svg",
       "pdf": "pdf/N5_VBE_Influenz_Polarisation.pdf",
       "aufgaben": [
@@ -1213,7 +1213,7 @@
         "g2"
       ],
       "kategorie": "neu",
-      "hinweis": "Zu zweit, WTR, Formeldokument und Excel, 20 Minuten. Beispielmessung (Aufbau wie Experiment Nr. 46/47); eine eigene Messung mit Strom- und Spannungssonde ist möglich.",
+      "hinweis": "Beispielmessung (Aufbau wie Experiment Nr. 46/47); eine eigene Messung mit Strom- und Spannungssonde ist möglich.",
       "bild": "img/st_N11.svg",
       "pdf": "pdf/N11_Messreihe_Laden_Entladen.pdf",
       "aufgaben": [
@@ -1292,7 +1292,7 @@
         "c14"
       ],
       "kategorie": "neu",
-      "hinweis": "Zwei Personen, zwei Tablets, WTR. Wer die Nummer hat, rechnet laut vor; das Gegenüber kontrolliert mit der Lösung und gibt bei Bedarf den Tipp. Konstanten: $e = 1{,}602 \\cdot 10^{-19}\\,\\mathrm{C}$, $\\varepsilon_0 = 8{,}854 \\cdot 10^{-12}\\,\\frac{\\mathrm{A \\cdot s}}{\\mathrm{V \\cdot m}}$, $m_e = 9{,}109 \\cdot 10^{-31}\\,\\mathrm{kg}$.",
+      "hinweis": "Konstanten: $e = 1{,}602 \\cdot 10^{-19}\\,\\mathrm{C}$, $\\varepsilon_0 = 8{,}854 \\cdot 10^{-12}\\,\\frac{\\mathrm{A \\cdot s}}{\\mathrm{V \\cdot m}}$, $m_e = 9{,}109 \\cdot 10^{-31}\\,\\mathrm{kg}$.",
       "bild": "img/st_N12.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -1468,7 +1468,7 @@
         "c12"
       ],
       "kategorie": "neu",
-      "hinweis": "Am Ende der Lerntheke. Ohne Hilfsmittel, 8 Minuten. Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung. Vergleichen Sie Ihre Punkte mit N1.",
+      "hinweis": "Am Ende der Lerntheke. Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung. Vergleichen Sie Ihre Punkte mit N1.",
       "bild": "img/st_N14.svg",
       "pdf": "pdf/N14_Check-out.pdf",
       "aufgaben": [
@@ -1546,7 +1546,7 @@
         "g4"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten. Vernetzt die Grundlagen mit Phase 1 (Ladung und Coulomb-Kraft) – am besten nach N2 bis N3.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 (Ladung und Coulomb-Kraft) – am besten nach N2 bis N3.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_ESD-Schutz.pdf",
       "aufgaben": [
@@ -1632,7 +1632,7 @@
         "g6"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 2 (Ladung und Coulomb-Kraft, Feld und Feldlinien) – am besten nach N4 bis N5.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 2 (Ladung und Coulomb-Kraft, Feld und Feldlinien) – am besten nach N4 bis N5.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Freileitung.pdf",
       "aufgaben": [
@@ -1729,7 +1729,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 30 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 3 (Ladung und Coulomb-Kraft, Feld und Feldlinien, Feldstärke und Energie) – am besten nach N6 bis N8.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 3 (Ladung und Coulomb-Kraft, Feld und Feldlinien, Feldstärke und Energie) – am besten nach N6 bis N8.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Tintenstrahldrucker.pdf",
       "aufgaben": [
@@ -1824,7 +1824,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 30 Minuten. Vergleicht das elektrische Feld mit dem Gravitationsfeld. Vernetzt die Grundlagen mit Phase 1 bis 3 (Ladung und Coulomb-Kraft, Feld und Feldlinien, Feldstärke und Energie) – am besten nach N6 bis N8.",
+      "hinweis": "Vergleicht das elektrische Feld mit dem Gravitationsfeld. Vernetzt die Grundlagen mit Phase 1 bis 3 (Ladung und Coulomb-Kraft, Feld und Feldlinien, Feldstärke und Energie) – am besten nach N6 bis N8.",
       "bild": "img/st_V5.svg",
       "pdf": "pdf/V5_Oszilloskoproehre.pdf",
       "aufgaben": [
@@ -1899,7 +1899,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 30 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 4 (Ladung und Coulomb-Kraft, Feld und Feldlinien, Feldstärke und Energie, Kondensator) – am besten nach N9 bis N13.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 4 (Ladung und Coulomb-Kraft, Feld und Feldlinien, Feldstärke und Energie, Kondensator) – am besten nach N9 bis N13.",
       "bild": "img/st_V4.svg",
       "pdf": "pdf/V4_Defibrillator.pdf",
       "aufgaben": [

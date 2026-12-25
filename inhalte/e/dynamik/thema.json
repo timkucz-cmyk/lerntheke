@@ -3,7 +3,7 @@
   "titel": "Dynamik",
   "fach": "physik",
   "anrede": "sie",
-  "hinweis": "Alle Stationen sind klausurrelevant. Sind Sie bei Kräften aus der Mittelstufe unsicher, beginnen Sie mit den **Grundlagen**: G1 (Check-in) zeigt Ihnen, welcher Block noch fehlt, G2 frischt Kräfte auf. Die **neuen Themen** beginnen mit N1 (Diagnose) – die Lösungen von N1 empfehlen Ihnen passende Stationen – und folgen dem Lernweg bis N11. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N2 (Newton’sche Axiome), V2 nach N3 (Kräfte zerlegen, Reibung), V3 nach N4 bis N10 (Impuls und Stöße), V4 nach N11 (reale Bewegungen). N12 (Check-out) bearbeiten Sie am Ende – vergleichen Sie dann Ihre Punkte in N1 und N12. Ganz zum Schluss können Sie mit V5 (Probeklausur, 90 Minuten) unter Klausurbedingungen üben.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | N1 zeigt, welche Stationen zu Ihnen passen | Zum Schluss N1 mit N12 vergleichen | V5 am Ende: Probeklausur",
   "checkliste": [
     {
       "id": "g1",
@@ -161,7 +161,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "WTR und Formeldokument zugelassen, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeiten Sie die Blöcke, bei denen Sie in der Selbsteinschätzung unsicher sind. Lücken schließen Sie danach mit G2. Rechnen Sie mit $g = 9{,}81\\,\\mathrm{N/kg}$.",
+      "hinweis": "Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeiten Sie die Blöcke, bei denen Sie in der Selbsteinschätzung unsicher sind. Lücken schließen Sie danach mit G2. Rechnen Sie mit $g = 9{,}81\\,\\mathrm{N/kg}$.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -288,7 +288,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "WTR und Formeldokument zugelassen, 15 Minuten. Übt typische Lücken aus G1: Masse und Gewichtskraft, Hooke’sches Gesetz, Einheiten, Kräfte entlang einer Wirkungslinie. Rechnen Sie mit $g = 9{,}81\\,\\mathrm{N/kg}$.",
+      "hinweis": "Übt typische Lücken aus G1: Masse und Gewichtskraft, Hooke’sches Gesetz, Einheiten, Kräfte entlang einer Wirkungslinie. Rechnen Sie mit $g = 9{,}81\\,\\mathrm{N/kg}$.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Auffrischen_Kraefte.pdf",
       "aufgaben": [
@@ -362,7 +362,7 @@
         "c10"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Hilfsmittel, 8 Minuten. Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen; als Begründung genügen Stichworte. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung.",
+      "hinweis": "Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen; als Begründung genügen Stichworte. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung.",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Diagnose.pdf",
       "aufgaben": [
@@ -877,7 +877,7 @@
         "c5"
       ],
       "kategorie": "neu",
-      "hinweis": "Zwei Personen, zwei Tablets, WTR. Wer die Nummer hat, rechnet laut vor; das Gegenüber kontrolliert mit der Lösung und gibt bei Bedarf den Tipp. Rechnen Sie mit $g = 9{,}81\\,\\mathrm{m/s^2}$.",
+      "hinweis": "Rechnen Sie mit $g = 9{,}81\\,\\mathrm{m/s^2}$.",
       "bild": "img/st_N9.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -1118,7 +1118,7 @@
         "c5"
       ],
       "kategorie": "neu",
-      "hinweis": "Am Ende der Lerntheke bearbeiten. Jede Aufgabe gehört zur gleichnummerigen Aufgabe aus N1 – vergleichen Sie in der Auswertung Ihre Punkte in N1 und N12. Ohne Hilfsmittel, 8 Minuten. Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen; als Begründung genügen Stichworte. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung.",
+      "hinweis": "Am Ende der Lerntheke bearbeiten. Jede Aufgabe gehört zur gleichnummerigen Aufgabe aus N1 – vergleichen Sie in der Auswertung Ihre Punkte in N1 und N12. Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen; als Begründung genügen Stichworte. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung.",
       "bild": "img/st_N12.svg",
       "pdf": "pdf/N12_Check-out.pdf",
       "aufgaben": [
@@ -1197,7 +1197,7 @@
         "g6"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten. Vernetzt die Grundlagen mit Phase 1 (Trägheits-, Aktions- und Wechselwirkungsprinzip) – am besten nach N2.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 (Trägheits-, Aktions- und Wechselwirkungsprinzip) – am besten nach N2.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Lieferdrohne.pdf",
       "aufgaben": [
@@ -1264,7 +1264,7 @@
         "g6"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 25 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 2 (Newton’sche Axiome, Kräfte zerlegen, Reibung, Messdaten auswerten) – am besten nach N3.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 2 (Newton’sche Axiome, Kräfte zerlegen, Reibung, Messdaten auswerten) – am besten nach N3.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Schnee_auf_dem_Solardach.pdf",
       "aufgaben": [
@@ -1354,7 +1354,7 @@
         "g6"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 30 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 3 (Newton’sche Axiome, Reibung, Impuls, Rückstoß, Stoßarten) – am besten nach N4 bis N10.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 3 (Newton’sche Axiome, Reibung, Impuls, Rückstoß, Stoßarten) – am besten nach N4 bis N10.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_CO2-Dragster.pdf",
       "aufgaben": [
@@ -1450,7 +1450,7 @@
         "g4"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 30 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 4 (Newton’sche Axiome, schiefe Ebene, Reibung, Impuls, Iteration und Modellgrenzen) – am besten nach N11.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 4 (Newton’sche Axiome, schiefe Ebene, Reibung, Impuls, Iteration und Modellgrenzen) – am besten nach N11.",
       "bild": "img/st_V4.svg",
       "pdf": "pdf/V4_Abfahrtslauf.pdf",
       "aufgaben": [

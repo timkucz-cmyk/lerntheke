@@ -3,7 +3,7 @@
   "titel": "Prozent- und Zinsrechnung",
   "fach": "mathe",
   "anrede": "du",
-  "hinweis": "Alle Stationen sind wichtig für die Klassenarbeit. Bist du bei Brüchen, Kommazahlen, Anteilen oder beim Dreisatz unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt. G2 frischt Brüche, Dezimalzahlen und Prozent auf, G3 den Dreisatz aus dem Thema Funktionen. Die **neuen Themen** beginnen mit N1 und folgen dem Lernweg bis N6. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N1 (Prozentrechnung), V2 nach N2 bis N6 (Prozente im Alltag und Zinsen). Ganz zum Schluss kannst du mit V3 (Probearbeit, 60 Minuten) wie in der Klassenarbeit üben – dort ohne Regelheft. Ohne Taschenrechner – nur in N6 darfst du ihn benutzen. Dein Regelheft darfst du sonst überall benutzen.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | Taschenrechner nur in N6 | V3 am Ende: Probearbeit wie in der Klassenarbeit, dort ohne Regelheft",
   "checkliste": [
     {
       "id": "g1",
@@ -98,7 +98,7 @@
         "g4"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 4 gehören zu den Grundlagen g1 bis g4 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2 und G3.",
+      "hinweis": "Die Aufgaben 1 bis 4 gehören zu den Grundlagen g1 bis g4 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2 und G3.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -203,7 +203,7 @@
         "c1"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 25 Minuten für alle Aufgaben. Hier schließt du die Lücken aus G1: Aufgabe 1 und 2 Brüche und Dezimalzahlen, Aufgabe 3 und 6 Rechnen mit Kommazahlen, Aufgabe 5 Anteile, Aufgabe 6 proportionale Funktionen. Aufgabe 1 bis 4 üben außerdem Prozent. Den Dreisatz übst du in G3.",
+      "hinweis": "Hier schließt du die Lücken aus G1: Aufgabe 1 und 2 Brüche und Dezimalzahlen, Aufgabe 3 und 6 Rechnen mit Kommazahlen, Aufgabe 5 Anteile, Aufgabe 6 proportionale Funktionen. Aufgabe 1 bis 4 üben außerdem Prozent. Den Dreisatz übst du in G3.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Startklar.pdf",
       "aufgaben": [
@@ -277,7 +277,7 @@
         "g3"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Hier frischst du den Dreisatz aus dem Thema Funktionen auf – bei proportionalen und bei antiproportionalen Funktionen. Schreibe jede Dreisatz-Tabelle mit den Rechenzeichen links und rechts in deine Notizen.",
+      "hinweis": "Hier frischst du den Dreisatz aus dem Thema Funktionen auf – bei proportionalen und bei antiproportionalen Funktionen. Schreibe jede Dreisatz-Tabelle mit den Rechenzeichen links und rechts in deine Notizen.",
       "bild": "img/st_G3.svg",
       "pdf": "pdf/G3_Dreisatz.pdf",
       "aufgaben": [
@@ -332,7 +332,7 @@
         "c6"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Schreibe immer auf, was gegeben und was gesucht ist ($G$, $W$ oder $p\\,\\%$).",
+      "hinweis": "Schreibe immer auf, was gegeben und was gesucht ist ($G$, $W$ oder $p\\,\\%$).",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Grundwert_Prozentwert_Prozentsatz.pdf",
       "aufgaben": [
@@ -393,7 +393,7 @@
         "c6"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Überlege immer zuerst, welcher Wert 100 % ist.",
+      "hinweis": "Überlege immer zuerst, welcher Wert 100 % ist.",
       "bild": "img/st_N2.svg",
       "pdf": "pdf/N2_Rabatte_Preiserhoehungen_Zinsen.pdf",
       "aufgaben": [
@@ -460,7 +460,7 @@
         "c6"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Rund ums Sparen: Kapital, Zinssatz, Zinsen.",
+      "hinweis": "Rund ums Sparen: Kapital, Zinssatz, Zinsen.",
       "bild": "img/st_N3.svg",
       "pdf": "pdf/N3_Zinsen_und_Sparen.pdf",
       "aufgaben": [
@@ -522,7 +522,7 @@
         "c5"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. In jeder Lösung steckt ein typischer Fehler.",
+      "hinweis": "In jeder Lösung steckt ein typischer Fehler.",
       "bild": "img/st_N4.svg",
       "pdf": "pdf/N4_Fehler_finden.pdf",
       "aufgaben": [
@@ -583,7 +583,6 @@
         "g4"
       ],
       "kategorie": "neu",
-      "hinweis": "Zu zweit mit zwei Tablets, ohne Taschenrechner. Eine Person wählt A, die andere B. A löst die ungeraden, B die geraden Nummern laut. Die andere Person sieht die Lösung, gibt bei Bedarf den Tipp und kontrolliert. Nach jeder Nummer wird gewechselt.",
       "bild": "img/st_N5.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -682,7 +681,7 @@
         "c3"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 25 Minuten. Hier darfst du den Taschenrechner benutzen. Schreibe den Rechenweg auf.",
+      "hinweis": "Hier darfst du den Taschenrechner benutzen. Schreibe den Rechenweg auf.",
       "bild": "img/st_N6.svg",
       "pdf": "pdf/N6_Sachprobleme.pdf",
       "aufgaben": [
@@ -754,7 +753,7 @@
         "g4"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 20 Minuten, ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 (Prozentrechnung) – am besten nach N1.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 (Prozentrechnung) – am besten nach N1.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Speicherkarte.pdf",
       "aufgaben": [
@@ -813,7 +812,7 @@
         "g4"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 25 Minuten, ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 bis 2 (Prozentrechnung, Prozente im Alltag und Zinsen) – am besten nach N2 bis N6.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 2 (Prozentrechnung, Prozente im Alltag und Zinsen) – am besten nach N2 bis N6.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Smartwatch.pdf",
       "aufgaben": [

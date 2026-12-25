@@ -3,7 +3,7 @@
   "titel": "Gravitationsfeld",
   "fach": "physik",
   "anrede": "sie",
-  "hinweis": "Alle Stationen sind testrelevant. Sind Sie beim Vorwissen aus Kinematik, Dynamik und Kreisbewegung unsicher, beginnen Sie mit den **Grundlagen**: G1 (Check-in) zeigt Ihnen, welcher Block noch fehlt, G2 frischt Zehnerpotenzen, Kreisbewegung und Energie auf. Die **neuen Themen** beginnen mit N1 (Diagnose) – die Lösungen von N1 empfehlen Ihnen passende Stationen – und folgen dem Lernweg bis N9. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N2 bis N3 (Bahnen am Himmel), V2 nach N4 (Gravitationskraft), V3 nach N5 bis N7 (Gravitationsfeld), V4 nach N8 bis N9 (Energie im Gravitationsfeld). N10 (Check-out) bearbeiten Sie am Ende – vergleichen Sie dann Ihre Punkte in N1 und N10. Ganz zum Schluss können Sie mit V5 (Probeklausur, 90 Minuten) unter Klausurbedingungen üben.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | N1 zeigt, welche Stationen zu Ihnen passen | Zum Schluss N1 mit N10 vergleichen | V5 am Ende: Probeklausur",
   "checkliste": [
     {
       "id": "g1",
@@ -140,7 +140,7 @@
         "g5"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "WTR und Formeldokument zugelassen, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 5 gehören zu den Grundlagen g1 bis g5 der Selbsteinschätzung. Bearbeiten Sie die Blöcke, bei denen Sie in der Selbsteinschätzung unsicher sind. Lücken schließen Sie danach mit G2. Rechnen Sie mit $g = 9{,}81\\,\\mathrm{N/kg}$.",
+      "hinweis": "Die Aufgaben 1 bis 5 gehören zu den Grundlagen g1 bis g5 der Selbsteinschätzung. Bearbeiten Sie die Blöcke, bei denen Sie in der Selbsteinschätzung unsicher sind. Lücken schließen Sie danach mit G2. Rechnen Sie mit $g = 9{,}81\\,\\mathrm{N/kg}$.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -238,7 +238,7 @@
         "g2"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "WTR und Formeldokument zugelassen, 15 Minuten. Übt typische Lücken aus G1: Zehnerpotenzen, Energieerhaltung, Grundgrößen der Kreisbewegung, Zentripetalkraft und Wechselwirkungsprinzip. Rechnen Sie mit $g = 9{,}81\\,\\mathrm{N/kg}$.",
+      "hinweis": "Übt typische Lücken aus G1: Zehnerpotenzen, Energieerhaltung, Grundgrößen der Kreisbewegung, Zentripetalkraft und Wechselwirkungsprinzip. Rechnen Sie mit $g = 9{,}81\\,\\mathrm{N/kg}$.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Auffrischen_Kreisbewegung_Energie.pdf",
       "aufgaben": [
@@ -303,7 +303,7 @@
         "c10"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Hilfsmittel, 8 Minuten. Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung.",
+      "hinweis": "Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung.",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Diagnose.pdf",
       "aufgaben": [
@@ -706,7 +706,7 @@
         "c3"
       ],
       "kategorie": "neu",
-      "hinweis": "Zwei Personen, zwei Tablets, WTR. Wer die Nummer hat, rechnet laut vor; das Gegenüber kontrolliert mit der Lösung und gibt bei Bedarf den Tipp. Konstanten: $\\gamma = 6{,}67 \\cdot 10^{-11}\\,\\frac{\\mathrm{m^3}}{\\mathrm{kg} \\cdot \\mathrm{s^2}}$, $1\\,\\mathrm{AE} = 1{,}496 \\cdot 10^{11}\\,\\mathrm{m}$, $1\\,\\mathrm{Lj} = 9{,}46 \\cdot 10^{15}\\,\\mathrm{m}$, $c = 3{,}00 \\cdot 10^8\\,\\mathrm{m/s}$.",
+      "hinweis": "Konstanten: $\\gamma = 6{,}67 \\cdot 10^{-11}\\,\\frac{\\mathrm{m^3}}{\\mathrm{kg} \\cdot \\mathrm{s^2}}$, $1\\,\\mathrm{AE} = 1{,}496 \\cdot 10^{11}\\,\\mathrm{m}$, $1\\,\\mathrm{Lj} = 9{,}46 \\cdot 10^{15}\\,\\mathrm{m}$, $c = 3{,}00 \\cdot 10^8\\,\\mathrm{m/s}$.",
       "bild": "img/st_N7.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -927,7 +927,7 @@
         "c10"
       ],
       "kategorie": "neu",
-      "hinweis": "Am Ende der Lerntheke bearbeiten. Ohne Hilfsmittel, 8 Minuten. Jede Aufgabe entspricht der Aufgabe mit derselben Nummer in N1 – vergleichen Sie in der Auswertung Ihre Punkte in N1 und N10.",
+      "hinweis": "Am Ende der Lerntheke bearbeiten. Jede Aufgabe entspricht der Aufgabe mit derselben Nummer in N1 – vergleichen Sie in der Auswertung Ihre Punkte in N1 und N10.",
       "bild": "img/st_N10.svg",
       "pdf": "pdf/N10_Check-out.pdf",
       "aufgaben": [
@@ -1004,7 +1004,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten. Vernetzt die Grundlagen mit Phase 1 (Bahnen am Himmel) – am besten nach N2 bis N3.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 (Bahnen am Himmel) – am besten nach N2 bis N3.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Sonnensonde_Parker.pdf",
       "aufgaben": [
@@ -1077,7 +1077,7 @@
         "g4"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 25 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 2 (Bahnen am Himmel, Gravitationskraft) – am besten nach N4.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 2 (Bahnen am Himmel, Gravitationskraft) – am besten nach N4.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Orbiter_um_den_Mond.pdf",
       "aufgaben": [
@@ -1153,7 +1153,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 30 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 3 (Bahnen am Himmel, Gravitationskraft, Gravitationsfeld) – am besten nach N5 bis N7.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 3 (Bahnen am Himmel, Gravitationskraft, Gravitationsfeld) – am besten nach N5 bis N7.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Asteroid_Bennu.pdf",
       "aufgaben": [
@@ -1252,7 +1252,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 30 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 4 (Bahnen am Himmel, Gravitationskraft, Gravitationsfeld, Energie im Gravitationsfeld) – am besten nach N8 bis N9.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 4 (Bahnen am Himmel, Gravitationskraft, Gravitationsfeld, Energie im Gravitationsfeld) – am besten nach N8 bis N9.",
       "bild": "img/st_V4.svg",
       "pdf": "pdf/V4_Forschungsrakete.pdf",
       "aufgaben": [

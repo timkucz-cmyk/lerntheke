@@ -3,7 +3,7 @@
   "titel": "Potenzen",
   "fach": "mathe",
   "anrede": "du",
-  "hinweis": "Alle Stationen sind testrelevant. Bist du bei Potenzen, Brüchen, Quadratwurzeln oder Einheiten unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt genau diese Lücken auf. Die **neuen Themen** beginnen mit N1 und folgen dem Lernweg bis N9. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N1 bis N3 (Die Potenz), V2 nach N4 bis N7 (Potenzgesetze), V3 nach N8 und N9 (Wissenschaftliche Schreibweise). Du musst nicht alles bearbeiten – wähle nach deiner Selbsteinschätzung. Der Test wird ohne Hilfsmittel geschrieben – rechne deshalb ohne Taschenrechner; nur in V1 bis V3 ist er erlaubt. Dein Regelheft darfst du in der Lerntheke benutzen. Ganz zum Schluss kannst du mit V4 (Probearbeit, 60 Minuten) wie im Test ganz ohne Hilfsmittel üben.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | Test ohne Hilfsmittel, Taschenrechner nur in V1 bis V3 | Nach Selbsteinschätzung auswählen | V4 am Ende: Probearbeit ganz ohne Hilfsmittel",
   "checkliste": [
     {
       "id": "g1",
@@ -127,7 +127,7 @@
         "g5"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 20 Minuten für alle Blöcke. Die Aufgaben 1 bis 5 gehören zu den Grundlagen g1 bis g5 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2.",
+      "hinweis": "Die Aufgaben 1 bis 5 gehören zu den Grundlagen g1 bis g5 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -225,7 +225,7 @@
         "g5"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 15 Minuten. Die Aufgaben 1 bis 5 passen zu den Blöcken 1 bis 5 des Check-ins G1 – bearbeite die, bei denen du Lücken hattest.",
+      "hinweis": "Die Aufgaben 1 bis 5 passen zu den Blöcken 1 bis 5 des Check-ins G1 – bearbeite die, bei denen du Lücken hattest.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Auffrischen.pdf",
       "aufgaben": [
@@ -300,7 +300,7 @@
         "c4"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 20 Minuten. Basis, Exponent, Wert der Potenz und was ein negativer Exponent bedeutet.",
+      "hinweis": "Basis, Exponent, Wert der Potenz und was ein negativer Exponent bedeutet.",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Grundbegriffe_negative_Exponenten.pdf",
       "aufgaben": [
@@ -390,7 +390,7 @@
         "g4"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 20 Minuten. n-te Wurzeln und Potenzen mit einem Bruch im Exponenten.",
+      "hinweis": "n-te Wurzeln und Potenzen mit einem Bruch im Exponenten.",
       "bild": "img/st_N2.svg",
       "pdf": "pdf/N2_Gebrochene_Exponenten.pdf",
       "aufgaben": [
@@ -479,7 +479,7 @@
         "c1"
       ],
       "kategorie": "neu",
-      "hinweis": "Zu zweit mit zwei Tablets, ohne Taschenrechner. Eine Person wählt A, die andere B. A löst die ungeraden, B die geraden Nummern laut und sagt dabei, welche Regel sie benutzt. Die andere Person sieht die Lösung, gibt bei Bedarf den Tipp und kontrolliert. Nach jeder Nummer wird gewechselt.",
+      "hinweis": "Sagt beim Lösen dazu, welche Regel ihr benutzt.",
       "bild": "img/st_N3.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -578,7 +578,7 @@
         "c4"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 20 Minuten. Multiplikation und Division gleicher Basen – und warum die Gesetze gelten.",
+      "hinweis": "Multiplikation und Division gleicher Basen – und warum die Gesetze gelten.",
       "bild": "img/st_N4.svg",
       "pdf": "pdf/N4_Gleiche_Basis.pdf",
       "aufgaben": [
@@ -667,7 +667,7 @@
         "c3"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 20 Minuten. Potenzieren von Potenzen, Produkten und Quotienten – vorwärts und rückwärts.",
+      "hinweis": "Potenzieren von Potenzen, Produkten und Quotienten – vorwärts und rückwärts.",
       "bild": "img/st_N5.svg",
       "pdf": "pdf/N5_Gleiche_Exponenten.pdf",
       "aufgaben": [
@@ -751,7 +751,7 @@
         "c3"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 20 Minuten. Mehrere Potenzgesetze in einem Term, Ausmultiplizieren und Ausklammern, ein allgemeiner Nachweis.",
+      "hinweis": "Mehrere Potenzgesetze in einem Term, Ausmultiplizieren und Ausklammern, ein allgemeiner Nachweis.",
       "bild": "img/st_N6.svg",
       "pdf": "pdf/N6_Terme_vereinfachen.pdf",
       "aufgaben": [
@@ -828,7 +828,7 @@
         "c3"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 20 Minuten. In jeder Rechnung steckt genau ein typischer Fehler.",
+      "hinweis": "In jeder Rechnung steckt genau ein typischer Fehler.",
       "bild": "img/st_N7.svg",
       "pdf": "pdf/N7_Fehler_finden.pdf",
       "aufgaben": [
@@ -887,7 +887,7 @@
         "c8"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 15 Minuten. Zehnerpotenzen lesen und schreiben, Zahlen in wissenschaftlicher Schreibweise angeben und ordnen.",
+      "hinweis": "Zehnerpotenzen lesen und schreiben, Zahlen in wissenschaftlicher Schreibweise angeben und ordnen.",
       "bild": "img/st_N8.svg",
       "pdf": "pdf/N8_Wissenschaftliche_Schreibweise.pdf",
       "aufgaben": [
@@ -964,7 +964,7 @@
         "g5"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, ohne Taschenrechner, 25 Minuten. Mit Zehnerpotenzen rechnen und Größen aus Natur und Technik vergleichen.",
+      "hinweis": "Mit Zehnerpotenzen rechnen und Größen aus Natur und Technik vergleichen.",
       "bild": "img/st_N9.svg",
       "pdf": "pdf/N9_Rechnen_grosse_kleine_Zahlen.pdf",
       "aufgaben": [
@@ -1036,7 +1036,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, Taschenrechner erlaubt (außer wo „ohne Taschenrechner“ steht), 20 Minuten. Vernetzt die Grundlagen mit Phase 1 (Die Potenz) – am besten nach N1 bis N3.",
+      "hinweis": "Taschenrechner erlaubt, außer wo „ohne Taschenrechner“ steht. Vernetzt die Grundlagen mit Phase 1 (Die Potenz) – am besten nach N1 bis N3.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Papierformate.pdf",
       "aufgaben": [
@@ -1109,7 +1109,7 @@
         "g4"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, Taschenrechner erlaubt (außer wo „ohne Taschenrechner“ steht), 20 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 2 (Die Potenz, Potenzgesetze) – am besten nach N4 bis N7.",
+      "hinweis": "Taschenrechner erlaubt, außer wo „ohne Taschenrechner“ steht. Vernetzt die Grundlagen mit Phase 1 bis 2 (Die Potenz, Potenzgesetze) – am besten nach N4 bis N7.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Halbtoene_Oktaven.pdf",
       "aufgaben": [
@@ -1184,7 +1184,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, Taschenrechner erlaubt (außer wo „ohne Taschenrechner“ steht), 25 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 3 (Die Potenz, Potenzgesetze, Wissenschaftliche Schreibweise) – am besten nach N8 und N9.",
+      "hinweis": "Taschenrechner erlaubt, außer wo „ohne Taschenrechner“ steht. Vernetzt die Grundlagen mit Phase 1 bis 3 (Die Potenz, Potenzgesetze, Wissenschaftliche Schreibweise) – am besten nach N8 und N9.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Energiebedarf_Tiere.pdf",
       "aufgaben": [

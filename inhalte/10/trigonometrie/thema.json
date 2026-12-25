@@ -3,7 +3,7 @@
   "titel": "Trigonometrie",
   "fach": "mathe",
   "anrede": "du",
-  "hinweis": "Alle Stationen sind arbeitsrelevant. Bist du bei Pythagoras, der Innenwinkelsumme, ähnlichen Dreiecken oder beim Umformen unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt Pythagoras, Winkelsumme und Umformen auf. Die **neuen Themen** beginnen mit N1 und folgen dem Lernweg bis N8. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N1 und N2 (Einheitskreis), V2 nach N3 und N4 (rechtwinklige Dreiecke), V3 nach N5 bis N8 (beliebige Dreiecke). Ganz zum Schluss kannst du mit V4 (Probearbeit, 60 Minuten) wie in der Klassenarbeit üben – dort ohne Regelheft. Du musst nicht alles bearbeiten – wähle nach deiner Selbsteinschätzung. Taschenrechner (Gradmodus D) und Geodreieck sind erlaubt, außer im Tandem N6 (ohne Taschenrechner). Dein Regelheft mit den Checklists darfst du benutzen.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | Nach Selbsteinschätzung auswählen | Taschenrechner im Gradmodus (D), außer im Tandem N6 | V4 am Ende: Probearbeit wie in der Klassenarbeit, dort ohne Regelheft",
   "checkliste": [
     {
       "id": "g1",
@@ -133,7 +133,7 @@
         "g5"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit mit Taschenrechner, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 5 gehören zu den Grundlagen g1 bis g5 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2. Zu Block 4 (ähnliche Dreiecke) hilft die Lerntheke Ähnlichkeit.",
+      "hinweis": "Die Aufgaben 1 bis 5 gehören zu den Grundlagen g1 bis g5 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2. Zu Block 4 (ähnliche Dreiecke) hilft die Lerntheke Ähnlichkeit.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -251,7 +251,7 @@
         "g5"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Einzelarbeit, 15 Minuten. Frischt Hypotenuse, Pythagoras, Winkelsumme und Umformen auf – passend zu den Blöcken 1, 2, 3 und 5 des Check-ins G1.",
+      "hinweis": "Frischt Hypotenuse, Pythagoras, Winkelsumme und Umformen auf – passend zu den Blöcken 1, 2, 3 und 5 des Check-ins G1.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Pythagoras_Winkelsumme_Umformen.pdf",
       "aufgaben": [
@@ -312,7 +312,7 @@
         "c4"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 15 Minuten. Aufgabe 2 ohne Taschenrechner. Am Einheitskreis ist die $x$-Koordinate der Kosinus und die $y$-Koordinate der Sinus.",
+      "hinweis": "Aufgabe 2 ohne Taschenrechner. Am Einheitskreis ist die $x$-Koordinate der Kosinus und die $y$-Koordinate der Sinus.",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Einheitskreis_Seitenverhaeltnisse.pdf",
       "aufgaben": [
@@ -366,7 +366,7 @@
         "c7"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, mit Geodreieck. Sinus und Kosinus am Einheitskreis genauer verstehen. Aufgabe 5 braucht den Sinussatz – bearbeite sie nach N5.",
+      "hinweis": "Sinus und Kosinus am Einheitskreis genauer verstehen. Aufgabe 5 braucht den Sinussatz – bearbeite sie nach N5.",
       "bild": "img/st_N2.svg",
       "pdf": "pdf/N2_Einheitskreis.pdf",
       "aufgaben": [
@@ -421,7 +421,7 @@
         "c10"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten, mit Taschenrechner im Gradmodus. Nutze die Checklist aus deinem Regelheft: Seiten benennen, passende Gleichung wählen, umformen.",
+      "hinweis": "Taschenrechner im Gradmodus. Nutze die Checklist aus deinem Regelheft: Seiten benennen, passende Gleichung wählen, umformen.",
       "bild": "img/st_N3.svg",
       "pdf": "pdf/N3_Rechtwinklige_Dreiecke.pdf",
       "aufgaben": [
@@ -475,7 +475,7 @@
         "c10"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 25 Minuten, mit Taschenrechner. Hier modellierst du: Skizze machen, rechtwinkliges Dreieck finden, rechnen, Ergebnis beurteilen.",
+      "hinweis": "Hier modellierst du: Skizze machen, rechtwinkliges Dreieck finden, rechnen, Ergebnis beurteilen.",
       "bild": "img/st_N4.svg",
       "pdf": "pdf/N4_Modellieren.pdf",
       "aufgaben": [
@@ -530,7 +530,7 @@
         "c8"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten. Erst überlegen, welcher Ansatz passt: rechtwinklig → sin/cos/tan; Paar aus Seite und Gegenwinkel bekannt → Sinussatz; sonst Kosinussatz.",
+      "hinweis": "Erst überlegen, welcher Ansatz passt: rechtwinklig → sin/cos/tan; Paar aus Seite und Gegenwinkel bekannt → Sinussatz; sonst Kosinussatz.",
       "bild": "img/st_N5.svg",
       "pdf": "pdf/N5_Sinussatz_Kosinussatz.pdf",
       "aufgaben": [
@@ -584,7 +584,6 @@
         "c3"
       ],
       "kategorie": "neu",
-      "hinweis": "Zu zweit mit zwei Tablets, ohne Taschenrechner. Eine Person wählt A, die andere B. A löst die ungeraden, B die geraden Nummern laut. Die andere Person sieht die Lösung, gibt bei Bedarf den Tipp und kontrolliert.",
       "bild": "img/st_N6.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -684,7 +683,7 @@
         "c6"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten. In jeder Lösung steckt ein typischer Fehler.",
+      "hinweis": "In jeder Lösung steckt ein typischer Fehler.",
       "bild": "img/st_N7.svg",
       "pdf": "pdf/N7_Fehler_finden.pdf",
       "aufgaben": [
@@ -738,7 +737,7 @@
         "c7"
       ],
       "kategorie": "neu",
-      "hinweis": "Einzelarbeit, 20 Minuten. Zerlege die Figuren in Dreiecke und wähle den passenden Ansatz.",
+      "hinweis": "Zerlege die Figuren in Dreiecke und wähle den passenden Ansatz.",
       "bild": "img/st_N8.svg",
       "pdf": "pdf/N8_Dreiecke_in_Figuren.pdf",
       "aufgaben": [
@@ -796,7 +795,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 20 Minuten, mit Taschenrechner (Aufgabe 2 ohne). Vernetzt die Grundlagen mit Phase 1 (Einheitskreis, wichtige Werte, Seitenverhältnisse) – am besten nach N1 und N2.",
+      "hinweis": "Aufgabe 2 ohne Taschenrechner. Vernetzt die Grundlagen mit Phase 1 (Einheitskreis, wichtige Werte, Seitenverhältnisse) – am besten nach N1 und N2.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Parkhausschranke.pdf",
       "aufgaben": [
@@ -860,7 +859,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 22 Minuten, mit Taschenrechner. Vernetzt die Grundlagen mit Phase 1 bis 2 (Seitenverhältnisse, Seiten und Winkel im rechtwinkligen Dreieck) – am besten nach N3 und N4.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 2 (Seitenverhältnisse, Seiten und Winkel im rechtwinkligen Dreieck) – am besten nach N3 und N4.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Torschuss.pdf",
       "aufgaben": [
@@ -927,7 +926,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Einzelarbeit, 20 Minuten, mit Taschenrechner. Vernetzt die Grundlagen mit Phase 1 bis 3 (Einheitskreis, rechtwinklige und beliebige Dreiecke) – am besten nach N5 bis N8.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 3 (Einheitskreis, rechtwinklige und beliebige Dreiecke) – am besten nach N5 bis N8.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Schwimmstrecke.pdf",
       "aufgaben": [

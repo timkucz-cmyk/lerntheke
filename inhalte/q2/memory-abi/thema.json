@@ -4,7 +4,7 @@
  "fach": "physik",
  "anrede": "sie",
  "modus": "memory",
- "hinweis": "Zu zweit mit zwei Geräten. Unter jeder Karte steckt ein Lerngegenstand oder eine Abbildung. Wer erklärt, sieht die Aufgabe und startet die 60 Sekunden, sobald die Gedanken sortiert sind. Wer prüft, öffnet dieselbe Nummer und sieht den Erwartungshorizont. Danach Rollen tauschen – und nach zwei Runden Partner wechseln.",
+ "hinweis": "Zu zweit mit zwei Geräten | Wer erklärt: Aufgabe lesen, Gedanken sortieren, 60 Sekunden starten | Wer prüft: gleiche Nummer öffnen, Erwartungshorizont lesen | Danach Rollen tauschen, nach zwei Runden Partner wechseln",
  "memory": {
   "sekunden": 60,
   "pakete": [

@@ -3,7 +3,7 @@
   "titel": "Quantenmechanisches Atommodell",
   "fach": "physik",
   "anrede": "sie",
-  "hinweis": "Alle Stationen sind klausurrelevant (Klausur 2). Sind Sie bei Photonen, Photoeffekt, Quantenobjekten oder der Energie von Elektronen im elektrischen Feld unsicher, beginnen Sie mit den **Grundlagen**: G1 (Check-in) zeigt Ihnen, welcher Block noch fehlt, G2 frischt dieses Vorwissen auf. Die **neuen Themen** beginnen mit N1 (Diagnose) – die Lösungen von N1 empfehlen Ihnen passende Stationen – und folgen dem Lernweg bis N11. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N2 und N3 (Orbitale), V2 nach N4 bis N7 (Emission und Absorption), V3 nach N8 bis N11 (Linienspektren). N12 (Check-out) bearbeiten Sie am Ende – vergleichen Sie dann Ihre Punkte in N1 und N12. Ganz zum Schluss prüft V4 (Probeklausur, 90 Minuten) alles unter Klausurbedingungen.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | N1 zeigt, welche Stationen zu Ihnen passen | Zum Schluss N1 mit N12 vergleichen | Klausur 2 | V4 am Ende: Probeklausur",
   "checkliste": [
     {
       "id": "g1",
@@ -123,7 +123,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "WTR und IQB-Formeldokument zugelassen, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeiten Sie die Blöcke, bei denen Sie in der Selbsteinschätzung unsicher sind. Lücken schließen Sie danach mit G2.",
+      "hinweis": "Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeiten Sie die Blöcke, bei denen Sie in der Selbsteinschätzung unsicher sind. Lücken schließen Sie danach mit G2.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -235,7 +235,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "WTR und IQB-Formeldokument, 15 Minuten. Übt die typischen Lücken aus G1: Photoeffekt, Zufall und Verteilung bei Quantenobjekten, Energie eines gebundenen Elektrons.",
+      "hinweis": "Übt die typischen Lücken aus G1: Photoeffekt, Zufall und Verteilung bei Quantenobjekten, Energie eines gebundenen Elektrons.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Auffrischen.pdf",
       "aufgaben": [
@@ -305,7 +305,7 @@
         "c6"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Hilfsmittel, 8 Minuten. Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung.",
+      "hinweis": "Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung.",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Diagnose.pdf",
       "aufgaben": [
@@ -749,7 +749,7 @@
         "c5"
       ],
       "kategorie": "neu",
-      "hinweis": "Zu zweit mit zwei Tablets. Eine Person wählt A, die andere B. A löst die ungeraden, B die geraden Nummern laut; die jeweils andere Person sieht die Lösung und kontrolliert. Rechnen Sie mit $h \\cdot c = 1{,}9865 \\cdot 10^{-25}\\,\\mathrm{J\\,m}$ und $1\\,\\mathrm{eV} = 1{,}602 \\cdot 10^{-19}\\,\\mathrm{J}$.",
+      "hinweis": "Rechnen Sie mit $h \\cdot c = 1{,}9865 \\cdot 10^{-25}\\,\\mathrm{J\\,m}$ und $1\\,\\mathrm{eV} = 1{,}602 \\cdot 10^{-19}\\,\\mathrm{J}$.",
       "bild": "img/st_N9.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -964,7 +964,7 @@
         "c1"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Hilfsmittel, 8 Minuten. Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung. Vergleichen Sie danach mit Ihrem Ergebnis in N1.",
+      "hinweis": "Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung. Vergleichen Sie danach mit Ihrem Ergebnis in N1.",
       "bild": "img/st_N12.svg",
       "pdf": "pdf/N12_Checkout.pdf",
       "aufgaben": [
@@ -1044,7 +1044,7 @@
         "g6"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und IQB-Formeldokument, 20 Minuten. Vernetzt die Grundlagen mit Phase 1 (Orbitale, quantenmechanisches Atommodell) – am besten nach N2 und N3.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 (Orbitale, quantenmechanisches Atommodell) – am besten nach N2 und N3.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Foto_Wasserstoffatom.pdf",
       "aufgaben": [
@@ -1109,7 +1109,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und IQB-Formeldokument, 20 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 2 (Orbitale, Emission und Absorption, Spektren) – am besten nach N4 bis N7.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 2 (Orbitale, Emission und Absorption, Spektren) – am besten nach N4 bis N7.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Kuenstlicher_Stern.pdf",
       "aufgaben": [
@@ -1175,7 +1175,7 @@
         "g6"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und IQB-Formeldokument, 30 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 3 (Orbitale, Emission und Absorption, Linienspektren berechnen) – am besten nach N8 bis N11.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 3 (Orbitale, Emission und Absorption, Linienspektren berechnen) – am besten nach N8 bis N11.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Ferne_Galaxie.pdf",
       "aufgaben": [

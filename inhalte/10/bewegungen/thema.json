@@ -3,7 +3,7 @@
   "titel": "Bewegungen",
   "fach": "physik",
   "anrede": "du",
-  "hinweis": "Alle Stationen sind testrelevant, auch die Grundlagen. Bist du beim Umrechnen von Einheiten, beim Ablesen von Graphen, bei Steigungen, beim Umstellen von Formeln oder bei Kräften unsicher, beginne mit den **Grundlagen**: G1 (Check-in) zeigt dir, welcher Block noch fehlt, G2 frischt genau diese Lücken auf. Die **neuen Themen** beginnen mit N1 (Diagnose) – die Lösungen von N1 empfehlen dir passende Stationen – und folgen dem Lernweg. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N2 bis N4, V2 nach N5 bis N7, V3 nach N8 bis N10. N11 (Check-out) bearbeitest du am Ende – vergleiche dann deine Punkte in N1 und N11. Lege Taschenrechner und Lineal bereit; dein Regelheft darfst du benutzen. Diagramme zeichnest du direkt in die Vorlagen im Arbeitsblatt auf dem iPad. Ganz zum Schluss kannst du mit V4 (Probearbeit, 60 Minuten) wie im Test üben – Teil A dort ohne Hilfsmittel.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | N1 zeigt, welche Stationen zu dir passen | Zum Schluss N1 mit N11 vergleichen | Diagramme direkt in die Vorlagen zeichnen | V4 am Ende: Probearbeit wie im Test, Teil A ohne Hilfsmittel",
   "checkliste": [
     {
       "id": "g1",
@@ -127,7 +127,7 @@
         "g5"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Taschenrechner, Lineal und Regelheft, 25 Minuten. Die Aufgaben 1 bis 5 gehören zu den Grundlagen g1 bis g5 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2.",
+      "hinweis": "Die Aufgaben 1 bis 5 gehören zu den Grundlagen g1 bis g5 der Selbsteinschätzung. Bearbeite die Blöcke, bei denen du in der Selbsteinschätzung unsicher bist. Lücken schließt du danach mit G2.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -233,7 +233,7 @@
         "g5"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Taschenrechner, Lineal und Regelheft, 15 Minuten. Aufgabe k übt den Block k aus G1.",
+      "hinweis": "Aufgabe k übt den Block k aus G1.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Auffrischen.pdf",
       "aufgaben": [
@@ -306,7 +306,7 @@
         "c9"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Hilfsmittel, 8 Minuten. Je Teilaufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Schreibe Buchstabe, Begründung (ein Stichwort oder ein Satz) und „sicher“ oder „unsicher“ in deine Notizen. Achte besonders auf Aufgaben, die du falsch und zugleich „sicher“ gelöst hast: Dahinter steckt meist eine Fehlvorstellung.",
+      "hinweis": "Je Teilaufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Schreibe Buchstabe, Begründung (ein Stichwort oder ein Satz) und „sicher“ oder „unsicher“ in deine Notizen. Achte besonders auf Aufgaben, die du falsch und zugleich „sicher“ gelöst hast: Dahinter steckt meist eine Fehlvorstellung.",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Diagnose.pdf",
       "aufgaben": [
@@ -381,7 +381,7 @@
         "g5"
       ],
       "kategorie": "neu",
-      "hinweis": "Taschenrechner, Lineal und Regelheft, 20 Minuten. Bewegungsarten wie im Regelheft: gleichförmig oder beschleunigt, geradlinig oder krummlinig.",
+      "hinweis": "Bewegungsarten wie im Regelheft: gleichförmig oder beschleunigt, geradlinig oder krummlinig.",
       "bild": "img/st_N2.svg",
       "pdf": "pdf/N2_Bewegungen_beschreiben.pdf",
       "aufgaben": [
@@ -443,7 +443,7 @@
         "g4"
       ],
       "kategorie": "neu",
-      "hinweis": "Taschenrechner, Lineal und Regelheft, 20 Minuten. Von km/h nach m/s teilst du durch 3,6, von m/s nach km/h multiplizierst du mit 3,6.",
+      "hinweis": "Von km/h nach m/s teilst du durch 3,6, von m/s nach km/h multiplizierst du mit 3,6.",
       "bild": "img/st_N3.svg",
       "pdf": "pdf/N3_Geschwindigkeit.pdf",
       "aufgaben": [
@@ -512,7 +512,7 @@
         "g5"
       ],
       "kategorie": "neu",
-      "hinweis": "Partnerarbeit, 20 Minuten. Material: Papier-Backförmchen, Zollstock, Klebeband, Stoppuhr am iPad. Ohne Material: Ersatzwerte im Arbeitsblatt.",
+      "hinweis": "Material: Papier-Backförmchen, Zollstock, Klebeband, Stoppuhr am iPad. Ohne Material: Ersatzwerte im Arbeitsblatt.",
       "bild": "img/st_N4.svg",
       "pdf": "pdf/N4_Experiment_Messen.pdf",
       "aufgaben": [
@@ -574,7 +574,7 @@
         "g3"
       ],
       "kategorie": "neu",
-      "hinweis": "Taschenrechner, Lineal und Regelheft, 20 Minuten. Im t-s-Diagramm (Zeit-Weg-Diagramm) steht die Zeit auf der Rechtsachse, der Ort auf der Hochachse. Die Steigung ist die Geschwindigkeit.",
+      "hinweis": "Im t-s-Diagramm (Zeit-Weg-Diagramm) steht die Zeit auf der Rechtsachse, der Ort auf der Hochachse. Die Steigung ist die Geschwindigkeit.",
       "bild": "img/st_N5.svg",
       "pdf": "pdf/N5_t-s-Diagramme.pdf",
       "aufgaben": [
@@ -650,7 +650,7 @@
         "g3"
       ],
       "kategorie": "neu",
-      "hinweis": "Taschenrechner, Lineal und Regelheft, 20 Minuten. Bewegungsgesetz der gleichförmigen Bewegung: $s(t) = v \\cdot t + s_0$.",
+      "hinweis": "Bewegungsgesetz der gleichförmigen Bewegung: $s(t) = v \\cdot t + s_0$.",
       "bild": "img/st_N6.svg",
       "pdf": "pdf/N6_Bewegungsgesetz.pdf",
       "aufgaben": [
@@ -726,7 +726,7 @@
         "c3"
       ],
       "kategorie": "neu",
-      "hinweis": "Taschenrechner, Lineal und Regelheft, 20 Minuten. Durchschnittsgeschwindigkeit = gesamte Strecke : gesamte Zeit (mit Pausen).",
+      "hinweis": "Durchschnittsgeschwindigkeit = gesamte Strecke : gesamte Zeit (mit Pausen).",
       "bild": "img/st_N7.svg",
       "pdf": "pdf/N7_Zusammengesetzte_Bewegungen.pdf",
       "aufgaben": [
@@ -789,7 +789,7 @@
         "g4"
       ],
       "kategorie": "neu",
-      "hinweis": "Taschenrechner, Lineal und Regelheft, 20 Minuten. Treffen heißt: zur selben Zeit am selben Ort. Arbeite in m und s.",
+      "hinweis": "Treffen heißt: zur selben Zeit am selben Ort. Arbeite in m und s.",
       "bild": "img/st_N8.svg",
       "pdf": "pdf/N8_Ueberholen_Entgegenkommen.pdf",
       "aufgaben": [
@@ -853,7 +853,6 @@
         "c3"
       ],
       "kategorie": "neu",
-      "hinweis": "Zwei Personen, zwei Tablets. Wer die Nummer hat, rechnet und erklärt laut; das Gegenüber kontrolliert mit der Lösung und gibt bei Bedarf den Tipp.",
       "bild": "img/st_N9.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -955,7 +954,7 @@
         "c8"
       ],
       "kategorie": "neu",
-      "hinweis": "Taschenrechner, Lineal und Regelheft, 20 Minuten. Jede Lösung enthält genau einen Fehler. Benenne ihn und stelle ihn richtig.",
+      "hinweis": "Jede Lösung enthält genau einen Fehler. Benenne ihn und stelle ihn richtig.",
       "bild": "img/st_N10.svg",
       "pdf": "pdf/N10_Fehler_finden.pdf",
       "aufgaben": [
@@ -1020,7 +1019,7 @@
         "c1"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Hilfsmittel, 8 Minuten. Je Teilaufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Schreibe Buchstabe, Begründung (ein Stichwort oder ein Satz) und „sicher“ oder „unsicher“ in deine Notizen. Achte besonders auf Aufgaben, die du falsch und zugleich „sicher“ gelöst hast: Dahinter steckt meist eine Fehlvorstellung. Vergleiche danach mit deinem Ergebnis aus N1.",
+      "hinweis": "Je Teilaufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Schreibe Buchstabe, Begründung (ein Stichwort oder ein Satz) und „sicher“ oder „unsicher“ in deine Notizen. Achte besonders auf Aufgaben, die du falsch und zugleich „sicher“ gelöst hast: Dahinter steckt meist eine Fehlvorstellung. Vergleiche danach mit deinem Ergebnis aus N1.",
       "bild": "img/st_N11.svg",
       "pdf": "pdf/N11_Check-out.pdf",
       "aufgaben": [
@@ -1100,7 +1099,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Taschenrechner, Lineal und Regelheft, 20 Minuten. Vernetzt die Grundlagen mit Phase 1 (Bewegung und Geschwindigkeit) – am besten nach N2 bis N4.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 (Bewegung und Geschwindigkeit) – am besten nach N2 bis N4.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Rolltreppe.pdf",
       "aufgaben": [
@@ -1173,7 +1172,7 @@
         "g3"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Taschenrechner, Lineal und Regelheft, 20 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 2 (Bewegung und Geschwindigkeit; Diagramme und Bewegungsgesetz) – am besten nach N5 bis N7.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 2 (Bewegung und Geschwindigkeit; Diagramme und Bewegungsgesetz) – am besten nach N5 bis N7.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Nord-Ostsee-Kanal.pdf",
       "aufgaben": [
@@ -1247,7 +1246,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Taschenrechner, Lineal und Regelheft, 25 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 3 (Bewegung und Geschwindigkeit; Diagramme und Bewegungsgesetz; Bewegungen modellieren) – am besten nach N8 bis N10.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 3 (Bewegung und Geschwindigkeit; Diagramme und Bewegungsgesetz; Bewegungen modellieren) – am besten nach N8 bis N10.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Skilanglauf.pdf",
       "aufgaben": [

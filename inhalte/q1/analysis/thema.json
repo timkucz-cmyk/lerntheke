@@ -3,7 +3,7 @@
   "titel": "Analysis",
   "fach": "mathe",
   "anrede": "sie",
-  "hinweis": "Alle Stationen sind klausurrelevant (Klausur 2). Sind Sie beim Vorwissen aus Klasse 10 und E unsicher (Ableiten, Potenzen, Gleichungen, Extrem- und Wendepunkte, exponentielles Wachstum), beginnen Sie mit den **Grundlagen**: G1 (Check-in) zeigt Ihnen, welcher Block noch fehlt, G2 frischt das Vorwissen auf. Die **neuen Themen** beginnen mit N1 (Diagnose) – die Lösungen von N1 empfehlen Ihnen passende Stationen – und folgen dem Lernweg bis N14. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N2 bis N4 (Ableiten und Graphen), V2 nach N5 bis N8 (Exponentialfunktionen), V3 nach N9 bis N14 als Komplexaufgabe auf Klausurniveau. N15 (Check-out) bearbeiten Sie am Ende – vergleichen Sie dann Ihre Punkte in N1 und N15. Ganz zum Schluss können Sie mit V4 (Probeklausur, 90 Minuten) unter Klausurbedingungen üben.",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | N1 zeigt, welche Stationen zu Ihnen passen | Zum Schluss N1 mit N15 vergleichen | Klausur 2 | V4 am Ende: Probeklausur",
   "checkliste": [
     {
       "id": "g1",
@@ -158,7 +158,7 @@
         "g6"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Ohne Taschenrechner, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeiten Sie die Blöcke, bei denen Sie in der Selbsteinschätzung unsicher sind. Lücken schließen Sie danach mit G2.",
+      "hinweis": "Ohne Taschenrechner. Die Aufgaben 1 bis 6 gehören zu den Grundlagen g1 bis g6 der Selbsteinschätzung. Bearbeiten Sie die Blöcke, bei denen Sie in der Selbsteinschätzung unsicher sind. Lücken schließen Sie danach mit G2.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -291,7 +291,7 @@
         "g1"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "Ohne Taschenrechner, 15 Minuten. Übt die typischen Lücken aus G1: Potenzen umschreiben, Faktoren ohne Nullstelle, den Fall $f''=0$ und Wachstumsfaktoren.",
+      "hinweis": "Ohne Taschenrechner. Übt die typischen Lücken aus G1: Potenzen umschreiben, Faktoren ohne Nullstelle, den Fall $f''=0$ und Wachstumsfaktoren.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Auffrischen.pdf",
       "aufgaben": [
@@ -378,7 +378,7 @@
         "c12"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Hilfsmittel, 8 Minuten. Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung.",
+      "hinweis": "Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung.",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Diagnose.pdf",
       "aufgaben": [
@@ -452,7 +452,7 @@
         "c2"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Taschenrechner, 15 Minuten. Notieren Sie bei jeder Ableitung, welche Regel Sie verwenden (u, v bzw. innere und äußere Funktion).",
+      "hinweis": "Ohne Taschenrechner. Notieren Sie bei jeder Ableitung, welche Regel Sie verwenden (u, v bzw. innere und äußere Funktion).",
       "bild": "img/st_N2.svg",
       "pdf": "pdf/N2_Produkt_Kettenregel.pdf",
       "aufgaben": [
@@ -520,7 +520,7 @@
         "c2"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten. Tangente und Normale stehen senkrecht aufeinander; an Nahtstellen vergleichen Sie Funktionswerte und Steigungen.",
+      "hinweis": "Formeldokument zugelassen. Tangente und Normale stehen senkrecht aufeinander; an Nahtstellen vergleichen Sie Funktionswerte und Steigungen.",
       "bild": "img/st_N3.svg",
       "pdf": "pdf/N3_Tangenten_Normalen.pdf",
       "aufgaben": [
@@ -593,7 +593,7 @@
         "c5"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Taschenrechner, 12 Minuten. Skizzieren Sie in Ihren Notizen. Hier ist $f$ die Ableitung der gesuchten Stammfunktion $F$.",
+      "hinweis": "Ohne Taschenrechner. Skizzieren Sie in Ihren Notizen. Hier ist $f$ die Ableitung der gesuchten Stammfunktion $F$.",
       "bild": "img/st_N4.svg",
       "pdf": "pdf/N4_Graph_der_Ableitung.pdf",
       "aufgaben": [
@@ -654,7 +654,7 @@
         "c7"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Taschenrechner, 15 Minuten. Eigenschaften, Ableitung und Graphen der e-Funktion.",
+      "hinweis": "Ohne Taschenrechner. Eigenschaften, Ableitung und Graphen der e-Funktion.",
       "bild": "img/st_N5.svg",
       "pdf": "pdf/N5_e-Funktion.pdf",
       "aufgaben": [
@@ -716,7 +716,6 @@
         "c7"
       ],
       "kategorie": "neu",
-      "hinweis": "Zwei Personen, zwei Tablets, ohne Hilfsmittel. Wer die Nummer hat, rechnet laut vor; das Gegenüber kontrolliert mit der Lösung und gibt bei Bedarf den Tipp.",
       "bild": "img/st_N6.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -835,7 +834,7 @@
         "c6"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten. Gleichungen mit $e$ lösen Sie mit dem WTR (SOLVE) oder mit dem Logarithmus.",
+      "hinweis": "Formeldokument zugelassen. Gleichungen mit $e$ lösen Sie mit dem WTR (SOLVE) oder mit dem Logarithmus.",
       "bild": "img/st_N7.svg",
       "pdf": "pdf/N7_Wachstum_Abnahme.pdf",
       "aufgaben": [
@@ -925,7 +924,7 @@
         "c1"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Taschenrechner, 15 Minuten. Klammern Sie den e-Faktor aus und nutzen Sie, dass er nie null wird.",
+      "hinweis": "Ohne Taschenrechner. Klammern Sie den e-Faktor aus und nutzen Sie, dass er nie null wird.",
       "bild": "img/st_N8.svg",
       "pdf": "pdf/N8_Extrempunkte_e.pdf",
       "aufgaben": [
@@ -987,7 +986,7 @@
         "c7"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 25 Minuten. Eine vollständige Untersuchung mit Wendetangente; Werte auf zwei Nachkommastellen.",
+      "hinweis": "Formeldokument zugelassen. Eine vollständige Untersuchung mit Wendetangente; Werte auf zwei Nachkommastellen.",
       "bild": "img/st_N9.svg",
       "pdf": "pdf/N9_Funktionsuntersuchung.pdf",
       "aufgaben": [
@@ -1069,7 +1068,7 @@
         "c9"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 15 Minuten. Vergleichen Sie immer die lokalen Extrema mit den Randwerten.",
+      "hinweis": "Formeldokument zugelassen. Vergleichen Sie immer die lokalen Extrema mit den Randwerten.",
       "bild": "img/st_N10.svg",
       "pdf": "pdf/N10_Lokal_global_Rand.pdf",
       "aufgaben": [
@@ -1130,7 +1129,7 @@
         "c10"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten. Rechnen Sie mit dem Parameter $a$ wie mit einer festen Zahl.",
+      "hinweis": "Formeldokument zugelassen. Rechnen Sie mit dem Parameter $a$ wie mit einer festen Zahl.",
       "bild": "img/st_N11.svg",
       "pdf": "pdf/N11_Scharen_Ortskurven.pdf",
       "aufgaben": [
@@ -1205,7 +1204,7 @@
         "c9"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 25 Minuten, allein oder zu zweit: Aufgabe 1 zuerst allein, dann vergleichen, Aufgabe 2 gemeinsam. Denken Sie an die Randwerte.",
+      "hinweis": "Formeldokument zugelassen. Zu zweit: Aufgabe 1 zuerst allein, dann vergleichen, Aufgabe 2 gemeinsam. Denken Sie an die Randwerte.",
       "bild": "img/st_N12.svg",
       "pdf": "pdf/N12_Optimieren.pdf",
       "aufgaben": [
@@ -1276,7 +1275,7 @@
         "c13"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Taschenrechner, 20 Minuten. Jede Lösung enthält genau einen typischen Fehler.",
+      "hinweis": "Ohne Taschenrechner. Jede Lösung enthält genau einen typischen Fehler.",
       "bild": "img/st_N13.svg",
       "pdf": "pdf/N13_Fehler_finden.pdf",
       "aufgaben": [
@@ -1343,7 +1342,7 @@
         "c13"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Taschenrechner und Formeldokument, 20 Minuten – wie Teil A der Klausur.",
+      "hinweis": "Wie Teil A der Klausur.",
       "bild": "img/st_N14.svg",
       "pdf": "pdf/N14_HMF.pdf",
       "aufgaben": [
@@ -1430,7 +1429,7 @@
         "c9"
       ],
       "kategorie": "neu",
-      "hinweis": "Am Ende bearbeiten. Ohne Hilfsmittel, 8 Minuten. Jede Aufgabe gehört zur Aufgabe mit derselben Nummer in N1 – vergleichen Sie in der Auswertung Ihre Punkte in N1 und N15.",
+      "hinweis": "Am Ende bearbeiten. Jede Aufgabe gehört zur Aufgabe mit derselben Nummer in N1 – vergleichen Sie in der Auswertung Ihre Punkte in N1 und N15.",
       "bild": "img/st_N15.svg",
       "pdf": "pdf/N15_Check-out.pdf",
       "aufgaben": [
@@ -1511,7 +1510,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten. Vernetzt die Grundlagen mit Phase 1 (Produkt- und Kettenregel, Tangente und Normale, Übergänge, Graph der Ableitung) – am besten nach N2 bis N4.",
+      "hinweis": "Formeldokument zugelassen. Vernetzt die Grundlagen mit Phase 1 (Produkt- und Kettenregel, Tangente und Normale, Übergänge, Graph der Ableitung) – am besten nach N2 bis N4.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Vase.pdf",
       "aufgaben": [
@@ -1587,7 +1586,7 @@
         "g6"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 25 Minuten. Vernetzt die Grundlagen mit Phase 1 und 2 (Ableitungsregeln, Tangente, e-Funktion, Modellieren, Extrempunkte) – am besten nach N5 bis N8.",
+      "hinweis": "Formeldokument zugelassen. Vernetzt die Grundlagen mit Phase 1 und 2 (Ableitungsregeln, Tangente, e-Funktion, Modellieren, Extrempunkte) – am besten nach N5 bis N8.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Erklaervideo.pdf",
       "aufgaben": [
@@ -1671,7 +1670,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 35 Minuten. Klausurniveau, Teil mit Hilfsmitteln. Vernetzt die Grundlagen mit Phase 1 bis 3 (Ableitungsregeln, e-Funktion, Funktionsuntersuchung, Rand, Scharen, Optimierung) – am besten nach N9 bis N14.",
+      "hinweis": "Formeldokument zugelassen. Klausurniveau, Teil mit Hilfsmitteln. Vernetzt die Grundlagen mit Phase 1 bis 3 (Ableitungsregeln, e-Funktion, Funktionsuntersuchung, Rand, Scharen, Optimierung) – am besten nach N9 bis N14.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Sommerrodelbahn.pdf",
       "aufgaben": [

@@ -1134,7 +1134,6 @@ p.karte-fuss { display: flex; align-items: center; gap: .5rem; }
 .skala-gross .skala-feld { max-width: none; gap: 1rem; }
 .skala-gross .skala-bahn { height: 16px; }
 .skala-gross .skala-rand .gesicht { width: 2.3rem; height: 2.3rem; }
-.skala-tipp { text-align: center; margin-top: .9rem; }
 .station-einschaetzung .skala-feld { max-width: none; }
 .blatt-liste { list-style: none; margin: 0; padding: 0; }
 .blatt-liste li { display: flex; align-items: center; gap: .5rem; min-height: 42px; border-bottom: 1px solid var(--linie); }

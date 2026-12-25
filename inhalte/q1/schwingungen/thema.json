@@ -3,7 +3,7 @@
   "titel": "Mechanische und elektromagnetische Schwingungen",
   "fach": "physik",
   "anrede": "sie",
-  "hinweis": "Alle Stationen sind testrelevant. Sind Sie beim Vorwissen unsicher (Sinusfunktion, Kreisbewegung, Federkraft, Energie, Ableitung), beginnen Sie mit den **Grundlagen**: G1 (Check-in) zeigt Ihnen, welcher Block noch fehlt, G2 frischt die typischen Lücken auf. Die **neuen Themen** beginnen mit N1 (Diagnose) – die Lösungen von N1 empfehlen Ihnen passende Stationen – und folgen dem Lernweg bis N10. Nach jeder Phase verbindet eine Aufgabe unter **Vernetzen** das Neue mit allem Bisherigen: V1 nach N2 bis N3 (Schwingungen beschreiben), V2 nach N4 bis N7 (Feder- und Fadenpendel), V3 nach N8 bis N10 (gedämpfte Schwingungen). N11 (Check-out) bearbeiten Sie am Ende – vergleichen Sie dann Ihre Punkte in N1 und N11. Die Probeklausur V5 (grundlegendes Niveau) schreiben Sie ganz am Ende. Stationen mit der Marke eA (N12 bis N15 und V4) gehören zum erhöhten Niveau. Stellen Sie den Taschenrechner für alle Schwingungsrechnungen auf Bogenmaß (RAD).",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | N1 zeigt, welche Stationen zu Ihnen passen | Zum Schluss N1 mit N11 vergleichen | eA: N12 bis N15 und V4 | Taschenrechner auf Bogenmaß (RAD) | V5 am Ende: Probeklausur (grundlegendes Niveau)",
   "checkliste": [
     {
       "id": "g1",
@@ -146,7 +146,7 @@
         "g5"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "WTR und Formeldokument zugelassen, 25 Minuten für alle Blöcke. Die Aufgaben 1 bis 5 gehören zu den Grundlagen g1 bis g5 der Selbsteinschätzung. Bearbeiten Sie die Blöcke, bei denen Sie in der Selbsteinschätzung unsicher sind. Lücken schließen Sie danach mit G2. $g = 9{,}81\\,\\frac{\\mathrm{m}}{\\mathrm{s^2}}$.",
+      "hinweis": "Die Aufgaben 1 bis 5 gehören zu den Grundlagen g1 bis g5 der Selbsteinschätzung. Bearbeiten Sie die Blöcke, bei denen Sie in der Selbsteinschätzung unsicher sind. Lücken schließen Sie danach mit G2. $g = 9{,}81\\,\\frac{\\mathrm{m}}{\\mathrm{s^2}}$.",
       "bild": "img/st_G1.svg",
       "pdf": "pdf/G1_Check-in_Grundlagen.pdf",
       "aufgaben": [
@@ -265,7 +265,7 @@
         "g5"
       ],
       "kategorie": "grundlagen",
-      "hinweis": "WTR und Formeldokument zugelassen, 12 Minuten. Übt die typischen Lücken aus G1: Sinusfunktion aufstellen, Bogenmaß, Federkraft, Energie, Winkelgeschwindigkeit und Ableitung. $g = 9{,}81\\,\\frac{\\mathrm{m}}{\\mathrm{s^2}}$.",
+      "hinweis": "Übt die typischen Lücken aus G1: Sinusfunktion aufstellen, Bogenmaß, Federkraft, Energie, Winkelgeschwindigkeit und Ableitung. $g = 9{,}81\\,\\frac{\\mathrm{m}}{\\mathrm{s^2}}$.",
       "bild": "img/st_G2.svg",
       "pdf": "pdf/G2_Auffrischen.pdf",
       "aufgaben": [
@@ -330,7 +330,7 @@
         "c8"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Hilfsmittel, 8 Minuten. Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung.",
+      "hinweis": "Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung.",
       "bild": "img/st_N1.svg",
       "pdf": "pdf/N1_Diagnose.pdf",
       "aufgaben": [
@@ -404,7 +404,6 @@
         "c2"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 15 Minuten.",
       "bild": "img/st_N2.svg",
       "pdf": "pdf/N2_Schwingungen_beschreiben.pdf",
       "aufgaben": [
@@ -474,7 +473,7 @@
         "g2"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR (Bogenmaß) und Formeldokument zugelassen, 18 Minuten.",
+      "hinweis": "WTR im Bogenmaß.",
       "bild": "img/st_N3.svg",
       "pdf": "pdf/N3_Schwingungsgleichung.pdf",
       "aufgaben": [
@@ -550,7 +549,7 @@
         "g3"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 15 Minuten. $g = 9{,}81\\,\\frac{\\mathrm{m}}{\\mathrm{s^2}}$.",
+      "hinweis": "$g = 9{,}81\\,\\frac{\\mathrm{m}}{\\mathrm{s^2}}$.",
       "bild": "img/st_N4.svg",
       "pdf": "pdf/N4_Federpendel.pdf",
       "aufgaben": [
@@ -618,7 +617,7 @@
         "g3"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 15 Minuten. $g = 9{,}81\\,\\frac{\\mathrm{m}}{\\mathrm{s^2}}$.",
+      "hinweis": "$g = 9{,}81\\,\\frac{\\mathrm{m}}{\\mathrm{s^2}}$.",
       "bild": "img/st_N5.svg",
       "pdf": "pdf/N5_Fadenpendel.pdf",
       "aufgaben": [
@@ -689,7 +688,6 @@
         "g5"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 18 Minuten.",
       "bild": "img/st_N6.svg",
       "pdf": "pdf/N6_Kraft_Energie.pdf",
       "aufgaben": [
@@ -764,7 +762,7 @@
         "c5"
       ],
       "kategorie": "neu",
-      "hinweis": "Partnerarbeit, 18 Minuten. Material: Fadenpendel (Stativ, Faden, zwei Kugeln verschiedener Masse), Stoppuhr, Maßband. Ohne Material: PhET-Simulation „Pendel-Labor“ (HTML5); für das Federpendel eignet sich „Masse und Federn“. WTR und Tabellenkalkulation zugelassen.",
+      "hinweis": "Material: Fadenpendel (Stativ, Faden, zwei Kugeln verschiedener Masse), Stoppuhr, Maßband. Ohne Material: PhET-Simulation „Pendel-Labor“ (HTML5); für das Federpendel eignet sich „Masse und Federn“.",
       "bild": "img/st_N7.svg",
       "pdf": "pdf/N7_Pendel_untersuchen.pdf",
       "aufgaben": [
@@ -830,7 +828,7 @@
       ],
       "kategorie": "neu",
       "niveau": "ea",
-      "hinweis": "Station für das erhöhte Niveau (eA). WTR und Formeldokument zugelassen, 16 Minuten. Am besten nach N6. Sie brauchen die Grundgleichung $F = m \\cdot a$ mit $a = \\ddot{y}$ und die Ableitungen von Sinus und Kosinus. $g = 9{,}81\\,\\frac{\\mathrm{m}}{\\mathrm{s^2}}$.",
+      "hinweis": "Station für das erhöhte Niveau (eA). Am besten nach N6. Sie brauchen die Grundgleichung $F = m \\cdot a$ mit $a = \\ddot{y}$ und die Ableitungen von Sinus und Kosinus. $g = 9{,}81\\,\\frac{\\mathrm{m}}{\\mathrm{s^2}}$.",
       "bild": "img/st_N12.svg",
       "pdf": "pdf/N12_eA_Differenzialgleichung.pdf",
       "aufgaben": [
@@ -885,7 +883,6 @@
         "c1"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 16 Minuten.",
       "bild": "img/st_N8.svg",
       "pdf": "pdf/N8_Gedaempfte_Schwingungen.pdf",
       "aufgaben": [
@@ -955,7 +952,7 @@
       ],
       "kategorie": "neu",
       "niveau": "ea",
-      "hinweis": "Station für das erhöhte Niveau (eA). WTR und Formeldokument zugelassen, 16 Minuten. Am besten nach N8.",
+      "hinweis": "Station für das erhöhte Niveau (eA). Am besten nach N8.",
       "bild": "img/st_N13.svg",
       "pdf": "pdf/N13_eA_Daempfung.pdf",
       "aufgaben": [
@@ -1025,7 +1022,7 @@
       ],
       "kategorie": "neu",
       "niveau": "ea",
-      "hinweis": "Station für das erhöhte Niveau (eA). WTR und Formeldokument zugelassen, 20 Minuten. Am besten nach N13.",
+      "hinweis": "Station für das erhöhte Niveau (eA). Am besten nach N13.",
       "bild": "img/st_N14.svg",
       "pdf": "pdf/N14_eA_Resonanz.pdf",
       "aufgaben": [
@@ -1089,7 +1086,7 @@
       ],
       "kategorie": "neu",
       "niveau": "ea",
-      "hinweis": "Station für das erhöhte Niveau (eA). WTR und Formeldokument zugelassen, 18 Minuten. Am besten nach N14. Die Analogie zum Federpendel wird auch in der Lerntheke Magnetisches Feld (N17) behandelt.",
+      "hinweis": "Station für das erhöhte Niveau (eA). Am besten nach N14. Die Analogie zum Federpendel wird auch in der Lerntheke Magnetisches Feld (N17) behandelt.",
       "bild": "img/st_N15.svg",
       "pdf": "pdf/N15_eA_Schwingkreis.pdf",
       "aufgaben": [
@@ -1153,7 +1150,7 @@
         "c7"
       ],
       "kategorie": "neu",
-      "hinweis": "Zwei Personen, zwei Tablets, WTR im Bogenmaß. Wer die Nummer hat, rechnet laut vor; das Gegenüber kontrolliert mit der Lösung und gibt bei Bedarf den Tipp. $g = 9{,}81\\,\\frac{\\mathrm{m}}{\\mathrm{s^2}}$.",
+      "hinweis": "WTR im Bogenmaß. $g = 9{,}81\\,\\frac{\\mathrm{m}}{\\mathrm{s^2}}$.",
       "bild": "img/st_N9.svg",
       "pdf_optional": true,
       "aufgaben": [
@@ -1255,7 +1252,7 @@
         "c5"
       ],
       "kategorie": "neu",
-      "hinweis": "WTR und Formeldokument zugelassen, 20 Minuten. Jede Lösung A bis F enthält genau einen typischen Fehler.",
+      "hinweis": "Jede Lösung A bis F enthält genau einen typischen Fehler.",
       "bild": "img/st_N10.svg",
       "pdf": "pdf/N10_Fehler_finden.pdf",
       "aufgaben": [
@@ -1320,7 +1317,7 @@
         "c7"
       ],
       "kategorie": "neu",
-      "hinweis": "Ohne Hilfsmittel, 8 Minuten. Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung. Vergleichen Sie danach mit N1.",
+      "hinweis": "Je Aufgabe 1 Punkt, wenn Antwort und Begründung stimmen. Notieren Sie zu jeder Antwort, ob Sie sicher oder unsicher sind. Achten Sie besonders auf Aufgaben, die Sie falsch und zugleich „sicher“ gelöst haben: Dahinter steckt meist eine Fehlvorstellung. Vergleichen Sie danach mit N1.",
       "bild": "img/st_N11.svg",
       "pdf": "pdf/N11_Check-out.pdf",
       "aufgaben": [
@@ -1397,7 +1394,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR (Bogenmaß) und Formeldokument zugelassen, 20 Minuten. Vernetzt die Grundlagen mit Phase 1 (Schwingungen beschreiben) – am besten nach N2 bis N3.",
+      "hinweis": "WTR im Bogenmaß. Vernetzt die Grundlagen mit Phase 1 (Schwingungen beschreiben) – am besten nach N2 bis N3.",
       "bild": "img/st_V1.svg",
       "pdf": "pdf/V1_Naehmaschine.pdf",
       "aufgaben": [
@@ -1471,7 +1468,7 @@
         "g4"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 22 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 2 (Schwingungen beschreiben, Feder- und Fadenpendel) – am besten nach N4 bis N7.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 2 (Schwingungen beschreiben, Feder- und Fadenpendel) – am besten nach N4 bis N7.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Massenbestimmung.pdf",
       "aufgaben": [
@@ -1560,7 +1557,7 @@
         "g4"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "WTR und Formeldokument zugelassen, 24 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 3 (Schwingungen beschreiben, Feder- und Fadenpendel, gedämpfte Schwingungen) – am besten nach N8 bis N10.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 3 (Schwingungen beschreiben, Feder- und Fadenpendel, gedämpfte Schwingungen) – am besten nach N8 bis N10.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Messtisch.pdf",
       "aufgaben": [
@@ -1656,7 +1653,7 @@
       ],
       "kategorie": "vernetzen",
       "niveau": "ea",
-      "hinweis": "Station für das erhöhte Niveau (eA). WTR und Formeldokument zugelassen, 22 Minuten. Vernetzt die Grundlagen mit Phase 1 bis 3 (Schwingungen beschreiben, Feder- und Fadenpendel, gedämpfte und erzwungene Schwingungen) – am besten nach N12 bis N15.",
+      "hinweis": "Station für das erhöhte Niveau (eA). Vernetzt die Grundlagen mit Phase 1 bis 3 (Schwingungen beschreiben, Feder- und Fadenpendel, gedämpfte und erzwungene Schwingungen) – am besten nach N12 bis N15.",
       "bild": "img/st_V4.svg",
       "pdf": "pdf/V4_eA_Warensicherung.pdf",
       "aufgaben": [
