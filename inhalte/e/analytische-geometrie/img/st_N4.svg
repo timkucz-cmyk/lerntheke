@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 70" width="160" height="70"
-     role="img" aria-label="Zwei Vektoren mit eingezeichnetem Winkel">
+     role="img" aria-label="Rechtwinkliges Dreieck mit Längen">
   <style>
     .akzent { fill: none; stroke: #B61E33; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
     .marke  { fill: #B61E33; }
@@ -17,8 +17,8 @@
       .text   { fill: #9aa1a9; }
     }
   </style>
-  <path class="akzent" d="M30 58 H138"/>
-  <path class="akzent" d="M30 58 L104 14"/>
-  <path class="grau" d="M62 58 A32 32 0 0 0 57 42"/>
-  <text class="text" x="66" y="52">φ</text>
+  <path class="akzent" d="M34 60 H126 V14 Z"/>
+  <path class="grau" d="M116 60 V50 H126"/>
+  <circle class="marke" cx="34" cy="60" r="3"/>
+  <circle class="marke" cx="126" cy="14" r="3"/>
 </svg>

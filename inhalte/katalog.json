@@ -265,7 +265,7 @@
           "name": "Analytische Geometrie (E) – Lerntheke",
           "fach": "mathe",
           "aktiv": true,
-          "beschreibung": "Punkte im Raum, Vektoren, Betrag, Skalarprodukt, Geraden in Parameterform, Lagebeziehungen von Geraden, Einstieg Matrizen"
+          "beschreibung": "Punkte im Raum, Vektoren, Betrag, Geraden in Parameterform, Lagebeziehungen von Geraden, Einstieg Matrizen"
         },
         {
           "id": "stochastik",
@@ -299,14 +299,14 @@
           "name": "Analytische Geometrie",
           "fach": "mathe",
           "aktiv": true,
-          "beschreibung": "Skalarprodukt, Vektorprodukt, Ebenen in Parameter-, Koordinaten- und Normalenform, Lagebeziehungen, Schnittpunkte, Winkel, Scharen"
+          "beschreibung": "Skalarprodukt, Vektorprodukt, Ebenen in Parameter-, Koordinaten- und Normalenform, Lagebeziehungen, Schnittpunkte, Winkel"
         },
         {
           "id": "analysis",
           "name": "Analysis",
           "fach": "mathe",
           "aktiv": true,
-          "beschreibung": "Produkt- und Kettenregel, Tangente und Normale, Stetigkeit, e-Funktion, Funktionen mit e-Anteil, Wendetangente, Randextrema, Ortskurven, Optimierung"
+          "beschreibung": "Produkt- und Kettenregel, Tangente und Normale, Stetigkeit, e-Funktion, Funktionen mit e-Anteil, Randextrema, Optimierung"
         },
         {
           "id": "stochastik",

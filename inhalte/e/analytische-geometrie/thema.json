@@ -47,11 +47,13 @@
     },
     {
       "id": "c6",
-      "text": "Prüfen, ob zwei Vektoren senkrecht zueinander stehen (Skalarprodukt, Umkehrung des Pythagoras)"
+      "text": "Mit dem Skalarprodukt prüfen, ob zwei Vektoren senkrecht zueinander stehen (Q1)",
+      "spaeter": true
     },
     {
       "id": "c7",
-      "text": "Den Winkel zwischen zwei Vektoren mit dem Skalarprodukt berechnen"
+      "text": "Den Winkel zwischen zwei Vektoren mit dem Skalarprodukt berechnen (Q1)",
+      "spaeter": true
     },
     {
       "id": "c8",
@@ -98,8 +100,8 @@
     },
     {
       "id": "p2",
-      "name": "Längen und Winkel",
-      "untertitel": "Betrag und Skalarprodukt",
+      "name": "Längen und Abstände",
+      "untertitel": "Betrag eines Vektors",
       "farbe": "orange",
       "checkliste": [
         "c5",
@@ -310,7 +312,6 @@
         "c2",
         "c4",
         "c5",
-        "c6",
         "c8",
         "c9",
         "c10"
@@ -349,29 +350,22 @@
           "loesung": "**B** – $|\\vec a|=\\sqrt{2^2+(-1)^2+2^2}=\\sqrt{9}=3$\n\n*A gewählt?* Die Beträge der Koordinaten addiert – die Länge kommt aus dem Satz des Pythagoras. → **N4** Aufgabe 1, **G2** Aufgabe 1\n\n*C gewählt?* Erst addiert, dann die Wurzel gezogen; die Koordinaten müssen quadriert werden. → **N4**\n\n*D gewählt?* Die Wurzel fehlt. → **N4**"
         },
         {
-          "id": "N1-5",
-          "label": "5",
-          "punkte": 1,
-          "afb": "II",
-          "loesung": "**A** – $\\vec a\\cdot\\vec b=3\\cdot1+(-1)\\cdot5+2\\cdot1=3-5+2=0$. Das Skalarprodukt ist eine **Zahl**; ist sie null, stehen die Vektoren senkrecht zueinander.\n\n*B gewählt?* Null bedeutet senkrecht, nicht parallel. → **N4** Aufgabe 3\n\n*C gewählt?* Komponentenweise multipliziert, aber nicht addiert. → **N4**\n\n*D gewählt?* Vorzeichen von $-5$ übersehen. → **N4**"
-        },
-        {
           "id": "N1-6",
-          "label": "6",
+          "label": "5",
           "punkte": 1,
           "afb": "II",
           "loesung": "**C** – I: $5=1+2t$, $t=2$; II: $4=2+t$, $t=2$; III: $5=0+3t$, $t=\\tfrac53$. Kein $t$ passt in allen drei Zeilen: P liegt nicht auf g.\n\n*A oder D gewählt?* Alle drei Zeilen müssen mit demselben $t$ stimmen. → **N6** Aufgabe 2\n\n*B gewählt?* Auf g liegen unendlich viele Punkte, nicht nur der Stützpunkt. → **N6**"
         },
         {
           "id": "N1-7",
-          "label": "7",
+          "label": "6",
           "punkte": 1,
           "afb": "II",
           "loesung": "**B** – Nicht parallel und kein gemeinsamer Punkt: windschief. Im Raum müssen sich zwei nicht parallele Geraden nicht schneiden.\n\n*A gewählt?* „Nicht parallel“ reicht im Raum nicht; erst die dritte Zeile entscheidet. → **N7** Aufgabe 1\n\n*C oder D gewählt?* Parallel wären g und h nur mit kollinearen Richtungsvektoren. → **N7**"
         },
         {
           "id": "N1-8",
-          "label": "8",
+          "label": "7",
           "punkte": 1,
           "afb": "I",
           "loesung": "**D** – Zeile mal Spalte: $1\\cdot2+0\\cdot1+2\\cdot1=4$ und $3\\cdot2+1\\cdot1+0\\cdot1=7$. Eine $2\\times3$-Matrix mal ein Vektor mit 3 Zeilen ergibt einen Vektor mit 2 Zeilen.\n\n*A gewählt?* Die Produkte einer Zeile müssen addiert werden. → **N10** Aufgabe 2\n\n*B gewählt?* Die Matrix muss nicht quadratisch sein; die Spaltenzahl von A muss zur Zeilenzahl des Vektors passen. → **N10**\n\n*C gewählt?* Das Ergebnis hat so viele Zeilen wie die Matrix. → **N10**"
@@ -529,20 +523,19 @@
     },
     {
       "id": "N4",
-      "titel": "Länge, Abstand und Skalarprodukt",
+      "titel": "Länge und Abstand",
       "typ": "wahl",
       "sozialform": "einzel",
-      "dauer_min": 25,
+      "dauer_min": 20,
       "hilfsmittel": "WTR",
       "checkliste": [
         "c5",
-        "c6",
-        "c7",
         "g1",
-        "g3"
+        "g3",
+        "g4"
       ],
       "kategorie": "neu",
-      "hinweis": "Aufgabe 1 und 3 lassen sich auch gut ohne Rechner lösen.",
+      "hinweis": "Aufgabe 1 lässt sich auch gut ohne Rechner lösen.",
       "bild": "img/st_N4.svg",
       "pdf": "pdf/N4_Betrag_Skalarprodukt.pdf",
       "aufgaben": [
@@ -575,74 +568,44 @@
           "loesung": "$\\overrightarrow{PQ}=\\begin{pmatrix} 2 \\\\ 1-a \\\\ -6 \\end{pmatrix}$, $|\\overrightarrow{PQ}|^2=4+(1-a)^2+36=49$\n\n$(1-a)^2=9$, also $1-a=3$ oder $1-a=-3$: $a=-2$ oder $a=4$."
         },
         {
-          "id": "N4-3a",
-          "label": "3a",
-          "punkte": 1,
-          "afb": "I",
-          "loesung": "$\\vec u\\cdot\\vec v=4+2-6=0$: $\\vec u\\perp\\vec v$.\n\n$\\vec u\\cdot\\vec w=8-3-2=3\\neq0$: nicht senkrecht."
-        },
-        {
-          "id": "N4-3b",
-          "label": "3b",
-          "punkte": 1,
-          "afb": "II",
-          "loesung": "$\\vec d\\cdot\\vec c=10+3e-4=0$, also $3e=-6$ und $e=-2$."
-        },
-        {
           "id": "N4-4a",
-          "label": "4a",
+          "label": "3a",
           "punkte": 1,
           "afb": "I",
           "loesung": "$\\overrightarrow{AB}=\\begin{pmatrix} 2 \\\\ 3 \\\\ 6 \\end{pmatrix}$, $|\\overrightarrow{AB}|=\\sqrt{49}=7$; $\\overrightarrow{AC}=\\begin{pmatrix} 6 \\\\ 2 \\\\ -3 \\end{pmatrix}$, $|\\overrightarrow{AC}|=7$; $\\overrightarrow{BC}=\\begin{pmatrix} 4 \\\\ -1 \\\\ -9 \\end{pmatrix}$, $|\\overrightarrow{BC}|=\\sqrt{98}\\approx9{,}90$"
         },
         {
           "id": "N4-4b",
-          "label": "4b",
+          "label": "3b",
           "punkte": 2,
           "afb": "II",
-          "loesung": "Skalarprodukt: $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=12+6-18=0$, also stehen die Seiten AB und AC senkrecht aufeinander.\n\nPythagoras: $|\\overrightarrow{AB}|^2+|\\overrightarrow{AC}|^2=49+49=98=|\\overrightarrow{BC}|^2$."
+          "loesung": "$|\\overrightarrow{AB}|^2+|\\overrightarrow{AC}|^2=49+49=98=|\\overrightarrow{BC}|^2$: Das Dreieck ist rechtwinklig.\n\nDer rechte Winkel liegt gegenüber der längsten Seite BC, also bei A."
         },
         {
           "id": "N4-4c",
-          "label": "4c",
+          "label": "3c",
           "punkte": 1,
           "afb": "II",
-          "loesung": "$\\overrightarrow{BA}=\\begin{pmatrix} -2 \\\\ -3 \\\\ -6 \\end{pmatrix}$, $\\overrightarrow{BC}=\\begin{pmatrix} 4 \\\\ -1 \\\\ -9 \\end{pmatrix}$, $\\overrightarrow{BA}\\cdot\\overrightarrow{BC}=-8+3+54=49$\n\n$\\beta=\\arccos\\dfrac{49}{7\\cdot\\sqrt{98}}\\approx\\arccos0{,}7071=45^\\circ$"
+          "loesung": "Rechtwinkliges Dreieck mit Gegenkathete AC und Ankathete AB:\n\n$\\tan\\beta=\\dfrac{|\\overrightarrow{AC}|}{|\\overrightarrow{AB}|}=\\dfrac77=1$, also $\\beta=45^\\circ$"
         },
         {
           "id": "N4-4d",
-          "label": "4d",
+          "label": "3d",
           "punkte": 1,
           "afb": "II",
           "loesung": "Das Dreieck ist gleichschenklig ($|AB|=|AC|=7$), die Basiswinkel bei B und C sind gleich: $\\gamma=45^\\circ$. Kontrolle: $90^\\circ+45^\\circ+45^\\circ=180^\\circ$."
-        },
-        {
-          "id": "N4-5a",
-          "label": "5a",
-          "punkte": 1,
-          "afb": "III",
-          "loesung": "Im Wesentlichen richtig. Im Bruch $\\dfrac{\\vec a\\cdot\\vec b}{|\\vec a|\\cdot|\\vec b|}$ ist der Nenner positiv; ist der Zähler negativ, ist $\\cos\\varphi<0$ und damit $90^\\circ<\\varphi\\le180^\\circ$.\n\nSonderfall: Sind $\\vec a$ und $\\vec b$ entgegengesetzt gerichtet (z. B. $\\vec b=-\\vec a$), ist $\\varphi=180^\\circ$ – ein gestreckter, streng genommen kein stumpfer Winkel. Bis auf diesen Fall stimmt die Aussage."
-        },
-        {
-          "id": "N4-5b",
-          "label": "5b",
-          "punkte": 2,
-          "afb": "III",
-          "loesung": "Falsch – man darf nicht „durch $\\vec a$ teilen“. Gegenbeispiel: $\\vec a=\\begin{pmatrix} 1 \\\\ 0 \\\\ 0 \\end{pmatrix}$, $\\vec b=\\begin{pmatrix} 0 \\\\ 1 \\\\ 0 \\end{pmatrix}$, $\\vec c=\\begin{pmatrix} 0 \\\\ 0 \\\\ 1 \\end{pmatrix}$.\n\n$\\vec a\\cdot\\vec b=0=\\vec a\\cdot\\vec c$, aber $\\vec b\\neq\\vec c$. (Beide stehen senkrecht auf $\\vec a$.)"
         }
       ]
     },
     {
       "id": "N5",
-      "titel": "Tandem: Vektoren, Längen, Winkel",
+      "titel": "Tandem: Vektoren und Längen",
       "typ": "wahl",
       "sozialform": "tandem",
-      "dauer_min": 15,
+      "dauer_min": 10,
       "hilfsmittel": "keine",
       "checkliste": [
         "c5",
-        "c6",
-        "c7",
         "c2",
         "c3",
         "c4"
@@ -712,68 +675,8 @@
           "loesung": "$(1 \\mid 3 \\mid 0)$"
         },
         {
-          "id": "N5-7",
-          "label": "7",
-          "partner": "A",
-          "punkte": 2,
-          "afb": "I",
-          "aufgabe": "Stehen $\\begin{pmatrix} 2 \\\\ -1 \\\\ 3 \\end{pmatrix}$ und $\\begin{pmatrix} 4 \\\\ 5 \\\\ -1 \\end{pmatrix}$ senkrecht zueinander?",
-          "tipp": "Skalarprodukt berechnen.",
-          "loesung": "$8-5-3=0$: ja."
-        },
-        {
-          "id": "N5-8",
-          "label": "8",
-          "partner": "B",
-          "punkte": 2,
-          "afb": "I",
-          "aufgabe": "Stehen $\\begin{pmatrix} 1 \\\\ 3 \\\\ -2 \\end{pmatrix}$ und $\\begin{pmatrix} 2 \\\\ -2 \\\\ -1 \\end{pmatrix}$ senkrecht zueinander?",
-          "tipp": "Skalarprodukt berechnen.",
-          "loesung": "$2-6+2=-2\\neq0$: nein."
-        },
-        {
-          "id": "N5-9",
-          "label": "9",
-          "partner": "A",
-          "punkte": 2,
-          "afb": "II",
-          "aufgabe": "Für welches $k$ steht $\\begin{pmatrix} k \\\\ 2 \\\\ -1 \\end{pmatrix}$ senkrecht zu $\\begin{pmatrix} 3 \\\\ 1 \\\\ 4 \\end{pmatrix}$?",
-          "tipp": "Skalarprodukt gleich null setzen.",
-          "loesung": "$3k+2-4=0$, also $k=\\tfrac23$."
-        },
-        {
-          "id": "N5-10",
-          "label": "10",
-          "partner": "B",
-          "punkte": 2,
-          "afb": "II",
-          "aufgabe": "Für welches $k$ steht $\\begin{pmatrix} 1 \\\\ k \\\\ 2 \\end{pmatrix}$ senkrecht zu $\\begin{pmatrix} 4 \\\\ -2 \\\\ 1 \\end{pmatrix}$?",
-          "tipp": "Skalarprodukt gleich null setzen.",
-          "loesung": "$4-2k+2=0$, also $k=3$."
-        },
-        {
-          "id": "N5-11",
-          "label": "11",
-          "partner": "A",
-          "punkte": 2,
-          "afb": "II",
-          "aufgabe": "Welchen Winkel schließen $\\begin{pmatrix} 1 \\\\ -1 \\\\ 0 \\end{pmatrix}$ und $\\begin{pmatrix} 0 \\\\ 1 \\\\ -1 \\end{pmatrix}$ ein?",
-          "tipp": "$\\cos\\varphi=\\dfrac{\\vec a\\cdot\\vec b}{|\\vec a|\\cdot|\\vec b|}$; $\\cos120^\\circ=-0{,}5$.",
-          "loesung": "$\\cos\\varphi=\\dfrac{-1}{\\sqrt2\\cdot\\sqrt2}=-\\dfrac12$, also $\\varphi=120^\\circ$."
-        },
-        {
-          "id": "N5-12",
-          "label": "12",
-          "partner": "B",
-          "punkte": 2,
-          "afb": "II",
-          "aufgabe": "Welchen Winkel schließen $\\begin{pmatrix} 3 \\\\ 0 \\\\ 0 \\end{pmatrix}$ und $\\begin{pmatrix} 1 \\\\ 1 \\\\ 0 \\end{pmatrix}$ ein?",
-          "tipp": "$\\cos\\varphi=\\dfrac{\\vec a\\cdot\\vec b}{|\\vec a|\\cdot|\\vec b|}$; $\\cos45^\\circ=\\tfrac12\\sqrt2$.",
-          "loesung": "$\\cos\\varphi=\\dfrac{3}{3\\cdot\\sqrt2}=\\dfrac{1}{\\sqrt2}$, also $\\varphi=45^\\circ$."
-        },
-        {
           "id": "N5-13",
-          "label": "13",
+          "label": "7",
           "partner": "A",
           "punkte": 2,
           "afb": "II",
@@ -783,7 +686,7 @@
         },
         {
           "id": "N5-14",
-          "label": "14",
+          "label": "8",
           "partner": "B",
           "punkte": 2,
           "afb": "II",
@@ -793,7 +696,7 @@
         },
         {
           "id": "N5-15",
-          "label": "15",
+          "label": "9",
           "partner": "A",
           "punkte": 2,
           "afb": "I",
@@ -803,7 +706,7 @@
         },
         {
           "id": "N5-16",
-          "label": "16",
+          "label": "10",
           "partner": "B",
           "punkte": 2,
           "afb": "I",
@@ -884,7 +787,7 @@
       "titel": "Lage zweier Geraden",
       "typ": "wahl",
       "sozialform": "einzel",
-      "dauer_min": 25,
+      "dauer_min": 20,
       "hilfsmittel": "WTR",
       "checkliste": [
         "c9",
@@ -945,13 +848,6 @@
           "punkte": 1.5,
           "afb": "III",
           "loesung": "$\\begin{pmatrix} 0 \\\\ 1 \\\\ 1 \\end{pmatrix}$ ist kein Vielfaches von $\\begin{pmatrix} 2 \\\\ -1 \\\\ 3 \\end{pmatrix}$ (Zeile I: $0=2k$ verlangt $k=0$, dann wäre der Vektor der Nullvektor) – unabhängig von $q_2$, denn $q_2$ steckt nur im Stützvektor. Also nie parallel.\n\nZeile I und III legen $r=2$ und $s=7$ fest, ohne $q_2$ zu benutzen. Zeile II ist nur für $q_2=-9$ erfüllt; für jeden anderen Wert entsteht eine falsche Aussage: windschief."
-        },
-        {
-          "id": "N7-4",
-          "label": "4",
-          "punkte": 2,
-          "afb": "III",
-          "loesung": "m braucht den Stützpunkt P (P liegt auf g, $r=0$) und einen Richtungsvektor $\\vec w$ mit $\\vec w\\cdot\\begin{pmatrix} 2 \\\\ -1 \\\\ 3 \\end{pmatrix}=0$, z. B. $\\vec w=\\begin{pmatrix} 1 \\\\ 2 \\\\ 0 \\end{pmatrix}$: $2-2+0=0$.\n\n$m:\\ \\vec x=\\begin{pmatrix} 1 \\\\ 0 \\\\ 2 \\end{pmatrix}+s\\cdot\\begin{pmatrix} 1 \\\\ 2 \\\\ 0 \\end{pmatrix}$. m und g haben P gemeinsam und stehen senkrecht zueinander. (Es gibt unendlich viele richtige Lösungen.)"
         }
       ]
     },
@@ -967,9 +863,7 @@
         "c8",
         "c1",
         "c2",
-        "c5",
-        "c6",
-        "c7"
+        "c5"
       ],
       "kategorie": "neu",
       "hinweis": "Im Format des hilfsmittelfreien Teils A der Klausur.",
@@ -992,17 +886,10 @@
         },
         {
           "id": "N8-2a",
-          "label": "2a",
+          "label": "2",
           "punkte": 1,
           "afb": "I",
           "loesung": "$|\\vec a|=\\sqrt{1+4+4}=3$"
-        },
-        {
-          "id": "N8-2b",
-          "label": "2b",
-          "punkte": 2,
-          "afb": "II",
-          "loesung": "$\\vec a\\cdot\\vec b=4+0-6=-2$\n\nDas Skalarprodukt ist nicht null: Die Vektoren stehen nicht senkrecht zueinander. Weil es negativ ist, schließen sie einen stumpfen Winkel ein (größer als $90^\\circ$)."
         },
         {
           "id": "N8-3",
@@ -1030,7 +917,7 @@
           "label": "5",
           "punkte": 2,
           "afb": "III",
-          "loesung": "Falsch. Senkrechte Richtungsvektoren schließen nur Parallelität aus; die Geraden können trotzdem windschief sein.\n\nGegenbeispiel: $g:\\ \\vec x=r\\cdot\\begin{pmatrix} 1 \\\\ 0 \\\\ 0 \\end{pmatrix}$ (die $x_1$-Achse) und $h:\\ \\vec x=\\begin{pmatrix} 0 \\\\ 0 \\\\ 1 \\end{pmatrix}+s\\cdot\\begin{pmatrix} 0 \\\\ 1 \\\\ 0 \\end{pmatrix}$. $\\begin{pmatrix} 1 \\\\ 0 \\\\ 0 \\end{pmatrix}\\cdot\\begin{pmatrix} 0 \\\\ 1 \\\\ 0 \\end{pmatrix}=0$, aber h verläuft in der Höhe $x_3=1$ und trifft die $x_1$-Achse nie (Zeile III: $0=1$)."
+          "loesung": "Falsch. Senkrechte Richtungsvektoren schließen nur Parallelität aus; die Geraden können trotzdem windschief sein.\n\nGegenbeispiel: $g:\\ \\vec x=r\\cdot\\begin{pmatrix} 1 \\\\ 0 \\\\ 0 \\end{pmatrix}$ (die $x_1$-Achse) und $h:\\ \\vec x=\\begin{pmatrix} 0 \\\\ 0 \\\\ 1 \\end{pmatrix}+s\\cdot\\begin{pmatrix} 0 \\\\ 1 \\\\ 0 \\end{pmatrix}$. Die Richtungen der $x_1$- und der $x_2$-Achse stehen senkrecht zueinander, aber h verläuft in der Höhe $x_3=1$ und trifft die $x_1$-Achse nie (Zeile III: $0=1$)."
         }
       ]
     },
@@ -1046,8 +933,7 @@
         "c8",
         "c2",
         "c4",
-        "c5",
-        "c6"
+        "c5"
       ],
       "kategorie": "neu",
       "hinweis": "Jede Lösung enthält genau einen Fehler.",
@@ -1069,36 +955,29 @@
           "loesung": "Die Beträge der Koordinaten wurden addiert. Die Länge folgt aber aus dem Satz des Pythagoras: quadrieren, addieren, Wurzel ziehen.\n\n$\\sqrt{9+16+144}=\\sqrt{169}=13$"
         },
         {
-          "id": "N9-3",
-          "label": "3",
-          "punkte": 1.5,
-          "afb": "II",
-          "loesung": "Die Rechnung stimmt, die Folgerung nicht: Skalarprodukt null bedeutet **senkrecht**.\n\nParallel (kollinear) sind die Vektoren nicht: Zeile I verlangt den Faktor $\\tfrac12$, Zeile II den Faktor $-1$."
-        },
-        {
           "id": "N9-4",
-          "label": "4",
+          "label": "3",
           "punkte": 2,
           "afb": "III",
           "loesung": "Das LGS ist richtig gelöst, aber der Parameter $s$ gehört zu h und wurde in die Gleichung von g eingesetzt.\n\nRichtig: $r=2$ in g: $\\begin{pmatrix} 0 \\\\ 1 \\\\ 1 \\end{pmatrix}+2\\cdot\\begin{pmatrix} 1 \\\\ 2 \\\\ 0 \\end{pmatrix}=\\begin{pmatrix} 2 \\\\ 5 \\\\ 1 \\end{pmatrix}$, Kontrolle mit $s=1$ in h: $\\begin{pmatrix} 3 \\\\ 4 \\\\ -1 \\end{pmatrix}+\\begin{pmatrix} -1 \\\\ 1 \\\\ 2 \\end{pmatrix}=\\begin{pmatrix} 2 \\\\ 5 \\\\ 1 \\end{pmatrix}$.\n\nSchnittpunkt $S(2 \\mid 5 \\mid 1)$"
         },
         {
           "id": "N9-5",
-          "label": "5",
+          "label": "4",
           "punkte": 2,
           "afb": "III",
           "loesung": "„Nicht parallel“ heißt im Raum nicht „schneiden sich“. Die dritte Zeile wurde nicht geprüft.\n\nIII: $2r=1+s$ mit $r=-2$, $s=-1$: $-4\\neq0$ – falsche Aussage.\n\ng und h sind windschief; S liegt zwar auf g, aber nicht auf h."
         },
         {
           "id": "N9-6",
-          "label": "6",
+          "label": "5",
           "punkte": 2,
           "afb": "II",
           "loesung": "Ein $t$ aus einer einzigen Zeile reicht nicht; dasselbe $t$ muss alle drei Zeilen erfüllen.\n\nII: $6=0+3\\cdot2$ – wahr; III: $2=-1+2\\cdot2=3$ – falsch.\n\nP liegt nicht auf g."
         },
         {
           "id": "N9-7",
-          "label": "7",
+          "label": "6",
           "punkte": 1.5,
           "afb": "III",
           "loesung": "Es wurden nur zwei von drei Zeilen geprüft. Zeile III: $-2\\cdot3=-6\\neq6$.\n\nKein Faktor passt in allen drei Zeilen; die Richtungsvektoren sind nicht kollinear. Die Geraden können nicht parallel sein (sie schneiden sich oder sind windschief)."
@@ -1200,7 +1079,6 @@
         "c2",
         "c4",
         "c5",
-        "c6",
         "c8",
         "c9"
       ],
@@ -1238,29 +1116,22 @@
           "loesung": "**C** – $|\\vec a|=\\sqrt{36+4+9}=\\sqrt{49}=7$\n\n*A gewählt?* Die Beträge der Koordinaten addiert. → **N4** Aufgabe 1, **G2** Aufgabe 1\n\n*B gewählt?* Die Wurzel fehlt. → **N4**\n\n*D gewählt?* Erst addiert, dann die Wurzel gezogen; die Koordinaten müssen quadriert werden. → **N4**"
         },
         {
-          "id": "N11-5",
-          "label": "5",
-          "punkte": 1,
-          "afb": "II",
-          "loesung": "**D** – $\\vec a\\cdot\\vec b=2\\cdot3+4\\cdot(-1)+(-1)\\cdot2=6-4-2=0$: Die Vektoren stehen senkrecht zueinander.\n\n*A gewählt?* Komponentenweise multipliziert, aber nicht addiert. → **N4** Aufgabe 3\n\n*B gewählt?* Null bedeutet senkrecht, nicht parallel. → **N4**\n\n*C gewählt?* Vorzeichen übersehen. → **N4**"
-        },
-        {
           "id": "N11-6",
-          "label": "6",
+          "label": "5",
           "punkte": 1,
           "afb": "II",
           "loesung": "**A** – I: $3=t$; II: $-3=3-2t$, $t=3$; III: $7=-1+2t$, $t=4$. Kein $t$ passt in allen drei Zeilen: P liegt nicht auf g.\n\n*B oder C gewählt?* Alle drei Zeilen müssen mit demselben $t$ stimmen. → **N6** Aufgabe 2\n\n*D gewählt?* Auf g liegen unendlich viele Punkte, nicht nur der Stützpunkt. → **N6**"
         },
         {
           "id": "N11-7",
-          "label": "7",
+          "label": "6",
           "punkte": 1,
           "afb": "II",
           "loesung": "**C** – Nicht parallel, und das LGS hat wegen Zeile III keine Lösung: kein gemeinsamer Punkt, also windschief.\n\n*A oder D gewählt?* Die dritte Zeile entscheidet; eine falsche Aussage bedeutet: kein Schnittpunkt. → **N7** Aufgabe 1\n\n*B gewählt?* Parallel wären g und h nur mit kollinearen Richtungsvektoren. → **N7**"
         },
         {
           "id": "N11-8",
-          "label": "8",
+          "label": "7",
           "punkte": 1,
           "afb": "I",
           "loesung": "**B** – Zeile mal Spalte: $2\\cdot3+1\\cdot(-1)=5$, $0\\cdot3+3\\cdot(-1)=-3$, $1\\cdot3+1\\cdot(-1)=2$. Eine $3\\times2$-Matrix mal ein Vektor mit 2 Zeilen ergibt einen Vektor mit 3 Zeilen.\n\n*A gewählt?* Die Matrix muss nicht quadratisch sein; 2 Spalten passen zu 2 Zeilen des Vektors. → **N10** Aufgabe 2\n\n*C gewählt?* Die Produkte einer Zeile müssen addiert werden. → **N10**\n\n*D gewählt?* Das Ergebnis hat so viele Zeilen wie die Matrix. → **N10**"
@@ -1362,8 +1233,6 @@
       "hilfsmittel": "WTR",
       "checkliste": [
         "c5",
-        "c6",
-        "c7",
         "c1",
         "c2",
         "c3",
@@ -1372,7 +1241,7 @@
         "g4"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 2 (Punkte und Vektoren, Längen und Winkel) – am besten nach N4 bis N5.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 2 (Punkte und Vektoren, Längen und Abstände) – am besten nach N4 bis N5.",
       "bild": "img/st_V2.svg",
       "pdf": "pdf/V2_Windmessmast.pdf",
       "aufgaben": [
@@ -1395,7 +1264,7 @@
           "label": "1c",
           "punkte": 2,
           "afb": "II",
-          "loesung": "Mast von S nach unten: $\\overrightarrow{SO}=\\begin{pmatrix} 0 \\\\ 0 \\\\ -80 \\end{pmatrix}$\n\n$\\overrightarrow{SA_1}\\cdot\\overrightarrow{SO}=0+0+6400=6400$\n\n$\\varphi=\\arccos\\dfrac{6400}{\\sqrt{7300}\\cdot80}\\approx\\arccos0{,}9363\\approx20{,}56^\\circ$"
+          "loesung": "Rechtwinkliges Dreieck aus Mast, Boden und Seil. Vom Winkel bei S aus ist $|OA_1|=30$ die Gegenkathete und $|OS|=80$ die Ankathete:\n\n$\\tan\\varphi=\\dfrac{30}{80}$, $\\varphi\\approx20{,}56^\\circ$"
         },
         {
           "id": "V2-1d",
@@ -1409,7 +1278,7 @@
           "label": "2a",
           "punkte": 1,
           "afb": "II",
-          "loesung": "$\\overrightarrow{PQ}=\\begin{pmatrix} 3 \\\\ 4 \\\\ 0 \\end{pmatrix}$. Mast: $\\begin{pmatrix} 3 \\\\ 4 \\\\ 0 \\end{pmatrix}\\cdot\\begin{pmatrix} 0 \\\\ 0 \\\\ 1 \\end{pmatrix}=0$ – senkrecht.\n\nSeil: $\\begin{pmatrix} 3 \\\\ 4 \\\\ 0 \\end{pmatrix}\\cdot\\begin{pmatrix} 30 \\\\ 0 \\\\ -40 \\end{pmatrix}=90\\neq0$ – nicht senkrecht."
+          "loesung": "Dreieck aus O, P und Q: $|OP|=60$, $|PQ|=\\sqrt{9+16}=5$, $|OQ|=\\sqrt{9+16+3600}=\\sqrt{3625}$\n\n$60^2+5^2=3625=|OQ|^2$: Der rechte Winkel liegt bei P, der Ausleger steht senkrecht zum Mast."
         },
         {
           "id": "V2-2b",
@@ -1437,7 +1306,7 @@
           "label": "3",
           "punkte": 3,
           "afb": "III",
-          "loesung": "Nach außen: $\\overrightarrow{SA}=\\begin{pmatrix} 33 \\\\ 0 \\\\ -80 \\end{pmatrix}$, $\\cos\\varphi=\\dfrac{6400}{80\\cdot\\sqrt{7489}}\\approx0{,}9244$, $\\varphi\\approx22{,}42^\\circ$\n\nErdwall: $\\overrightarrow{SA}=\\begin{pmatrix} 30 \\\\ 0 \\\\ -76 \\end{pmatrix}$, $\\cos\\varphi=\\dfrac{6080}{80\\cdot\\sqrt{6676}}\\approx0{,}9302$, $\\varphi\\approx21{,}54^\\circ$\n\nDas Versetzen nach außen vergrößert den Winkel stärker (vorher $20{,}56^\\circ$).\n\nBegründung: Im Seitenriss gilt $\\tan\\varphi=\\dfrac{\\text{Abstand}}{\\text{Höhenunterschied}}$. Der Winkel wird größer, wenn der Abstand wächst oder der Höhenunterschied schrumpft. 3 m sind ein Zehntel des Abstands (30 m), 4 m nur ein Zwanzigstel des Höhenunterschieds (80 m) – deshalb wirkt das Versetzen nach außen stärker."
+          "loesung": "Nach außen: Abstand vom Mast $33\\,\\mathrm m$, Höhenunterschied $80\\,\\mathrm m$: $\\tan\\varphi=\\dfrac{33}{80}$, $\\varphi\\approx22{,}42^\\circ$\n\nErdwall: Abstand $30\\,\\mathrm m$, Höhenunterschied $76\\,\\mathrm m$: $\\tan\\varphi=\\dfrac{30}{76}$, $\\varphi\\approx21{,}54^\\circ$\n\nDas Versetzen nach außen vergrößert den Winkel stärker (vorher $20{,}56^\\circ$).\n\nBegründung: Im Seitenriss gilt $\\tan\\varphi=\\dfrac{\\text{Abstand}}{\\text{Höhenunterschied}}$. Der Winkel wird größer, wenn der Abstand wächst oder der Höhenunterschied schrumpft. 3 m sind ein Zehntel des Abstands (30 m), 4 m nur ein Zwanzigstel des Höhenunterschieds (80 m) – deshalb wirkt das Versetzen nach außen stärker."
         }
       ]
     },
@@ -1452,14 +1321,13 @@
         "c8",
         "c9",
         "c5",
-        "c7",
         "c2",
         "c4",
         "g4",
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 3 (Punkte und Vektoren, Längen und Winkel, Geraden) – am besten nach N6 bis N9.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 3 (Punkte und Vektoren, Längen und Abstände, Geraden) – am besten nach N6 bis N9.",
       "bild": "img/st_V3.svg",
       "pdf": "pdf/V3_Rohrleitungen.pdf",
       "aufgaben": [
@@ -1517,7 +1385,7 @@
           "label": "2b",
           "punkte": 2,
           "afb": "II",
-          "loesung": "$\\overrightarrow{WB}=\\begin{pmatrix} 6 \\\\ 6 \\\\ 0 \\end{pmatrix}$, $\\overrightarrow{P_1P_2}=\\begin{pmatrix} 6 \\\\ 24 \\\\ 0 \\end{pmatrix}$, Skalarprodukt $36+144=180$\n\n$\\varphi=\\arccos\\dfrac{180}{\\sqrt{72}\\cdot\\sqrt{612}}\\approx\\arccos0{,}8575\\approx30{,}96^\\circ$"
+          "loesung": "$\\overrightarrow{WB}=\\begin{pmatrix} 6 \\\\ 6 \\\\ 0 \\end{pmatrix}$, $\\overrightarrow{P_1P_2}=\\begin{pmatrix} 6 \\\\ 24 \\\\ 0 \\end{pmatrix}$, beide waagerecht. In der Draufsicht hat jeder Vektor einen Winkel zur $x_1$-Richtung:\n\n$\\tan\\alpha_1=\\dfrac66$, $\\alpha_1=45^\\circ$; $\\tan\\alpha_2=\\dfrac{24}{6}$, $\\alpha_2\\approx75{,}96^\\circ$\n\nWinkel zwischen den Vektoren: $75{,}96^\\circ-45^\\circ=30{,}96^\\circ$"
         },
         {
           "id": "V3-2c",
@@ -1541,8 +1409,6 @@
         "c8",
         "c9",
         "c5",
-        "c6",
-        "c7",
         "c1",
         "c2",
         "c3",
@@ -1551,7 +1417,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 4 (Punkte und Vektoren, Längen und Winkel, Geraden, Matrizen) – am besten nach N10.",
+      "hinweis": "Vernetzt die Grundlagen mit Phase 1 bis 4 (Punkte und Vektoren, Längen und Abstände, Geraden, Matrizen) – am besten nach N10.",
       "bild": "img/st_V4.svg",
       "pdf": "pdf/V4_Komplexaufgabe_Traversen.pdf",
       "aufgaben": [
@@ -1574,7 +1440,7 @@
           "label": "1c",
           "punkte": 2,
           "afb": "II",
-          "loesung": "Die Strebe steigt auf $\\sqrt{61}\\,\\mathrm m$ Länge um $3\\,\\mathrm m$; im rechtwinkligen Dreieck aus Strebe, Höhe und Bodenstrecke AC gilt:\n\n$\\sin\\alpha=\\dfrac{3}{\\sqrt{61}}\\approx0{,}3841$, $\\alpha\\approx22{,}59^\\circ$\n\nGleichwertig mit dem Skalarprodukt: Winkel zwischen $\\overrightarrow{AG}$ und $\\overrightarrow{AC}=\\begin{pmatrix} -4 \\\\ 6 \\\\ 0 \\end{pmatrix}$: $\\cos\\alpha=\\dfrac{52}{\\sqrt{61}\\cdot\\sqrt{52}}$."
+          "loesung": "Die Strebe steigt auf $\\sqrt{61}\\,\\mathrm m$ Länge um $3\\,\\mathrm m$; im rechtwinkligen Dreieck aus Strebe, Höhe und Bodenstrecke AC gilt:\n\n$\\sin\\alpha=\\dfrac{3}{\\sqrt{61}}\\approx0{,}3841$, $\\alpha\\approx22{,}59^\\circ$\n\nGleichwertig mit $|\\overrightarrow{AC}|=\\sqrt{52}$: $\\cos\\alpha=\\dfrac{\\sqrt{52}}{\\sqrt{61}}$."
         },
         {
           "id": "V4-1d",
@@ -1602,7 +1468,7 @@
           "label": "2c",
           "punkte": 2,
           "afb": "II",
-          "loesung": "$\\vec u\\cdot\\vec v=9-1+4=12$, $|\\vec u|=|\\vec v|=\\sqrt{14}$: $\\varphi=\\arccos\\dfrac{12}{14}\\approx31{,}00^\\circ$\n\n$\\vec u\\cdot\\overrightarrow{EF}=\\begin{pmatrix} -3 \\\\ 1 \\\\ -2 \\end{pmatrix}\\cdot\\begin{pmatrix} 0 \\\\ 6 \\\\ 0 \\end{pmatrix}=6\\neq0$: nicht senkrecht."
+          "loesung": "$|\\overrightarrow{L_1X}|=|\\vec u|=\\sqrt{14}$, $|\\overrightarrow{L_2X}|=|\\vec v|=\\sqrt{14}$, $|\\overrightarrow{L_1L_2}|=2$: gleichschenkliges Dreieck. Die Höhe halbiert die Basis und den Winkel bei X:\n\n$\\sin\\dfrac{\\varphi}{2}=\\dfrac{1}{\\sqrt{14}}$, $\\varphi\\approx2\\cdot15{,}50^\\circ=31{,}00^\\circ$\n\nRechter Winkel bei $L_1$? $14+2^2=18\\neq14$: nicht senkrecht."
         },
         {
           "id": "V4-2d",
@@ -1674,8 +1540,6 @@
         "c10",
         "c9",
         "c8",
-        "c7",
-        "c6",
         "c5",
         "c4",
         "c3",
@@ -1688,7 +1552,7 @@
         "g1"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Wie in der Klausur: 90 Minuten, zuerst Teil A (Aufgabe 1 bis 3) ohne Hilfsmittel, danach Teil B (Aufgabe 4 und 5) mit WTR und IQB-Formeldokument. Lösungswege vollständig aufschreiben. Erst danach die Lösungen freischalten. Vernetzt die Grundlagen mit Phase 1 bis 4 (Punkte und Vektoren, Längen und Winkel, Geraden, Matrizen) – am besten ganz am Ende.",
+      "hinweis": "Wie in der Klausur: 90 Minuten, zuerst Teil A (Aufgabe 1 und 2) ohne Hilfsmittel, danach Teil B (Aufgabe 3 und 4) mit WTR und IQB-Formeldokument. Lösungswege vollständig aufschreiben. Erst danach die Lösungen freischalten. Vernetzt die Grundlagen mit Phase 1 bis 4 (Punkte und Vektoren, Längen und Abstände, Geraden, Matrizen) – am besten ganz am Ende.",
       "bild": "img/st_V5.svg",
       "pdf": "pdf/V5_Probeklausur.pdf",
       "aufgaben": [
@@ -1707,134 +1571,120 @@
           "loesung": "Der Abstand 9 ist das $\\frac96=1{,}5$-Fache von $|\\overrightarrow{AB}|$; C liegt von A aus hinter B, also $\\overrightarrow{AC}=1{,}5\\cdot\\overrightarrow{AB}=\\begin{pmatrix} 3 \\\\ 6 \\\\ -6 \\end{pmatrix}$ (1 P).\n\n$\\vec c=\\vec a+1{,}5\\cdot\\overrightarrow{AB}=\\begin{pmatrix} -1 \\\\ 2 \\\\ 3 \\end{pmatrix}+\\begin{pmatrix} 3 \\\\ 6 \\\\ -6 \\end{pmatrix}=\\begin{pmatrix} 2 \\\\ 8 \\\\ -3 \\end{pmatrix}$, also $C(2 \\mid 8 \\mid -3)$ (1 P).\n\nKontrolle: $|\\overrightarrow{AC}|=\\sqrt{9+36+36}=9$. (Mit $-1{,}5$ läge der Punkt auf der anderen Seite von A, also nicht hinter B.)"
         },
         {
-          "id": "V5-2a",
-          "label": "2a",
-          "punkte": 2,
-          "afb": "I",
-          "loesung": "$\\vec u\\cdot\\vec v=2k-4+2k=4k-4$ (1 P)\n\n$4k-4=0 \\Leftrightarrow k=1$. Für $k=1$ stehen die Vektoren senkrecht zueinander (1 P)."
-        },
-        {
-          "id": "V5-2b",
-          "label": "2b",
-          "punkte": 2,
-          "afb": "III",
-          "loesung": "Ansatz $\\vec w=\\begin{pmatrix} w_1 \\\\ w_2 \\\\ w_3 \\end{pmatrix}$: $\\vec u\\cdot\\vec w=2w_1-w_2+k\\cdot w_3=0$ muss für jedes $k$ gelten. Das geht nur mit $w_3=0$ und $w_2=2w_1$, z. B. $\\vec w=\\begin{pmatrix} 1 \\\\ 2 \\\\ 0 \\end{pmatrix}$ (1 P).\n\nBegründung: $\\vec u\\cdot\\vec w=2\\cdot1+(-1)\\cdot2+k\\cdot0=0$ – unabhängig von $k$. Jedes Vielfache $t\\cdot\\begin{pmatrix} 1 \\\\ 2 \\\\ 0 \\end{pmatrix}$ mit $t\\neq0$ ist ebenfalls richtig (1 P)."
-        },
-        {
           "id": "V5-3a",
-          "label": "3a",
+          "label": "2a",
           "punkte": 1,
           "afb": "I",
           "loesung": "I: $0=2+r$, also $r=-2$; II: $-2=2+2r$, also $r=-2$; III: $3=1-r$, also $r=-2$. Alle drei Zeilen liefern $r=-2$: P liegt auf g."
         },
         {
           "id": "V5-3b",
-          "label": "3b",
+          "label": "2b",
           "punkte": 3,
           "afb": "II",
           "loesung": "Die Richtungsvektoren sind nicht kollinear (aus $1=-2t$ folgt $t=-\\frac12$, aber $2\\neq-\\frac12$), g und h sind also nicht parallel (1 P).\n\nLGS: I: $2+r=5-2s$, II: $2+2r=3+s$, III: $1-r=-2+2s$. Aus I und II: $r=3-2s$ und $8-4s=3+s$, also $s=1$, $r=1$ (1 P).\n\nProbe in III: $1-1=0$ und $-2+2=0$ – wahr. g und h schneiden sich in $S(3 \\mid 4 \\mid 0)$ (1 P)."
         },
         {
           "id": "V5-4a",
-          "label": "4a",
+          "label": "3a",
           "punkte": 2,
           "afb": "I",
           "loesung": "$A(0 \\mid 0 \\mid -60)$: A liegt auf der $x_3$-Achse, $60\\,\\mathrm m$ unter O (1 P).\n\n$\\overrightarrow{AB}=\\begin{pmatrix} 48 \\\\ 36 \\\\ 0 \\end{pmatrix}$, $|\\overrightarrow{AB}|=\\sqrt{48^2+36^2}=60$: Gang 1 ist $60\\,\\mathrm m$ lang (1 P)."
         },
         {
           "id": "V5-4b",
-          "label": "4b",
+          "label": "3b",
           "punkte": 2,
           "afb": "I",
           "loesung": "$g:\\ \\vec x=\\begin{pmatrix} 0 \\\\ 0 \\\\ -60 \\end{pmatrix}+s\\cdot\\begin{pmatrix} 4 \\\\ 3 \\\\ 0 \\end{pmatrix}$ (Richtungsvektor $\\frac{1}{12}\\overrightarrow{AB}$; auch $\\overrightarrow{AB}$ selbst ist richtig) (1 P)\n\nPunktprobe mit h: I: $100=160-6r$, also $r=10$; II: $10=-10+2r$, also $r=10$; III: $-30=-3r$, also $r=10$. M liegt auf h und mit $r=10>0$ unterhalb von E, also in Gang 2 (1 P)."
         },
         {
           "id": "V5-4c",
-          "label": "4c",
+          "label": "3c",
           "punkte": 3,
           "afb": "II",
           "loesung": "Die Richtungsvektoren $\\begin{pmatrix} 4 \\\\ 3 \\\\ 0 \\end{pmatrix}$ und $\\begin{pmatrix} -6 \\\\ 2 \\\\ -3 \\end{pmatrix}$ sind nicht kollinear (dritte Koordinate), g und h sind nicht parallel (1 P).\n\nLGS: I: $4s=160-6r$, II: $3s=-10+2r$, III: $-60=-3r$. Aus III: $r=20$; aus I: $4s=40$, $s=10$; Probe in II: $30=-10+40$ – wahr (1 P).\n\nTreffpunkt $T(40 \\mid 30 \\mid -60)$. Wegen $0\\le s=10\\le12$ liegt T zwischen A und B, also tatsächlich in Gang 1 (1 P)."
         },
         {
           "id": "V5-4d",
-          "label": "4d",
+          "label": "3d",
           "punkte": 1,
           "afb": "I",
           "loesung": "$\\overrightarrow{ET}=\\begin{pmatrix} -120 \\\\ 40 \\\\ -60 \\end{pmatrix}=20\\cdot\\begin{pmatrix} -6 \\\\ 2 \\\\ -3 \\end{pmatrix}$, $|\\overrightarrow{ET}|=20\\cdot\\sqrt{36+4+9}=20\\cdot7=140$: Gang 2 ist $140\\,\\mathrm m$ lang."
         },
         {
           "id": "V5-4e",
-          "label": "4e",
+          "label": "3e",
           "punkte": 2,
           "afb": "II",
-          "loesung": "Winkel zwischen den Richtungsvektoren: $\\cos\\alpha=\\dfrac{\\begin{pmatrix} 4 \\\\ 3 \\\\ 0 \\end{pmatrix}\\cdot\\begin{pmatrix} -6 \\\\ 2 \\\\ -3 \\end{pmatrix}}{5\\cdot7}=\\dfrac{-24+6+0}{35}=-\\dfrac{18}{35}$, $\\alpha\\approx120{,}95^\\circ$ (1 P).\n\nDie Gänge bilden in T zwei Winkel, die sich zu $180^\\circ$ ergänzen; der spitze ist $180^\\circ-120{,}95^\\circ\\approx59{,}05^\\circ$ (1 P)."
+          "loesung": "Rechtwinkliges Dreieck: Auf der Länge $140\\,\\mathrm m$ (Hypotenuse) fällt Gang 2 um $60\\,\\mathrm m$ (Gegenkathete): $\\sin\\alpha=\\dfrac{60}{140}$ (1 P).\n\n$\\alpha\\approx25{,}38^\\circ$ (1 P)"
         },
         {
           "id": "V5-4f",
-          "label": "4f",
+          "label": "3f",
           "punkte": 3,
           "afb": "II",
-          "loesung": "$\\begin{pmatrix} 4 \\\\ 3 \\\\ 0 \\end{pmatrix}\\cdot\\begin{pmatrix} 3 \\\\ -4 \\\\ 0 \\end{pmatrix}=12-12+0=0$: Gang 3 steht senkrecht auf Gang 1 (1 P).\n\nGang 3: $k:\\ \\vec x=\\begin{pmatrix} 0 \\\\ 0 \\\\ -60 \\end{pmatrix}+t\\cdot\\begin{pmatrix} 3 \\\\ -4 \\\\ 0 \\end{pmatrix}$; $\\vec w$ und $\\begin{pmatrix} -6 \\\\ 2 \\\\ -3 \\end{pmatrix}$ sind nicht kollinear, k und h sind nicht parallel (1 P).\n\nLGS: I: $3t=160-6r$, II: $-4t=-10+2r$, III: $-60=-3r$. Aus III: $r=20$; I liefert $t=\\frac{40}{3}$, II liefert $t=-7{,}5$ – Widerspruch. Gang 3 und Gang 2 sind windschief, sie treffen sich nicht (1 P)."
+          "loesung": "Pythagoras mit den Richtungen von A aus: $|\\begin{pmatrix} 4 \\\\ 3 \\\\ 0 \\end{pmatrix}|=5$, $|\\begin{pmatrix} 3 \\\\ -4 \\\\ 0 \\end{pmatrix}|=5$, Abstand der Endpunkte $|\\begin{pmatrix} 1 \\\\ 7 \\\\ 0 \\end{pmatrix}|=\\sqrt{50}$. $5^2+5^2=50$: rechter Winkel bei A, Gang 3 steht senkrecht auf Gang 1 (1 P).\n\nGang 3: $k:\\ \\vec x=\\begin{pmatrix} 0 \\\\ 0 \\\\ -60 \\end{pmatrix}+t\\cdot\\begin{pmatrix} 3 \\\\ -4 \\\\ 0 \\end{pmatrix}$; $\\vec w$ und $\\begin{pmatrix} -6 \\\\ 2 \\\\ -3 \\end{pmatrix}$ sind nicht kollinear, k und h sind nicht parallel (1 P).\n\nLGS: I: $3t=160-6r$, II: $-4t=-10+2r$, III: $-60=-3r$. Aus III: $r=20$; I liefert $t=\\frac{40}{3}$, II liefert $t=-7{,}5$ – Widerspruch. Gang 3 und Gang 2 sind windschief, sie treffen sich nicht (1 P)."
         },
         {
           "id": "V5-4g",
-          "label": "4g",
+          "label": "3g",
           "punkte": 2,
           "afb": "II",
           "loesung": "Gang 4: $\\vec x=\\begin{pmatrix} 48 \\\\ 36 \\\\ -60 \\end{pmatrix}+r\\cdot\\begin{pmatrix} -6 \\\\ 2 \\\\ -3 \\end{pmatrix}$. Oberfläche: $-60-3r=0$, also $r=-20$, Punkt $Q(168 \\mid -4 \\mid 0)$ (1 P).\n\nDie Straße besteht aus den Punkten $(x_1 \\mid -10 \\mid 0)$. Q hat $x_2=-4\\neq-10$ und liegt nicht an der Straße, sondern $6\\,\\mathrm m$ weiter nördlich (1 P)."
         },
         {
           "id": "V5-4h",
-          "label": "4h",
+          "label": "3h",
           "punkte": 4,
           "afb": "III",
           "loesung": "Startpunkt $S(e \\mid -10 \\mid 0)$. Höhenunterschied zu T: $60\\,\\mathrm m$. Für höchstens $15^\\circ$ braucht man die waagerechte Entfernung $d$ mit $\\tan15^\\circ=\\frac{60}{d}$, also $d\\ge\\frac{60}{\\tan15^\\circ}\\approx223{,}92\\,\\mathrm m$ (1 P).\n\nWaagerechte Entfernung von S zu T (Pythagoras in der Draufsicht): $d=\\sqrt{(e-40)^2+40^2}$ (1 P).\n\n$(e-40)^2+1600\\ge223{,}92^2$ ergibt $|e-40|\\ge220{,}32$; östlich von E (also $e>160$) heißt das $e\\ge260{,}32$. Der Stollen beginnt frühestens bei $(260{,}32 \\mid -10 \\mid 0)$, gut $100\\,\\mathrm m$ östlich von E (1 P).\n\nLänge dann $\\sqrt{223{,}92^2+60^2}=\\frac{60}{\\sin15^\\circ}\\approx231{,}82\\,\\mathrm m$, also etwa $92\\,\\mathrm m$ länger als Gang 2 (1 P)."
         },
         {
           "id": "V5-5a",
-          "label": "5a",
+          "label": "4a",
           "punkte": 2,
           "afb": "I",
           "loesung": "$A=\\begin{pmatrix} 10 & 0 & 5 \\\\ 2 & 9 & 3 \\\\ 4 & 5 & 2 \\end{pmatrix}$ (1 P)\n\nEin Strauß einer Sorte steht in einer **Spalte** von A; man addiert die Einträge der Spalte: F $10+2+4=16$, K $0+9+5=14$, M $5+3+2=10$ Teile (1 P)."
         },
         {
           "id": "V5-5b",
-          "label": "5b",
+          "label": "4b",
           "punkte": 2,
           "afb": "I",
           "loesung": "$\\vec x=\\begin{pmatrix} 20 \\\\ 15 \\\\ 30 \\end{pmatrix}$ (1 P)\n\n$\\vec y=\\begin{pmatrix} 10 & 0 & 5 \\\\ 2 & 9 & 3 \\\\ 4 & 5 & 2 \\end{pmatrix}\\cdot\\begin{pmatrix} 20 \\\\ 15 \\\\ 30 \\end{pmatrix}=\\begin{pmatrix} 350 \\\\ 265 \\\\ 215 \\end{pmatrix}$: 350 Tulpen, 265 Rosen und 215 Zweige Grün (1 P)."
         },
         {
           "id": "V5-5c",
-          "label": "5c",
+          "label": "4c",
           "punkte": 2,
           "afb": "II",
-          "loesung": "Kosten $=\\vec p\\cdot\\vec y$ (Skalarprodukt) (1 P):\n\n$0{,}6\\cdot350+1{,}2\\cdot265+0{,}4\\cdot215=210+318+86=614$. Die Blumen kosten 614 € (1 P)."
+          "loesung": "Jeden Preis mit der zugehörigen Menge multiplizieren und alles addieren (1 P):\n\n$0{,}6\\cdot350+1{,}2\\cdot265+0{,}4\\cdot215=210+318+86=614$. Das Material kostet 614 € (1 P)."
         },
         {
           "id": "V5-5d",
-          "label": "5d",
+          "label": "4d",
           "punkte": 3,
           "afb": "III",
           "loesung": "Die Kosten eines Straußes erhält man, wenn man die Spalte der Sorte mit $\\vec p$ multipliziert. In einer Matrix-Vektor-Multiplikation werden aber Zeilen mit dem Vektor multipliziert – man braucht also die transponierte Matrix $A^T$ (Zeilen: Sorten, Spalten: Blumen) (1 P).\n\n$A^T\\cdot\\vec p=\\begin{pmatrix} 10 & 2 & 4 \\\\ 0 & 9 & 5 \\\\ 5 & 3 & 2 \\end{pmatrix}\\cdot\\begin{pmatrix} 0{,}6 \\\\ 1{,}2 \\\\ 0{,}4 \\end{pmatrix}=\\begin{pmatrix} 10 \\\\ 12{,}8 \\\\ 7{,}4 \\end{pmatrix}$: F kostet 10,00 €, K 12,80 € und M 7,40 € (1 P).\n\nPrüfung: $20\\cdot10+15\\cdot12{,}8+30\\cdot7{,}4=200+192+222=614$ – dasselbe Ergebnis wie in c) (1 P)."
         },
         {
           "id": "V5-5e",
-          "label": "5e",
+          "label": "4e",
           "punkte": 2,
           "afb": "II",
           "loesung": "$D=\\begin{pmatrix} 0 & 0 & 0 \\\\ 0 & 0 & -1 \\\\ 0 & 0 & 2 \\end{pmatrix}$: Nur die Spalte M ändert sich (Rosen $-1$, Grün $+2$), alle anderen Einträge sind 0 (1 P).\n\nKostenänderung: $0{,}6\\cdot0+1{,}2\\cdot(-1)+0{,}4\\cdot2=-0{,}40$. Ein Strauß Mini wird um 0,40 € billiger (7,00 € statt 7,40 €) (1 P)."
         },
         {
           "id": "V5-5f",
-          "label": "5f",
+          "label": "4f",
           "punkte": 1,
           "afb": "I",
           "loesung": "$1{,}25\\cdot\\vec p=\\begin{pmatrix} 0{,}75 \\\\ 1{,}5 \\\\ 0{,}5 \\end{pmatrix}$; Kosten $0{,}75\\cdot350+1{,}5\\cdot265+0{,}5\\cdot215=262{,}5+397{,}5+107{,}5=767{,}5$, also 767,50 € (das 1,25-Fache von 614 €)."
         },
         {
           "id": "V5-5g",
-          "label": "5g",
+          "label": "4g",
           "punkte": 2,
           "afb": "II",
           "loesung": "$B=\\begin{pmatrix} 10 & 0 & 5 & 6 \\\\ 2 & 9 & 3 & 4 \\\\ 4 & 5 & 2 & 3 \\end{pmatrix}$, Format $3\\times4$ (neue vierte Spalte) (1 P)\n\n$B\\cdot\\begin{pmatrix} 20 \\\\ 15 \\\\ 30 \\\\ 10 \\end{pmatrix}=\\begin{pmatrix} 410 \\\\ 305 \\\\ 245 \\end{pmatrix}$: 410 Tulpen, 305 Rosen, 245 Zweige Grün. Der Vektor braucht jetzt vier Komponenten, weil B vier Spalten hat (1 P)."

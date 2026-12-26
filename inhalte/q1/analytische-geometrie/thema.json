@@ -71,7 +71,8 @@
     },
     {
       "id": "c11",
-      "text": "Geraden- und Ebenenscharen untersuchen"
+      "text": "Geraden- und Ebenenscharen untersuchen (Q2)",
+      "spaeter": true
     },
     {
       "id": "c12",
@@ -129,12 +130,12 @@
     },
     {
       "id": "p4",
-      "name": "Scharen und Anwendungen",
-      "untertitel": "Parameter und Sachkontexte",
+      "name": "Anwendungen",
+      "untertitel": "Sachkontexte im Raum",
       "farbe": "rot",
       "checkliste": [
-        "c11",
-        "c12"
+        "c12",
+        "c11"
       ]
     }
   ],
@@ -539,6 +540,183 @@
           "punkte": 2,
           "afb": "III",
           "loesung": "Von oben gesehen ist das Seil der Vektor $\\begin{pmatrix} 8 \\\\ 14 \\\\ 0 \\end{pmatrix}$ mit der Länge $\\sqrt{64+196}=\\sqrt{260}\\approx16{,}12$, also etwa $16{,}1\\,\\mathrm{dm}$ – etwas mehr als $16\\,\\mathrm{dm}$. Die Aussage stimmt nicht genau.\n\nGrund: Von oben gesehen zeigt das Seil nicht genau in Fahrtrichtung, denn $\\begin{pmatrix} 8 \\\\ 14 \\\\ 0 \\end{pmatrix}$ ist kein Vielfaches von $\\begin{pmatrix} 5 \\\\ 12 \\\\ 0 \\end{pmatrix}$ – das Kind geht etwas seitlich versetzt. Die Projektion auf $\\vec v$ zählt nur den Anteil in Fahrtrichtung. Die Aussage gilt nur, wenn das Seil von oben gesehen genau in Fahrtrichtung zeigt.\n\nWie weit seitlich? Das Seil setzt sich aus $16\\,\\mathrm{dm}$ in Fahrtrichtung, $8\\,\\mathrm{dm}$ nach oben und einem seitlichen Versatz $s$ zusammen, die paarweise senkrecht stehen: $18^2=16^2+8^2+s^2$, also $s^2=4$ und $s=2\\,\\mathrm{dm}$. Der Versatz ist klein, deshalb liegen beide Werte nahe beieinander.\n\nBewertung: 1 P für die Vergleichsrechnung ($\\sqrt{260}\\neq16$), 1 P für das Urteil mit der Begründung „seitlicher Versatz“."
+        }
+      ]
+    },
+    {
+      "id": "N13",
+      "titel": "Skalarprodukt: senkrecht und Winkel",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 35,
+      "hilfsmittel": "WTR",
+      "checkliste": [
+        "c2"
+      ],
+      "kategorie": "neu",
+      "hinweis": "Formeldokument zugelassen. Aufgabe 1, 2, 6, 7 und 8 lösen Sie ohne Taschenrechner.",
+      "bild": "img/st_N13.svg",
+      "pdf": "pdf/N13_Skalarprodukt.pdf",
+      "aufgaben": [
+        {
+          "id": "N13-1a",
+          "label": "1a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$\\vec u\\circ\\vec v=4+2-6=0$: $\\vec u\\perp\\vec v$.\n\n$\\vec u\\circ\\vec w=8-3-2=3\\neq0$: nicht senkrecht."
+        },
+        {
+          "id": "N13-1b",
+          "label": "1b",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "$\\vec d\\circ\\vec c=10+3e-4=0$, also $3e=-6$ und $e=-2$."
+        },
+        {
+          "id": "N13-2",
+          "label": "2",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "$\\vec a\\circ\\vec b=4+0-6=-2$\n\nDas Skalarprodukt ist nicht null: Die Vektoren stehen nicht senkrecht zueinander. Weil es negativ ist, schließen sie einen stumpfen Winkel ein (größer als $90^\\circ$)."
+        },
+        {
+          "id": "N13-3a",
+          "label": "3a",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "$\\overrightarrow{AB}=\\begin{pmatrix} 2 \\\\ 3 \\\\ 6 \\end{pmatrix}$, $\\overrightarrow{AC}=\\begin{pmatrix} 6 \\\\ 2 \\\\ -3 \\end{pmatrix}$, $\\overrightarrow{BC}=\\begin{pmatrix} 4 \\\\ -1 \\\\ -9 \\end{pmatrix}$\n\nSkalarprodukt: $\\overrightarrow{AB}\\circ\\overrightarrow{AC}=12+6-18=0$, also stehen die Seiten AB und AC senkrecht aufeinander.\n\nPythagoras: $|\\overrightarrow{AB}|^2+|\\overrightarrow{AC}|^2=49+49=98=|\\overrightarrow{BC}|^2$."
+        },
+        {
+          "id": "N13-3b",
+          "label": "3b",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "$\\overrightarrow{BA}=\\begin{pmatrix} -2 \\\\ -3 \\\\ -6 \\end{pmatrix}$, $\\overrightarrow{BC}=\\begin{pmatrix} 4 \\\\ -1 \\\\ -9 \\end{pmatrix}$, $\\overrightarrow{BA}\\circ\\overrightarrow{BC}=-8+3+54=49$\n\n$\\cos\\beta=\\dfrac{49}{7\\cdot\\sqrt{98}}\\approx0{,}7071$, also $\\beta=45^\\circ$"
+        },
+        {
+          "id": "N13-4",
+          "label": "4",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "m braucht den Stützpunkt P (P liegt auf g, $r=0$) und einen Richtungsvektor $\\vec w$ mit $\\vec w\\circ\\begin{pmatrix} 2 \\\\ -1 \\\\ 3 \\end{pmatrix}=0$, z. B. $\\vec w=\\begin{pmatrix} 1 \\\\ 2 \\\\ 0 \\end{pmatrix}$: $2-2+0=0$.\n\n$m:\\ \\vec x=\\begin{pmatrix} 1 \\\\ 0 \\\\ 2 \\end{pmatrix}+s\\cdot\\begin{pmatrix} 1 \\\\ 2 \\\\ 0 \\end{pmatrix}$. m und g haben P gemeinsam und stehen senkrecht zueinander. (Es gibt unendlich viele richtige Lösungen.)"
+        },
+        {
+          "id": "N13-5",
+          "label": "5",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "$\\cos\\alpha=\\dfrac{\\vec u\\circ\\vec v}{|\\vec u|\\cdot|\\vec v|}=\\dfrac{-24+6+0}{5\\cdot7}=-\\dfrac{18}{35}$, $\\alpha\\approx120{,}95^\\circ$\n\nDie Gänge bilden am Treffpunkt zwei Winkel, die sich zu $180^\\circ$ ergänzen; der spitze ist $180^\\circ-120{,}95^\\circ=59{,}05^\\circ$."
+        },
+        {
+          "id": "N13-6",
+          "label": "6",
+          "punkte": 1.5,
+          "afb": "II",
+          "loesung": "Die Rechnung stimmt, die Folgerung nicht: Skalarprodukt null bedeutet **senkrecht**.\n\nParallel (kollinear) sind die Vektoren nicht: Zeile I verlangt den Faktor $\\tfrac12$, Zeile II den Faktor $-1$."
+        },
+        {
+          "id": "N13-7a",
+          "label": "7a",
+          "punkte": 1,
+          "afb": "III",
+          "loesung": "Im Wesentlichen richtig. Im Bruch $\\dfrac{\\vec a\\circ\\vec b}{|\\vec a|\\cdot|\\vec b|}$ ist der Nenner positiv; ist der Zähler negativ, ist $\\cos\\varphi<0$ und damit $90^\\circ<\\varphi\\le180^\\circ$.\n\nSonderfall: Sind $\\vec a$ und $\\vec b$ entgegengesetzt gerichtet (z. B. $\\vec b=-\\vec a$), ist $\\varphi=180^\\circ$ – ein gestreckter, streng genommen kein stumpfer Winkel."
+        },
+        {
+          "id": "N13-7b",
+          "label": "7b",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "Falsch – man darf nicht „durch $\\vec a$ teilen“. Gegenbeispiel: $\\vec a=\\begin{pmatrix} 1 \\\\ 0 \\\\ 0 \\end{pmatrix}$, $\\vec b=\\begin{pmatrix} 0 \\\\ 1 \\\\ 0 \\end{pmatrix}$, $\\vec c=\\begin{pmatrix} 0 \\\\ 0 \\\\ 1 \\end{pmatrix}$.\n\n$\\vec a\\circ\\vec b=0=\\vec a\\circ\\vec c$, aber $\\vec b\\neq\\vec c$. (Beide stehen senkrecht auf $\\vec a$.)"
+        },
+        {
+          "id": "N13-8a",
+          "label": "8a",
+          "punkte": 2,
+          "afb": "I",
+          "loesung": "$\\vec u\\circ\\vec v=2k-4+2k=4k-4$\n\n$4k-4=0 \\Leftrightarrow k=1$"
+        },
+        {
+          "id": "N13-8b",
+          "label": "8b",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "Ansatz $\\vec w=\\begin{pmatrix} w_1 \\\\ w_2 \\\\ w_3 \\end{pmatrix}$: $\\vec u\\circ\\vec w=2w_1-w_2+k\\cdot w_3=0$ muss für jedes $k$ gelten. Das geht nur mit $w_3=0$ und $w_2=2w_1$, z. B. $\\vec w=\\begin{pmatrix} 1 \\\\ 2 \\\\ 0 \\end{pmatrix}$.\n\nBegründung: $\\vec u\\circ\\vec w=2\\cdot1+(-1)\\cdot2+k\\cdot0=0$ – unabhängig von $k$. Jedes Vielfache $t\\cdot\\begin{pmatrix} 1 \\\\ 2 \\\\ 0 \\end{pmatrix}$ mit $t\\neq0$ ist ebenfalls richtig."
+        }
+      ]
+    },
+    {
+      "id": "N14",
+      "titel": "Tandem: Skalarprodukt",
+      "typ": "wahl",
+      "sozialform": "tandem",
+      "dauer_min": 10,
+      "hilfsmittel": "ohne",
+      "checkliste": [
+        "c2"
+      ],
+      "kategorie": "neu",
+      "bild": "img/st_N14.svg",
+      "pdf_optional": true,
+      "aufgaben": [
+        {
+          "id": "N14-1",
+          "label": "1",
+          "partner": "A",
+          "punkte": 2,
+          "afb": "I",
+          "aufgabe": "Stehen $\\begin{pmatrix} 2 \\\\ -1 \\\\ 3 \\end{pmatrix}$ und $\\begin{pmatrix} 4 \\\\ 5 \\\\ -1 \\end{pmatrix}$ senkrecht zueinander?",
+          "tipp": "Skalarprodukt berechnen.",
+          "loesung": "$8-5-3=0$: ja."
+        },
+        {
+          "id": "N14-2",
+          "label": "2",
+          "partner": "B",
+          "punkte": 2,
+          "afb": "I",
+          "aufgabe": "Stehen $\\begin{pmatrix} 1 \\\\ 3 \\\\ -2 \\end{pmatrix}$ und $\\begin{pmatrix} 2 \\\\ -2 \\\\ -1 \\end{pmatrix}$ senkrecht zueinander?",
+          "tipp": "Skalarprodukt berechnen.",
+          "loesung": "$2-6+2=-2\\neq0$: nein."
+        },
+        {
+          "id": "N14-3",
+          "label": "3",
+          "partner": "A",
+          "punkte": 2,
+          "afb": "II",
+          "aufgabe": "Für welches $k$ steht $\\begin{pmatrix} k \\\\ 2 \\\\ -1 \\end{pmatrix}$ senkrecht zu $\\begin{pmatrix} 3 \\\\ 1 \\\\ 4 \\end{pmatrix}$?",
+          "tipp": "Skalarprodukt gleich null setzen.",
+          "loesung": "$3k+2-4=0$, also $k=\\tfrac23$."
+        },
+        {
+          "id": "N14-4",
+          "label": "4",
+          "partner": "B",
+          "punkte": 2,
+          "afb": "II",
+          "aufgabe": "Für welches $k$ steht $\\begin{pmatrix} 1 \\\\ k \\\\ 2 \\end{pmatrix}$ senkrecht zu $\\begin{pmatrix} 4 \\\\ -2 \\\\ 1 \\end{pmatrix}$?",
+          "tipp": "Skalarprodukt gleich null setzen.",
+          "loesung": "$4-2k+2=0$, also $k=3$."
+        },
+        {
+          "id": "N14-5",
+          "label": "5",
+          "partner": "A",
+          "punkte": 2,
+          "afb": "II",
+          "aufgabe": "Welchen Winkel schließen $\\begin{pmatrix} 1 \\\\ -1 \\\\ 0 \\end{pmatrix}$ und $\\begin{pmatrix} 0 \\\\ 1 \\\\ -1 \\end{pmatrix}$ ein?",
+          "tipp": "$\\cos\\varphi=\\dfrac{\\vec a\\circ\\vec b}{|\\vec a|\\cdot|\\vec b|}$; $\\cos120^\\circ=-0{,}5$.",
+          "loesung": "$\\cos\\varphi=\\dfrac{-1}{\\sqrt2\\cdot\\sqrt2}=-\\dfrac12$, also $\\varphi=120^\\circ$."
+        },
+        {
+          "id": "N14-6",
+          "label": "6",
+          "partner": "B",
+          "punkte": 2,
+          "afb": "II",
+          "aufgabe": "Welchen Winkel schließen $\\begin{pmatrix} 3 \\\\ 0 \\\\ 0 \\end{pmatrix}$ und $\\begin{pmatrix} 1 \\\\ 1 \\\\ 0 \\end{pmatrix}$ ein?",
+          "tipp": "$\\cos\\varphi=\\dfrac{\\vec a\\circ\\vec b}{|\\vec a|\\cdot|\\vec b|}$; $\\cos45^\\circ=\\tfrac12\\sqrt2$.",
+          "loesung": "$\\cos\\varphi=\\dfrac{3}{3\\cdot\\sqrt2}=\\dfrac{1}{\\sqrt2}$, also $\\varphi=45^\\circ$."
         }
       ]
     },
@@ -1022,80 +1200,6 @@
       ]
     },
     {
-      "id": "N9",
-      "titel": "Geraden- und Ebenenscharen",
-      "typ": "wahl",
-      "sozialform": "einzel",
-      "dauer_min": 20,
-      "hilfsmittel": "WTR",
-      "checkliste": [
-        "c11",
-        "c8"
-      ],
-      "kategorie": "neu",
-      "hinweis": "Formeldokument zugelassen. Die Aufgaben werden nach hinten schwerer. Empfohlen für alle: Scharen kommen in jeder Abiturprüfung vor.",
-      "bild": "img/st_N9.svg",
-      "pdf": "pdf/N9_Scharen.pdf",
-      "aufgaben": [
-        {
-          "id": "N9-1a",
-          "label": "1a",
-          "punkte": 1,
-          "afb": "I",
-          "loesung": "$3+2a+1=2+a$, also $a=-2$."
-        },
-        {
-          "id": "N9-1b",
-          "label": "1b",
-          "punkte": 1,
-          "afb": "I",
-          "loesung": "$\\vec n_a=\\begin{pmatrix} 1 \\\\ a \\\\ 1 \\end{pmatrix}$ muss orthogonal zu $\\begin{pmatrix} 0 \\\\ 1 \\\\ 0 \\end{pmatrix}$ sein: $a=0$. $E_0:\\ x_1+x_3=2$ enthält die $x_2$-Achse nicht ($0\\neq2$), ist also parallel zu ihr."
-        },
-        {
-          "id": "N9-1c",
-          "label": "1c",
-          "punkte": 2,
-          "afb": "II",
-          "loesung": "P: $1+a\\cdot1+1=2+a$ – wahr für jedes a.\n\nQ: $2+a\\cdot1+0=2+a$ – wahr für jedes a."
-        },
-        {
-          "id": "N9-1d",
-          "label": "1d",
-          "punkte": 2,
-          "afb": "II",
-          "loesung": "Zwei Ebenen sind orthogonal, wenn ihre Normalenvektoren orthogonal sind: $\\begin{pmatrix} 1 \\\\ a \\\\ 1 \\end{pmatrix}\\circ\\begin{pmatrix} 1 \\\\ -1 \\\\ 2 \\end{pmatrix}=1-a+2=3-a=0$, also $a=3$."
-        },
-        {
-          "id": "N9-1e",
-          "label": "1e",
-          "punkte": 2,
-          "afb": "III",
-          "loesung": "Gerade PQ: $\\vec x=\\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix}+k\\cdot\\begin{pmatrix} 1 \\\\ 0 \\\\ -1 \\end{pmatrix}$, Punkte $(1+k \\mid 1 \\mid 1-k)$.\n\nEinsetzen: $(1+k)+a\\cdot1+(1-k)=2+a$ – wahr für alle k und alle a.\n\nAlle Ebenen der Schar enthalten die Gerade PQ: Sie „drehen“ sich um diese Gerade wie die Seiten eines aufgeschlagenen Buchs um den Buchrücken."
-        },
-        {
-          "id": "N9-1f",
-          "label": "1f",
-          "punkte": 2,
-          "afb": "III",
-          "loesung": "$x_1=x_3=0$: $a\\,x_2=2+a$. Für $a\\neq0$: $x_2=\\dfrac{2+a}{a}$, also $S_2\\left(0 \\mid \\dfrac{2+a}{a} \\mid 0\\right)$.\n\nSonderfälle: $a=0$ – kein Spurpunkt ($0=2$ falsch; $E_0$ ist parallel zur $x_2$-Achse). $a=-2$ – $S_2$ ist der Ursprung, $E_{-2}$ geht durch O."
-        },
-        {
-          "id": "N9-2a",
-          "label": "2a",
-          "punkte": 1,
-          "afb": "II",
-          "loesung": "$\\begin{pmatrix} 1 \\\\ a \\\\ 2 \\end{pmatrix}\\circ\\begin{pmatrix} 2 \\\\ 1 \\\\ -2 \\end{pmatrix}=2+a-4=0$, also $a=2$."
-        },
-        {
-          "id": "N9-2b",
-          "label": "2b",
-          "punkte": 2,
-          "afb": "III",
-          "loesung": "$\\begin{pmatrix} 1 \\\\ a \\\\ 2 \\end{pmatrix}=\\begin{pmatrix} 1 \\\\ 0 \\\\ 2 \\end{pmatrix}+a\\cdot\\begin{pmatrix} 0 \\\\ 1 \\\\ 0 \\end{pmatrix}$: Alle Richtungsvektoren liegen in der Ebene durch O, die von $\\begin{pmatrix} 1 \\\\ 0 \\\\ 2 \\end{pmatrix}$ und $\\begin{pmatrix} 0 \\\\ 1 \\\\ 0 \\end{pmatrix}$ aufgespannt wird; alle Geraden gehen durch O.\n\nNormalenvektor: $\\begin{pmatrix} 1 \\\\ 0 \\\\ 2 \\end{pmatrix}\\times\\begin{pmatrix} 0 \\\\ 1 \\\\ 0 \\end{pmatrix}=\\begin{pmatrix} -2 \\\\ 0 \\\\ 1 \\end{pmatrix}$, Ebene: $-2x_1+x_3=0$, also $2x_1-x_3=0$. (Probe: $(t \\mid at \\mid 2t)$ einsetzen ergibt $2t-2t=0$.)"
-        }
-      ]
-    },
-    {
       "id": "N10",
       "titel": "Flugbahnen am Flugplatz",
       "typ": "wahl",
@@ -1486,7 +1590,6 @@
       "hilfsmittel": "WTR",
       "checkliste": [
         "c12",
-        "c11",
         "c4",
         "c3",
         "c6",
@@ -1498,7 +1601,7 @@
         "g5"
       ],
       "kategorie": "vernetzen",
-      "hinweis": "Formeldokument zugelassen. Abiturniveau, Teil mit Hilfsmitteln. Vernetzt die Grundlagen mit allen vier Phasen – am besten nach N9 und N10.",
+      "hinweis": "Formeldokument zugelassen. Abiturniveau, Teil mit Hilfsmitteln. Vernetzt die Grundlagen mit allen vier Phasen – am besten nach N10.",
       "bild": "img/st_V4.svg",
       "pdf": "pdf/V4_Komplexaufgabe_Seilbahn.pdf",
       "aufgaben": [
@@ -1559,32 +1662,18 @@
           "loesung": "$2{,}4-2{,}16=0{,}24$ LE, also $24\\,\\mathrm m$."
         },
         {
-          "id": "V4-3a",
-          "label": "3a",
-          "punkte": 1,
-          "afb": "I",
-          "loesung": "Für $a=3{,}6$ liegt $G_a(2 \\mid 10 \\mid 3{,}6)$ in H ($2-20+18=0$), T ebenfalls. Das ganze Seil liegt dann im Hang: Die Bergstation säße direkt auf dem Boden, das Seil würde schleifen."
-        },
-        {
-          "id": "V4-3b",
-          "label": "3b",
-          "punkte": 2,
-          "afb": "III",
-          "loesung": "Seilpunkt $(2t \\mid 10t \\mid at)$. Der Hangpunkt lotrecht darunter hat dieselben ersten beiden Koordinaten; aus H: $5x_3=2\\cdot10t-2t=18t$, also $x_3=3{,}6t$.\n\nHöhenunterschied: $at-3{,}6t=(a-3{,}6)\\cdot t$."
-        },
-        {
           "id": "V4-3c",
-          "label": "3c",
+          "label": "3a",
           "punkte": 3,
           "afb": "III",
-          "loesung": "Bei $x_2=6$ ist $t=0{,}6$; 30 m sind $0{,}3$ LE:\n\n$(a-3{,}6)\\cdot0{,}6\\ge0{,}3$, also $a-3{,}6\\ge0{,}5$ und $a\\ge4{,}1$.\n\nMit G ist $a=4$: an der Stütze nur $0{,}4\\cdot0{,}6=0{,}24$ LE, also 24 m. Die Planung genügt nicht; der Seilpunkt der Bergstation muss mindestens 50 m statt 40 m über dem Hang liegen."
+          "loesung": "Neuer Seilpunkt $(2 \\mid 10 \\mid h)$, Seil $\\vec x=t\\cdot\\begin{pmatrix} 2 \\\\ 10 \\\\ h \\end{pmatrix}$. Bei $x_2=6$ ist $t=0{,}6$, das Seil hat dort die Höhe $0{,}6h$.\n\nHang an dieser Stelle: $2{,}16$ (Fußpunkt F); 30 m sind $0{,}3$ LE:\n\n$0{,}6h\\ge2{,}16+0{,}3=2{,}46$, also $h\\ge4{,}1$.\n\nBei G ist $h=4$: an der Stütze nur $2{,}4-2{,}16=0{,}24$ LE, also 24 m. Die Planung genügt nicht; der Seilpunkt der Bergstation muss mindestens 10 m höher liegen."
         },
         {
           "id": "V4-3d",
-          "label": "3d",
+          "label": "3b",
           "punkte": 2,
           "afb": "III",
-          "loesung": "Zum Beispiel:\n\n- Ein echtes Seil hängt durch. Der Abstand zum Hang ist zwischen den Stützen kleiner als im Modell; die Forderung von 30 m wird im Modell also zu günstig geprüft.\n\n- Ein Hang ist nicht eben. Kuppen verringern den Abstand, Mulden vergrößern ihn; eine Ebene durch nur drei Vermessungspunkte gibt das Gelände nur grob wieder.\n\n(Weitere sinnvolle Punkte: Seil als Strecke ohne Dicke, Stützen verändern den Seilverlauf.)"
+          "loesung": "Zum Beispiel:\n\n- Ein echtes Seil hängt durch. Zwischen der Stütze und den Stationen ist der Abstand zum Hang deshalb kleiner als im Modell.\n\n- Ein Hang ist nicht eben. Kuppen verringern den Abstand, Mulden vergrößern ihn; eine Ebene durch nur drei Vermessungspunkte gibt das Gelände nur grob wieder.\n\n(Weitere sinnvolle Punkte: Seil als Strecke ohne Dicke, Stützen verändern den Seilverlauf.)"
         }
       ]
     },
@@ -1597,7 +1686,6 @@
       "hilfsmittel": "Teil A ohne, Teil B WTR und Formeldokument",
       "checkliste": [
         "c12",
-        "c11",
         "c1",
         "c2",
         "c3",
@@ -1740,32 +1828,119 @@
           "loesung": "Der Normalenvektor $\\vec n=\\begin{pmatrix} 1 \\\\ 1 \\\\ 0 \\end{pmatrix}$ von E ist orthogonal zu beiden Spannvektoren von F: $\\begin{pmatrix} 1 \\\\ 1 \\\\ 0 \\end{pmatrix}\\circ\\begin{pmatrix} 1 \\\\ -1 \\\\ 0 \\end{pmatrix}=0$ und $\\begin{pmatrix} 1 \\\\ 1 \\\\ 0 \\end{pmatrix}\\circ\\begin{pmatrix} 0 \\\\ 0 \\\\ 1 \\end{pmatrix}=0$. F ist also parallel zu E oder identisch mit E.\n\nDer Stützpunkt $(26 \\mid 4 \\mid 0)$ von F liegt in E: $26+4=30$. E und F sind identisch – die Schnittflächen liegen in derselben Ebene."
         },
         {
-          "id": "V5-5d",
-          "label": "5d",
-          "punkte": 3,
-          "afb": "II",
-          "loesung": "Eckpunkte: $k_1$ und $k_4$ wie bisher $P(30 \\mid 0 \\mid 0)$, $S(30 \\mid 0 \\mid 2)$; $k_2$ und $k_3$: $t+4a=30$, also $Q_a(30-4a \\mid 4 \\mid 0)$, $R_a(30-4a \\mid 4 \\mid 2)$.\n\n$\\overrightarrow{PQ_a}=\\overrightarrow{SR_a}=\\begin{pmatrix} -4a \\\\ 4 \\\\ 0 \\end{pmatrix}$, $\\overrightarrow{PS}=\\begin{pmatrix} 0 \\\\ 0 \\\\ 2 \\end{pmatrix}$ und $\\overrightarrow{PQ_a}\\circ\\overrightarrow{PS}=0$: Rechteck.\n\n$A(a)=\\sqrt{16a^2+16}\\cdot2=4\\sqrt{1+a^2}\\cdot2=8\\sqrt{1+a^2}$"
-        },
-        {
           "id": "V5-5e",
-          "label": "5e",
+          "label": "5d",
           "punkte": 2,
           "afb": "II",
-          "loesung": "Winkel zwischen Gerade und Ebene mit $\\vec n_a=\\begin{pmatrix} 1 \\\\ a \\\\ 0 \\end{pmatrix}$:\n\n$$\\sin60^\\circ=\\dfrac{|\\begin{pmatrix} 1 \\\\ 0 \\\\ 0 \\end{pmatrix}\\circ\\vec n_a|}{1\\cdot\\sqrt{1+a^2}}=\\dfrac{1}{\\sqrt{1+a^2}}=\\dfrac{\\sqrt3}{2}$$\n\n$1+a^2=\\tfrac43$, also $a=\\tfrac{1}{\\sqrt3}\\approx0{,}577$ (wegen $a>0$).\n\n$A=8\\sqrt{\\tfrac43}\\approx9{,}24\\,\\mathrm{cm^2}$"
+          "loesung": "Winkel zwischen Gerade und Ebene mit $\\vec n=\\begin{pmatrix} \\sqrt3 \\\\ 1 \\\\ 0 \\end{pmatrix}$:\n\n$$\\sin\\varphi=\\dfrac{|\\begin{pmatrix} 1 \\\\ 0 \\\\ 0 \\end{pmatrix}\\circ\\vec n|}{1\\cdot\\sqrt{3+1}}=\\dfrac{\\sqrt3}{2},\\quad \\varphi=60^\\circ$$\n\nDie Schnittkante läuft unter $60^\\circ$ über die 4 cm breite Leiste, ihre Länge ist $\\dfrac{4}{\\sin60^\\circ}\\approx4{,}62\\,\\mathrm{cm}$.\n\n$A=\\dfrac{4}{\\sin60^\\circ}\\cdot2\\approx9{,}24\\,\\mathrm{cm^2}$"
         },
         {
           "id": "V5-5f",
-          "label": "5f",
+          "label": "5e",
           "punkte": 3,
           "afb": "III",
-          "loesung": "Die Ecke hat $60^\\circ$; jede der beiden Leisten wird unter $30^\\circ$ zur Leistenachse gesägt (beim Rechteck: $90^\\circ$ Ecke, $45^\\circ$ je Leiste).\n\n$\\sin30^\\circ=\\tfrac12=\\dfrac{1}{\\sqrt{1+a^2}}$, also $a=\\sqrt3$ und $A=8\\sqrt{1+3}=16\\,\\mathrm{cm^2}$.\n\nGerader Schnitt quer zur Leiste: Rechteck $4\\,\\mathrm{cm}\\cdot2\\,\\mathrm{cm}=8\\,\\mathrm{cm^2}$. Die Aussage stimmt: $16=2\\cdot8$. (Allgemein ist $A=\\dfrac{8\\,\\mathrm{cm^2}}{\\sin\\varphi}$ mit dem Winkel $\\varphi$ zwischen Leistenachse und Schnittebene.)"
+          "loesung": "Die Ecke hat $60^\\circ$; jede der beiden Leisten wird unter $30^\\circ$ zur Leistenachse gesägt (beim Rechteck: $90^\\circ$ Ecke, $45^\\circ$ je Leiste).\n\nSchnittkante über die 4 cm breite Leiste: $\\dfrac{4}{\\sin30^\\circ}=8\\,\\mathrm{cm}$, also $A=8\\cdot2=16\\,\\mathrm{cm^2}$.\n\nGerader Schnitt quer zur Leiste: Rechteck $4\\,\\mathrm{cm}\\cdot2\\,\\mathrm{cm}=8\\,\\mathrm{cm^2}$. Die Aussage stimmt: $16=2\\cdot8$. (Allgemein ist $A=\\dfrac{8\\,\\mathrm{cm^2}}{\\sin\\varphi}$ mit dem Winkel $\\varphi$ zwischen Leistenachse und Schnittebene.)"
         },
         {
           "id": "V5-5g",
-          "label": "5g",
+          "label": "5f",
           "punkte": 2,
           "afb": "III",
           "loesung": "Liegen zwei so gesägte Schnittflächen aneinander, ist die Ecke nur $2\\cdot44^\\circ=88^\\circ$ groß.\n\nVier Ecken ergeben $4\\cdot88^\\circ=352^\\circ$ statt $360^\\circ$: Der Rahmen schließt sich nicht. Mindestens an einer Ecke klafft eine Fuge, oder die Flächen liegen nur an einer Kante an. Schon kleine Winkelfehler summieren sich über alle Ecken; das Modell „beide Schnittflächen in einer Ebene“ gilt nur bei exakt eingestellter Säge."
+        }
+      ]
+    },
+    {
+      "id": "N9",
+      "titel": "Ausblick Q2: Geraden- und Ebenenscharen",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 30,
+      "hilfsmittel": "WTR",
+      "checkliste": [
+        "c11"
+      ],
+      "kategorie": "vernetzen",
+      "hinweis": "Freiwilliger Ausblick: Scharen kommen erst in Q2 dran, nicht in den Klausuren und Tests in Q1. Formeldokument zugelassen.",
+      "bild": "img/st_N9.svg",
+      "pdf": "pdf/N9_Scharen.pdf",
+      "aufgaben": [
+        {
+          "id": "N9-1a",
+          "label": "1a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$3+2a+1=2+a$, also $a=-2$."
+        },
+        {
+          "id": "N9-1b",
+          "label": "1b",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$\\vec n_a=\\begin{pmatrix} 1 \\\\ a \\\\ 1 \\end{pmatrix}$ muss orthogonal zu $\\begin{pmatrix} 0 \\\\ 1 \\\\ 0 \\end{pmatrix}$ sein: $a=0$. $E_0:\\ x_1+x_3=2$ enthält die $x_2$-Achse nicht ($0\\neq2$), ist also parallel zu ihr."
+        },
+        {
+          "id": "N9-1c",
+          "label": "1c",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "P: $1+a\\cdot1+1=2+a$ – wahr für jedes a.\n\nQ: $2+a\\cdot1+0=2+a$ – wahr für jedes a."
+        },
+        {
+          "id": "N9-1d",
+          "label": "1d",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Zwei Ebenen sind orthogonal, wenn ihre Normalenvektoren orthogonal sind: $\\begin{pmatrix} 1 \\\\ a \\\\ 1 \\end{pmatrix}\\circ\\begin{pmatrix} 1 \\\\ -1 \\\\ 2 \\end{pmatrix}=1-a+2=3-a=0$, also $a=3$."
+        },
+        {
+          "id": "N9-1e",
+          "label": "1e",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "Gerade PQ: $\\vec x=\\begin{pmatrix} 1 \\\\ 1 \\\\ 1 \\end{pmatrix}+k\\cdot\\begin{pmatrix} 1 \\\\ 0 \\\\ -1 \\end{pmatrix}$, Punkte $(1+k \\mid 1 \\mid 1-k)$.\n\nEinsetzen: $(1+k)+a\\cdot1+(1-k)=2+a$ – wahr für alle k und alle a.\n\nAlle Ebenen der Schar enthalten die Gerade PQ: Sie „drehen“ sich um diese Gerade wie die Seiten eines aufgeschlagenen Buchs um den Buchrücken."
+        },
+        {
+          "id": "N9-1f",
+          "label": "1f",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "$x_1=x_3=0$: $a\\,x_2=2+a$. Für $a\\neq0$: $x_2=\\dfrac{2+a}{a}$, also $S_2\\left(0 \\mid \\dfrac{2+a}{a} \\mid 0\\right)$.\n\nSonderfälle: $a=0$ – kein Spurpunkt ($0=2$ falsch; $E_0$ ist parallel zur $x_2$-Achse). $a=-2$ – $S_2$ ist der Ursprung, $E_{-2}$ geht durch O."
+        },
+        {
+          "id": "N9-2a",
+          "label": "2a",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "$\\begin{pmatrix} 1 \\\\ a \\\\ 2 \\end{pmatrix}\\circ\\begin{pmatrix} 2 \\\\ 1 \\\\ -2 \\end{pmatrix}=2+a-4=0$, also $a=2$."
+        },
+        {
+          "id": "N9-2b",
+          "label": "2b",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "$\\begin{pmatrix} 1 \\\\ a \\\\ 2 \\end{pmatrix}=\\begin{pmatrix} 1 \\\\ 0 \\\\ 2 \\end{pmatrix}+a\\cdot\\begin{pmatrix} 0 \\\\ 1 \\\\ 0 \\end{pmatrix}$: Alle Richtungsvektoren liegen in der Ebene durch O, die von $\\begin{pmatrix} 1 \\\\ 0 \\\\ 2 \\end{pmatrix}$ und $\\begin{pmatrix} 0 \\\\ 1 \\\\ 0 \\end{pmatrix}$ aufgespannt wird; alle Geraden gehen durch O.\n\nNormalenvektor: $\\begin{pmatrix} 1 \\\\ 0 \\\\ 2 \\end{pmatrix}\\times\\begin{pmatrix} 0 \\\\ 1 \\\\ 0 \\end{pmatrix}=\\begin{pmatrix} -2 \\\\ 0 \\\\ 1 \\end{pmatrix}$, Ebene: $-2x_1+x_3=0$, also $2x_1-x_3=0$. (Probe: $(t \\mid at \\mid 2t)$ einsetzen ergibt $2t-2t=0$.)"
+        },
+        {
+          "id": "N9-3a",
+          "label": "3a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "Für $a=3{,}6$ liegt $G_a(2 \\mid 10 \\mid 3{,}6)$ in H ($2-20+18=0$), T ebenfalls. Das ganze Seil liegt dann im Hang: Die Bergstation säße direkt auf dem Boden, das Seil würde schleifen."
+        },
+        {
+          "id": "N9-3b",
+          "label": "3b",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "Seilpunkt $(2t \\mid 10t \\mid at)$. Der Hangpunkt lotrecht darunter hat dieselben ersten beiden Koordinaten; aus H: $5x_3=2\\cdot10t-2t=18t$, also $x_3=3{,}6t$.\n\nHöhenunterschied: $at-3{,}6t=(a-3{,}6)\\cdot t$."
+        },
+        {
+          "id": "N9-4",
+          "label": "4",
+          "punkte": 3,
+          "afb": "II",
+          "loesung": "Eckpunkte: $k_1$ und $k_4$: $t=30$, also $P(30 \\mid 0 \\mid 0)$, $S(30 \\mid 0 \\mid 2)$; $k_2$ und $k_3$: $t+4a=30$, also $Q_a(30-4a \\mid 4 \\mid 0)$, $R_a(30-4a \\mid 4 \\mid 2)$.\n\n$\\overrightarrow{PQ_a}=\\overrightarrow{SR_a}=\\begin{pmatrix} -4a \\\\ 4 \\\\ 0 \\end{pmatrix}$, $\\overrightarrow{PS}=\\begin{pmatrix} 0 \\\\ 0 \\\\ 2 \\end{pmatrix}$ und $\\overrightarrow{PQ_a}\\circ\\overrightarrow{PS}=0$: Rechteck.\n\n$A(a)=\\sqrt{16a^2+16}\\cdot2=4\\sqrt{1+a^2}\\cdot2=8\\sqrt{1+a^2}$"
         }
       ]
     }
