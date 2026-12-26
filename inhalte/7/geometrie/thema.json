@@ -175,14 +175,14 @@
           "label": "1b",
           "punkte": 1,
           "afb": "I",
-          "loesung": "$\\angle ASB = 62°$ (± 2°).\n\nSo misst du: Nullpunkt des Geodreiecks auf den Scheitel S, die Grundlinie auf den Schenkel SA legen und an der Skala ablesen, die bei SA mit 0° beginnt.\n\nÜben: **G2** Aufgabe 1 und 2."
+          "loesung": "$\\angle ASB = 62°$ (± 2°). Gelesen wird gegen den Uhrzeigersinn: von SA nach SB.\n\nSo misst du: Nullpunkt des Geodreiecks auf den Scheitel S, die Grundlinie auf den Schenkel SA legen und an der Skala ablesen, die bei SA mit 0° beginnt.\n\nÜben: **G2** Aufgabe 1 und 2."
         },
         {
           "id": "G1-1c",
           "label": "1c",
           "punkte": 1,
           "afb": "I",
-          "loesung": "Schenkel QP zeichnen, Geodreieck mit dem Nullpunkt auf Q anlegen, bei 125° markieren (stumpfer Winkel, also größer als ein rechter) und den zweiten Schenkel QR zeichnen. Q ist der **Scheitel**, die Strahlen QP und QR sind die **Schenkel**. Winkelbogen eintragen."
+          "loesung": "Schenkel QP zeichnen, Geodreieck mit dem Nullpunkt auf Q anlegen, gegen den Uhrzeigersinn bei 125° markieren (stumpfer Winkel, also größer als ein rechter) und den zweiten Schenkel QR zeichnen. Q ist der **Scheitel**, die Strahlen QP und QR sind die **Schenkel**. Winkelbogen eintragen."
         },
         {
           "id": "G1-2a",
@@ -547,7 +547,7 @@
           "label": "2",
           "punkte": 3,
           "afb": "II",
-          "loesung": "| Schritt | Begründung |\n|---|---|\n| $\\angle ACM = 25°$ | $\\overline{MA} = \\overline{MC}$ (Radien), BWS im Dreieck AMC |\n| $\\angle MCB = 90° - 25° = 65°$ | Thales: $\\angle ACB = 90°$ |\n| $\\angle MBC = 65°$ | $\\overline{MB} = \\overline{MC}$ (Radien), BWS im Dreieck MBC |\n| $\\angle BMC = 180° - 65° - 65° = 50°$ | IWS im Dreieck MBC |\n\nJe Winkel mit Begründung 1 P."
+          "loesung": "| Schritt | Begründung |\n|---|---|\n| $\\angle ACM = 25°$ | $\\overline{MA} = \\overline{MC}$ (Radien), BWS im Dreieck AMC |\n| $\\angle MCB = 90° - 25° = 65°$ | Thales: $\\angle ACB = 90°$ |\n| $\\angle CBM = 65°$ | $\\overline{MB} = \\overline{MC}$ (Radien), BWS im Dreieck MBC |\n| $\\angle BMC = 180° - 65° - 65° = 50°$ | IWS im Dreieck MBC |\n\nJe Winkel mit Begründung 1 P."
         },
         {
           "id": "N4-3",
@@ -1066,7 +1066,7 @@
           "label": "1b",
           "punkte": 3,
           "afb": "II",
-          "loesung": "| Schritt | Begründung |\n|---|---|\n| $\\angle ACM = 30°$ | $\\overline{MA} = \\overline{MC}$ (Radien), BWS im Dreieck AMC |\n| $\\angle AMC = 180° - 30° - 30° = 120°$ | IWS im Dreieck AMC |\n| $\\angle CMB = 180° - 120° = 60°$ | Nebenwinkel zu $\\angle AMC$ |\n\nJe Winkel mit Begründung 1 P."
+          "loesung": "| Schritt | Begründung |\n|---|---|\n| $\\angle ACM = 30°$ | $\\overline{MA} = \\overline{MC}$ (Radien), BWS im Dreieck AMC |\n| $\\angle CMA = 180° - 30° - 30° = 120°$ | IWS im Dreieck AMC |\n| $\\angle BMC = 180° - 120° = 60°$ | Nebenwinkel zu $\\angle CMA$ |\n\nJe Winkel mit Begründung 1 P."
         },
         {
           "id": "V2-1c",
@@ -1080,7 +1080,7 @@
           "label": "1d",
           "punkte": 1,
           "afb": "II",
-          "loesung": "**30°**: Die Zierleiste ist parallel zum Querholz $\\overline{AB}$. Der Winkel zwischen Sprosse und Zierleiste bei C ist **Wechselwinkel** zu $\\angle CAB = 30°$, also gleich groß."
+          "loesung": "**30°**: Die Zierleiste ist parallel zum Querholz $\\overline{AB}$. Der Winkel zwischen Sprosse und Zierleiste bei C ist **Wechselwinkel** zu $\\angle BAC = 30°$, also gleich groß."
         },
         {
           "id": "V2-2a",
@@ -1142,7 +1142,7 @@
           "label": "1c",
           "punkte": 2,
           "afb": "II",
-          "loesung": "$\\alpha \\approx 180° - 90° - 37° = 53°$ (IWS) (1 P).\n\n$\\overline{UB} = \\overline{UC}$ (beide 25 m), das Dreieck UBC ist gleichschenklig, also $\\angle UCB = \\angle UBC = \\beta \\approx 37°$ (BWS) (1 P)."
+          "loesung": "$\\alpha \\approx 180° - 90° - 37° = 53°$ (IWS) (1 P).\n\n$\\overline{UB} = \\overline{UC}$ (beide 25 m), das Dreieck UBC ist gleichschenklig, also $\\angle BCU = \\angle UBC = \\beta \\approx 37°$ (BWS) (1 P)."
         },
         {
           "id": "V3-2a",
@@ -1274,21 +1274,21 @@
           "label": "2a",
           "punkte": 1,
           "afb": "I",
-          "loesung": "$\\angle AMB = 50°$ (Scheitelwinkel zu $\\angle CMD$; Scheitelwinkel sind gleich groß)."
+          "loesung": "$\\angle AMB = 50°$ (Scheitelwinkel zu $\\angle DMC$; Scheitelwinkel sind gleich groß)."
         },
         {
           "id": "V4-2b",
           "label": "2b",
           "punkte": 2,
           "afb": "II",
-          "loesung": "| Schritt | Begründung |\n|---|---|\n| $\\overline{MA} = \\overline{MB}$ | M ist die Mitte gleich langer Beine |\n| $\\angle MAB = \\angle MBA$ | BWS im Dreieck ABM |\n| $\\angle MAB = (180° - 50°) : 2 = 65°$ | IWS im Dreieck ABM |\n\n1 P gleichschenklig/BWS, 1 P Rechnung. → **N3** Aufgabe 1"
+          "loesung": "| Schritt | Begründung |\n|---|---|\n| $\\overline{MA} = \\overline{MB}$ | M ist die Mitte gleich langer Beine |\n| $\\angle BAM = \\angle MBA$ | BWS im Dreieck ABM |\n| $\\angle BAM = (180° - 50°) : 2 = 65°$ | IWS im Dreieck ABM |\n\n1 P gleichschenklig/BWS, 1 P Rechnung. → **N3** Aufgabe 1"
         },
         {
           "id": "V4-2c",
           "label": "2c",
           "punkte": 1,
           "afb": "I",
-          "loesung": "$\\angle MDC = 65°$ (Wechselwinkel zu $\\angle MAB$ an den Parallelen Sitzfläche und Boden).\n\nAuch richtig: Das Dreieck CDM ist ebenfalls gleichschenklig mit 50° an der Spitze."
+          "loesung": "$\\angle CDM = 65°$ (Wechselwinkel zu $\\angle BAM$ an den Parallelen Sitzfläche und Boden).\n\nAuch richtig: Das Dreieck CDM ist ebenfalls gleichschenklig mit 50° an der Spitze."
         },
         {
           "id": "V4-2d",

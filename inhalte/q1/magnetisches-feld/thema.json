@@ -1794,7 +1794,7 @@
           "label": "1b",
           "punkte": 1,
           "afb": "I",
-          "loesung": "Positive Ionen, rechte Hand: Daumen nach rechts (Bewegung), Mittelfinger nach oben (nötige Kraft zum Kreismittelpunkt) – der Zeigefinger zeigt **in die Zeichenebene hinein**. (Ebenso mit der linken Hand, Daumen entgegen der Bewegung.)"
+          "loesung": "Linke-Hand-Regel für positive Ionen: Daumen nach links (entgegen der Bewegung), Mittelfinger nach oben (nötige Kraft zum Kreismittelpunkt) – der Zeigefinger zeigt **in die Zeichenebene hinein**."
         },
         {
           "id": "V3-1c",
@@ -1878,7 +1878,7 @@
           "label": "1a",
           "punkte": 2,
           "afb": "II",
-          "loesung": "Positive Ionen (rechte Hand): Daumen in die Zeichenebene (Strömung), Zeigefinger nach unten (Feld) – Mittelfinger nach **links**. Negative Ionen werden nach **rechts** abgelenkt.\n\nPositive Ladung sammelt sich links, negative rechts: Beide Ionensorten machen die linke Elektrode positiv und die rechte negativ – ihre Wirkungen addieren sich."
+          "loesung": "Linke-Hand-Regel, positive Ionen: Daumen aus der Zeichenebene heraus (entgegen der Strömung), Zeigefinger nach unten (Feld) – Mittelfinger nach **links**. Negative Ionen: Daumen in Strömungsrichtung – Mittelfinger nach **rechts**.\n\nPositive Ladung sammelt sich links, negative rechts: Beide Ionensorten machen die linke Elektrode positiv und die rechte negativ – ihre Wirkungen addieren sich."
         },
         {
           "id": "V4-1b",

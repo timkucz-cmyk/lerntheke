@@ -785,7 +785,7 @@
           "label": "1c",
           "punkte": 2,
           "afb": "III",
-          "loesung": "- Beide Dreiecke haben einen rechten Winkel (bei $D$ bzw. bei $C$).\n- Beim Falten bleibt der rechte Winkel bei $A$ erhalten: $\\angle PMB' = 90°$.\n- Die drei Winkel bei $M$ auf der Geraden $DC$ bilden einen gestreckten Winkel: $\\angle DMP + 90° + \\angle CMX = 180°$, also $\\angle CMX = 90° - \\angle DMP$.\n- Im Dreieck $PDM$ gilt nach der Innenwinkelsumme $\\angle DPM = 90° - \\angle DMP$. Also ist $\\angle CMX = \\angle DPM$.\n\nDamit stimmen auch die dritten Winkel überein. Nach dem Ähnlichkeitssatz (1) sind die Dreiecke zueinander ähnlich, mit $P \\to M$, $D \\to C$ und $M \\to X$.\n\n1 P Winkel bei $M$ (gestreckter Winkel), 1 P Winkelgleichheit und Ähnlichkeitssatz."
+          "loesung": "- Beide Dreiecke haben einen rechten Winkel (bei $D$ bzw. bei $C$).\n- Beim Falten bleibt der rechte Winkel bei $A$ erhalten: $\\angle PMB' = 90°$.\n- Die drei Winkel bei $M$ auf der Geraden $DC$ bilden einen gestreckten Winkel: $\\angle DMP + 90° + \\angle XMC = 180°$, also $\\angle XMC = 90° - \\angle DMP$.\n- Im Dreieck $PDM$ gilt nach der Innenwinkelsumme $\\angle MPD = 90° - \\angle DMP$. Also ist $\\angle XMC = \\angle MPD$.\n\nDamit stimmen auch die dritten Winkel überein. Nach dem Ähnlichkeitssatz (1) sind die Dreiecke zueinander ähnlich, mit $P \\to M$, $D \\to C$ und $M \\to X$.\n\n1 P Winkel bei $M$ (gestreckter Winkel), 1 P Winkelgleichheit und Ähnlichkeitssatz."
         },
         {
           "id": "V2-1d",
@@ -838,7 +838,7 @@
           "label": "1a",
           "punkte": 2,
           "afb": "II",
-          "loesung": "- Die Dreiecke $LL_0R$ und $L^*L_0R$ stimmen in $\\overline{RL_0}$ (gemeinsam), im rechten Winkel bei $L_0$ und in $\\overline{LL_0} = \\overline{L^*L_0} = 0{,}9\\,\\mathrm{m}$ (Spiegelung) überein. Nach **SWS** sind sie kongruent, also $\\angle L^*RL_0 = \\angle LRL_0$.\n- Mit dem Abprallgesetz folgt $\\angle L^*RL_0 = \\angle BRB_0$. Diese beiden Winkel liegen bei $R$ auf verschiedenen Seiten der Bande einander gegenüber. Gleich große Winkel in dieser Lage sind Scheitelwinkel, also liegen $B$, $R$ und $L^*$ auf einer Geraden.\n\n1 P Kongruenz (SWS), 1 P Folgerung mit Scheitelwinkeln."
+          "loesung": "- Die Dreiecke $LL_0R$ und $L^*L_0R$ stimmen in $\\overline{RL_0}$ (gemeinsam), im rechten Winkel bei $L_0$ und in $\\overline{LL_0} = \\overline{L^*L_0} = 0{,}9\\,\\mathrm{m}$ (Spiegelung) überein. Nach **SWS** sind sie kongruent, also $\\angle L^*RL_0 = \\angle L_0RL$.\n- Mit dem Abprallgesetz folgt $\\angle L^*RL_0 = \\angle BRB_0$. Diese beiden Winkel liegen bei $R$ auf verschiedenen Seiten der Bande einander gegenüber. Gleich große Winkel in dieser Lage sind Scheitelwinkel, also liegen $B$, $R$ und $L^*$ auf einer Geraden.\n\n1 P Kongruenz (SWS), 1 P Folgerung mit Scheitelwinkeln."
         },
         {
           "id": "V3-1b",

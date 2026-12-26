@@ -178,7 +178,7 @@
     "titel": "Die Lorentzkraft",
     "muss": [
      "Kraft auf bewegte Ladungen im Magnetfeld; $F_{\\text{L}}=q\\cdot v\\cdot B$ für $\\vec{v}\\perp\\vec{B}$",
-     "Richtung senkrecht zu $\\vec{v}$ und $\\vec{B}$, Drei-Finger-Regel (linke Hand für Elektronen)",
+     "Richtung senkrecht zu $\\vec{v}$ und $\\vec{B}$, Linke-Hand-Regel: Daumen in Bewegungsrichtung der Elektronen, bei positiver Ladung entgegen der Bewegung",
      "verrichtet keine Arbeit: ändert nur die Richtung, nicht den Betrag von $v$",
      "Kraft auf stromdurchflossenen Leiter: $F=I\\cdot l\\cdot B$ (Leiterschaukel)",
      "Folge: Kreisbahn geladener Teilchen im homogenen Feld"
@@ -252,7 +252,7 @@
     "titel": "Massenspektrometer",
     "muss": [
      "positive Ionen gleicher Geschwindigkeit treten in ein homogenes Magnetfeld (aus der Ebene heraus)",
-     "Lorentzkraft als Zentripetalkraft → Halbkreisbahnen, Ablenkung nach rechts (Handregel)",
+     "Lorentzkraft als Zentripetalkraft → Halbkreisbahnen, Ablenkung nach rechts (Linke-Hand-Regel, Daumen entgegen der Bewegung)",
      "$r=\\frac{m\\cdot v}{q\\cdot B}$ → größere Masse, größerer Radius: $m_2>m_1$",
      "Auftreffort im Abstand $2r$ auf dem Detektor → Massen bestimmen bzw. trennen"
     ],
