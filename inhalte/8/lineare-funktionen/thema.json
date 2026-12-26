@@ -64,6 +64,14 @@
     {
       "id": "c10",
       "text": "Sachsituationen mit linearen Funktionen beschreiben und Ergebnisse im Sachzusammenhang deuten"
+    },
+    {
+      "id": "c11",
+      "text": "Die Funktionsgleichung aus Graph oder Tabelle bestimmen"
+    },
+    {
+      "id": "c12",
+      "text": "Lineares Wachstum erkennen und beschreiben"
     }
   ],
   "phasen": [
@@ -100,7 +108,8 @@
       "checkliste": [
         "c5",
         "c6",
-        "c7"
+        "c7",
+        "c11"
       ]
     },
     {
@@ -111,7 +120,8 @@
       "checkliste": [
         "c8",
         "c9",
-        "c10"
+        "c10",
+        "c12"
       ]
     }
   ],
@@ -444,7 +454,8 @@
       "checkliste": [
         "c5",
         "c6",
-        "c7"
+        "c7",
+        "c11"
       ],
       "kategorie": "neu",
       "hinweis": "Du liest Steigung und y-Achsenabschnitt ab, zeichnest Geraden und bestimmst Funktionsgleichungen.",
@@ -639,6 +650,7 @@
         "c9",
         "c5",
         "c6",
+        "c11",
         "c3",
         "c7"
       ],
@@ -812,6 +824,66 @@
           "punkte": 2,
           "afb": "III",
           "loesung": "Nina hat **nicht recht**.\n\n$m = \\frac{4 - 4}{3 - 0} = \\frac{0}{3} = 0$. Die Gerade hat die Steigung 0, sie verläuft waagerecht (1 P).\n\nMit $b = 4$ lautet die Funktionsgleichung $f(x) = 0 \\cdot x + 4$, also $f(x) = 4$. Zu jeder Stelle gehört genau der Wert 4 – das ist eine lineare Funktion (1 P).\n\nMerke: $m = 0$ bedeutet eine waagerechte Gerade mit $f(x) = b$."
+        }
+      ]
+    },
+    {
+      "id": "N9",
+      "titel": "Lineares Wachstum",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 25,
+      "hilfsmittel": "ohne Taschenrechner",
+      "checkliste": [
+        "c12",
+        "c10",
+        "c11"
+      ],
+      "kategorie": "neu",
+      "bild": "img/st_N9.svg",
+      "pdf": "pdf/N9_Lineares_Wachstum.pdf",
+      "aufgaben": [
+        {
+          "id": "N9-1a",
+          "label": "1a",
+          "punkte": 3,
+          "afb": "II",
+          "loesung": "- A: jedes Mal 3 mehr, **linear** (1 P)\n- B: Zunahmen 2, 4, 8, 16, also **nicht linear** (die Werte verdoppeln sich) (1 P)\n- C: jedes Mal 8 weniger, auch das ist **linear** mit negativer Steigung (1 P)"
+        },
+        {
+          "id": "N9-1b",
+          "label": "1b",
+          "punkte": 2,
+          "afb": "I",
+          "loesung": "A: $f(x) = 3x + 15$ (1 P)\n\nC: $f(x) = -8x + 100$ (1 P)\n\n$b$ ist der Wert bei $x = 0$, $m$ die Änderung pro Schritt."
+        },
+        {
+          "id": "N9-2",
+          "label": "2",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "Till hat **nicht recht**. Er hat übersehen, dass die Schritte der x-Werte verschieden groß sind: 2, 3 und 1 (1 P).\n\nPro Schritt um 1: $6 : 2 = 3$; $9 : 3 = 3$; $3 : 1 = 3$. Die Zunahme ist immer 3, das Wachstum ist linear mit $f(x) = 3x + 10$ (1 P)."
+        },
+        {
+          "id": "N9-3a",
+          "label": "3a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$$f(x) = 3x + 20$$"
+        },
+        {
+          "id": "N9-3b",
+          "label": "3b",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "1,70 m = 170 cm (1 P Ansatz, 1 P Lösung):\n\n$$3x + 20 = 170 \\quad \\mid -20$$\n\n$$3x = 150 \\quad \\mid : 3$$\n\n$$x = 50$$\n\nNach **50 Tagen** ist sie 1,70 m hoch."
+        },
+        {
+          "id": "N9-3c",
+          "label": "3c",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "$f(200) = 3 \\cdot 200 + 20 = 620$: Die Sonnenblume wäre 6,20 m hoch (1 P).\n\nDas ist unrealistisch: Eine Sonnenblume hört spätestens nach der Blüte auf zu wachsen. Das Modell passt nur für die Zeit, in der sie gleichmäßig wächst (1 P)."
         }
       ]
     },
@@ -1022,6 +1094,7 @@
         "c9",
         "c8",
         "c7",
+        "c11",
         "c6",
         "c5",
         "c4",

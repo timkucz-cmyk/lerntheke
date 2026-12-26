@@ -64,6 +64,10 @@
     {
       "id": "c9",
       "text": "Mit den Kongruenzsätzen begründen, ob ein Dreieck durch drei Angaben eindeutig festgelegt ist"
+    },
+    {
+      "id": "c10",
+      "text": "Den Umfang von Vielecken berechnen"
     }
   ],
   "phasen": [
@@ -111,7 +115,8 @@
       "checkliste": [
         "c6",
         "c7",
-        "c8"
+        "c8",
+        "c10"
       ]
     }
   ],
@@ -1165,6 +1170,80 @@
           "punkte": 2,
           "afb": "III",
           "loesung": "Rahmenfläche $12x + 36$: Aus $x$ wird $x + 1$, also $12(x + 1) + 36 = 12x + 48$ – immer $12\\,\\mathrm{cm^2}$ mehr (1 P). Anschaulich: Jede der vier Rahmenseiten wird 1 cm länger, $4 \\cdot 3\\,\\mathrm{cm^2}$ (1 P)."
+        }
+      ]
+    },
+    {
+      "id": "N10",
+      "titel": "Umfang von Vielecken",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 20,
+      "hilfsmittel": "Taschenrechner",
+      "checkliste": [
+        "c10",
+        "c8",
+        "c5"
+      ],
+      "kategorie": "neu",
+      "bild": "img/st_N10.svg",
+      "pdf": "pdf/N10_Umfang.pdf",
+      "aufgaben": [
+        {
+          "id": "N10-1a",
+          "label": "1a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$U = 2 \\cdot 7 + 2 \\cdot 4{,}5 = 23$, also **23 cm**"
+        },
+        {
+          "id": "N10-1b",
+          "label": "1b",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$U = 9 + 5 + 2 \\cdot 3{,}5 = 21$, also **21 cm**"
+        },
+        {
+          "id": "N10-1c",
+          "label": "1c",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$U = 2 \\cdot 3 + 2 \\cdot 6{,}5 = 19$, also **19 cm**"
+        },
+        {
+          "id": "N10-2",
+          "label": "2",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Jana hat die Höhe statt der zweiten Seite benutzt. Die Höhe braucht man für den Flächeninhalt, sie gehört nicht zum Rand (1 P).\n\n$U = 2 \\cdot 6 + 2 \\cdot 5 = 22$, also **22 cm** (1 P)"
+        },
+        {
+          "id": "N10-3a",
+          "label": "3a",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Fehlende Seiten: waagerecht $8 - 3 = 5$, also 5 m, und senkrecht $6 - 2 = 4$, also 4 m (1 P).\n\n$U = 8 + 4 + 3 + 2 + 5 + 6 = 28$, also **28 m** (1 P)"
+        },
+        {
+          "id": "N10-3b",
+          "label": "3b",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Länge der Leisten: $28 - 1 = 27$, also 27 m (1 P)\n\nKosten: $27 \\cdot 4{,}5 = 121{,}5$, also **121,50 €** (1 P)"
+        },
+        {
+          "id": "N10-3c",
+          "label": "3c",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "Die Fläche wäre größer: $8 \\cdot 6 = 48$ statt $48 - 3 \\cdot 2 = 42$, also 48 m² statt 42 m² (1 P).\n\nDer Umfang wäre **gleich**: $2 \\cdot 8 + 2 \\cdot 6 = 28$. Die beiden Seiten an der Ecke (3 m und 2 m) ersetzen zwei gleich lange Stücke vom Rand des Rechtecks. Ole hat nur bei der Fläche recht (1 P)."
+        },
+        {
+          "id": "N10-4",
+          "label": "4",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "$2s + 6 = 20$ (1 P), also $2s = 14$ und $s = 7$. Jeder Schenkel ist **7 cm** lang (1 P)."
         }
       ]
     },

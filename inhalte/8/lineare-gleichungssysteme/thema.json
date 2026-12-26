@@ -60,6 +60,14 @@
     {
       "id": "c8",
       "text": "Sachaufgaben mit einem Gleichungssystem lösen und die Lösung im Sachzusammenhang deuten"
+    },
+    {
+      "id": "c9",
+      "text": "Über- und unterbestimmte Gleichungssysteme erkennen"
+    },
+    {
+      "id": "c10",
+      "text": "Gleichungssysteme mit drei Variablen lösen"
     }
   ],
   "phasen": [
@@ -101,12 +109,14 @@
     {
       "id": "p3",
       "name": "Additionsverfahren und Sachaufgaben",
-      "untertitel": "Addieren, Verfahren wählen, Probleme lösen",
+      "untertitel": "Addieren, Verfahren wählen, Probleme lösen, drei Variablen",
       "farbe": "gruen",
       "checkliste": [
         "c6",
         "c7",
-        "c8"
+        "c8",
+        "c9",
+        "c10"
       ]
     }
   ],
@@ -840,6 +850,127 @@
           "punkte": 1,
           "afb": "III",
           "loesung": "Max hat **nicht recht**. Alle Verfahren formen nur äquivalent um und führen deshalb zur selben Lösung. Hat das System genau eine Lösung, gibt es genau ein Zahlenpaar – mindestens eine Rechnung ist falsch. Die Probe in beiden Gleichungen zeigt, welches Paar (wenn überhaupt) stimmt. (Bei unendlich vielen Lösungen ergäbe jedes Verfahren eine wahre Aussage wie $0 = 0$, nicht zwei verschiedene Zahlenpaare.)"
+        }
+      ]
+    },
+    {
+      "id": "N9",
+      "titel": "Zu viele oder zu wenige Gleichungen",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 25,
+      "hilfsmittel": "ohne Taschenrechner",
+      "checkliste": [
+        "c9",
+        "c3",
+        "c8"
+      ],
+      "kategorie": "neu",
+      "bild": "img/st_N9.svg",
+      "pdf": "pdf/N9_Ueber_und_unterbestimmt.pdf",
+      "aufgaben": [
+        {
+          "id": "N9-1a",
+          "label": "1a",
+          "punkte": 2,
+          "afb": "I",
+          "loesung": "$\\text{I} + \\text{II}$ (1 P): $2x = 10$, also $x = 5$\n\nIn I einsetzen (1 P): $5 + y = 7$, also $y = 2$. Die Lösung ist $(5 \\mid 2)$."
+        },
+        {
+          "id": "N9-1b",
+          "label": "1b",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "III: $2 \\cdot 5 + 2 = 12$ ✓. Das überbestimmte System aus I, II und III hat die Lösung $(5 \\mid 2)$."
+        },
+        {
+          "id": "N9-1c",
+          "label": "1c",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "I und II erfüllt nur $(5 \\mid 2)$. Für dieses Zahlenpaar ist aber $2 \\cdot 5 + 2 = 12 \\ne 10$. Kein Zahlenpaar erfüllt alle drei Gleichungen."
+        },
+        {
+          "id": "N9-2a",
+          "label": "2a",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Es gibt nur eine Gleichung für zwei Variablen: $2x + y = 28$. Sie hat viele Lösungen, das System ist unterbestimmt (1 P).\n\nMöglich sind z. B. $(10 \\mid 8)$ und $(12 \\mid 4)$ (1 P)."
+        },
+        {
+          "id": "N9-2b",
+          "label": "2b",
+          "punkte": 3,
+          "afb": "III",
+          "loesung": "Zum Beispiel: Ein Erwachsener und ein Kind zahlen zusammen 18 €, also II: $x + y = 18$ (1 P).\n\n$\\text{I} - \\text{II}$: $x = 10$ (1 P), dann $y = 8$: Erwachsene zahlen 10 €, Kinder 8 € (1 P).\n\nNicht geeignet ist eine Angabe ohne neue Information, z. B. „vier Erwachsene und zwei Kinder zahlen 56 €“."
+        },
+        {
+          "id": "N9-3",
+          "label": "3",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "Kai hat **nicht recht**. Jeder Schnittpunkt liegt nur auf zwei der drei Geraden, er erfüllt also die dritte Gleichung nicht (1 P).\n\nDas System hat **keine** Lösung (1 P).\n\nZusatz: Genau eine Lösung gäbe es, wenn alle drei Geraden durch denselben Punkt gingen."
+        }
+      ]
+    },
+    {
+      "id": "N10",
+      "titel": "Gleichungssysteme mit drei Variablen",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 25,
+      "hilfsmittel": "ohne Taschenrechner",
+      "checkliste": [
+        "c10",
+        "c9",
+        "c6",
+        "c8"
+      ],
+      "kategorie": "neu",
+      "bild": "img/st_N10.svg",
+      "pdf": "pdf/N10_Drei_Variablen.pdf",
+      "aufgaben": [
+        {
+          "id": "N10-1",
+          "label": "1",
+          "punkte": 2,
+          "afb": "I",
+          "loesung": "III: $z = 3$. In II: $y + 3 = 5$, also $y = 2$ (1 P).\n\nIn I: $x + 4 - 3 = 3$, also $x = 2$. Die Lösung ist $(2 \\mid 2 \\mid 3)$ (1 P)."
+        },
+        {
+          "id": "N10-2a",
+          "label": "2a",
+          "punkte": 4,
+          "afb": "II",
+          "loesung": "$z$ eliminieren (2 P):\n\n$\\text{I} + \\text{III}$: $2x + 3y = 8$\n\n$\\text{II} + \\text{III}$: $3x + y = 5$, also $y = 5 - 3x$\n\nEinsetzen (1 P): $2x + 3(5 - 3x) = 8$, also $-7x = -7$ und $x = 1$. Dann ist $y = 5 - 3 = 2$.\n\nIn I (1 P): $1 + 2 + z = 6$, also $z = 3$. Die Lösung ist $(1 \\mid 2 \\mid 3)$."
+        },
+        {
+          "id": "N10-2b",
+          "label": "2b",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "I: $1 + 2 + 3 = 6$ ✓  II: $2 - 2 + 3 = 3$ ✓  III: $1 + 4 - 3 = 2$ ✓"
+        },
+        {
+          "id": "N10-3a",
+          "label": "3a",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "I: $x + y + z = 1{,}7$\n\nII: $y = x + 0{,}1$\n\nIII: $z = 2x$\n\n1 P für I, 1 P für II und III."
+        },
+        {
+          "id": "N10-3b",
+          "label": "3b",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "II und III in I einsetzen (1 P): $x + x + 0{,}1 + 2x = 1{,}7$, also $4x = 1{,}6$ und $x = 0{,}4$\n\n$y = 0{,}4 + 0{,}1 = 0{,}5$ und $z = 2 \\cdot 0{,}4 = 0{,}8$ (1 P)\n\nDer Apfel kostet 0,40 €, die Birne 0,50 € und die Mango 0,80 €."
+        },
+        {
+          "id": "N10-4",
+          "label": "4",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "Lena hat **nicht recht**. Zwei Lösungen sind z. B. $(2 \\mid 0 \\mid 8)$ und $(3 \\mid 1 \\mid 6)$ (1 P).\n\nEs gibt mehr als eine Lösung, die Variablen sind also nicht eindeutig bestimmt: Das System ist unterbestimmt (1 P)."
         }
       ]
     },

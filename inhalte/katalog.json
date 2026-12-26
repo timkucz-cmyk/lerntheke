@@ -44,28 +44,28 @@
           "name": "Terme und Gleichungen",
           "fach": "mathe",
           "aktiv": true,
-          "beschreibung": "Terme umformen, binomische Formeln, Gleichungen und Ungleichungen, Sachprobleme"
+          "beschreibung": "Terme umformen, binomische Formeln, Gleichungen und Ungleichungen, Formeln umstellen, Sachprobleme"
         },
         {
           "id": "flaecheninhalt",
           "name": "Flächeninhalt ebener Figuren",
           "fach": "mathe",
           "aktiv": true,
-          "beschreibung": "Haus der Vierecke, Kongruenzsätze, Konstruktion, Parallelogramm, Dreieck, Trapez, Drachen und Raute, Vielecke"
+          "beschreibung": "Haus der Vierecke, Kongruenzsätze, Konstruktion, Parallelogramm, Dreieck, Trapez, Drachen und Raute, Vielecke, Umfang"
         },
         {
           "id": "lineare-funktionen",
           "name": "Lineare Funktionen",
           "fach": "mathe",
           "aktiv": true,
-          "beschreibung": "Funktionsbegriff, Steigung, y-Achsenabschnitt, Funktionsgleichung, Nullstelle, Schnittpunkt"
+          "beschreibung": "Funktionsbegriff, Steigung, y-Achsenabschnitt, Funktionsgleichung, Nullstelle, Schnittpunkt, lineares Wachstum"
         },
         {
           "id": "lineare-gleichungssysteme",
           "name": "Lineare Gleichungssysteme",
           "fach": "mathe",
           "aktiv": true,
-          "beschreibung": "Gleichungen mit zwei Variablen, grafisch lösen, Anzahl der Lösungen, Gleichsetzungs-, Einsetzungs- und Additionsverfahren, Sachaufgaben"
+          "beschreibung": "Gleichungen mit zwei Variablen, grafisch lösen, Anzahl der Lösungen, Gleichsetzungs-, Einsetzungs- und Additionsverfahren, Sachaufgaben, drei Variablen"
         }
       ]
     },

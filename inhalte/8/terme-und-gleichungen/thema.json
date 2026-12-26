@@ -64,6 +64,10 @@
     {
       "id": "c10",
       "text": "Ungleichungen lösen und an der Zahlengeraden darstellen"
+    },
+    {
+      "id": "c11",
+      "text": "Formeln nach einer Größe umstellen"
     }
   ],
   "phasen": [
@@ -111,7 +115,8 @@
         "c4",
         "c9",
         "c5",
-        "c10"
+        "c10",
+        "c11"
       ]
     }
   ],
@@ -855,6 +860,85 @@
           "punkte": 2,
           "afb": "III",
           "loesung": "Zum Beispiel $-3x < -6 \\quad | :(-3)$, Zeichen umdrehen: $x > 2$.\n\nJede Ungleichung der Form $-kx < -2k$ mit $k > 0$ passt.\n\n1 P passende Ungleichung, 1 P Rechnung."
+        }
+      ]
+    },
+    {
+      "id": "N9",
+      "titel": "Formeln umstellen",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 25,
+      "hilfsmittel": "ohne Taschenrechner",
+      "checkliste": [
+        "c11"
+      ],
+      "kategorie": "neu",
+      "bild": "img/st_N9.svg",
+      "pdf": "pdf/N9_Formeln_umstellen.pdf",
+      "aufgaben": [
+        {
+          "id": "N9-1a",
+          "label": "1a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$U = 4a \\quad | :4$ ergibt $a = \\frac{U}{4}$."
+        },
+        {
+          "id": "N9-1b",
+          "label": "1b",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$A = a \\cdot b \\quad | :a$ ergibt $b = \\frac{A}{a}$."
+        },
+        {
+          "id": "N9-1c",
+          "label": "1c",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "$$U = 2a + 2b \\quad | -2b$$\n\n$$U - 2b = 2a \\quad | :2$$\n\n$$a = \\frac{U - 2b}{2}$$\n\nAuch richtig: $a = \\frac{U}{2} - b$. Je Schritt 1 P."
+        },
+        {
+          "id": "N9-2a",
+          "label": "2a",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "$$v = \\frac{s}{t} \\quad | \\cdot t$$\n\n$$v \\cdot t = s \\quad | :v$$\n\n$$t = \\frac{s}{v}$$\n\n1 P $s = v \\cdot t$, 1 P $t = \\frac{s}{v}$."
+        },
+        {
+          "id": "N9-2b",
+          "label": "2b",
+          "punkte": 2,
+          "afb": "I",
+          "loesung": "$t = \\frac{6}{15} = 0{,}4$, also 0,4 h (1 P). Das sind $0{,}4 \\cdot 60 = 24$ Minuten (1 P)."
+        },
+        {
+          "id": "N9-3",
+          "label": "3",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Beim Teilen durch 4 muss jeder Summand geteilt werden, auch die 12 (1 P).\n\nEinfacher ist es, zuerst 12 abzuziehen:\n\n$$K - 12 = 4n \\quad | :4$$\n\n$$n = \\frac{K - 12}{4}$$\n\n(1 P)\n\nProbe mit $n = 7$: $K = 12 + 28 = 40$ und $\\frac{40 - 12}{4} = 7$ ✓"
+        },
+        {
+          "id": "N9-4a",
+          "label": "4a",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "$$P = 2{,}5k + 4 \\quad | -4$$\n\n$$P - 4 = 2{,}5k \\quad | :2{,}5$$\n\n$$k = \\frac{P - 4}{2{,}5}$$\n\nJe Schritt 1 P."
+        },
+        {
+          "id": "N9-4b",
+          "label": "4b",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$k = \\frac{24 - 4}{2{,}5} = \\frac{20}{2{,}5} = 8$. Man kann 8 km fahren."
+        },
+        {
+          "id": "N9-4c",
+          "label": "4c",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "Für $P \\ge 4$ (1 P): Der Grundpreis fällt immer an. Bei $P = 4$ ist $k = 0$, bei kleineren Preisen wäre $k$ negativ – eine negative Strecke gibt es nicht (1 P)."
         }
       ]
     },
