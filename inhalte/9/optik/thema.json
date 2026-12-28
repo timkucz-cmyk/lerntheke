@@ -56,6 +56,14 @@
     {
       "id": "c7",
       "text": "Bildart, Lage und Größe des Bildes je nach Gegenstandsweite angeben und die Lupe erklären"
+    },
+    {
+      "id": "c8",
+      "text": "Den Aufbau des Auges beschreiben und erklären, wie auf der Netzhaut ein scharfes Bild entsteht"
+    },
+    {
+      "id": "c9",
+      "text": "Optische Geräte erläutern: Lupe, Brille und Fernrohr"
     }
   ],
   "phasen": [
@@ -102,6 +110,16 @@
       "checkliste": [
         "c6",
         "c7"
+      ]
+    },
+    {
+      "id": "p4",
+      "name": "Auge und optische Geräte",
+      "untertitel": "Aufbau des Auges, Brille, Lupe, Fernrohr",
+      "farbe": "rot",
+      "checkliste": [
+        "c8",
+        "c9"
       ]
     }
   ],
@@ -1056,6 +1074,140 @@
           "punkte": 1,
           "afb": "II",
           "loesung": "**D** – Von jedem Punkt des Fensters geht Licht durch alle Teile der Lupe zum selben Bildpunkt. Durch die freie Hälfte kommt von jedem Punkt noch Licht an: Das Bild bleibt vollständig, nur dunkler.\n\n*A oder C gewählt?* Jede Linsenhälfte erzeugt das ganze Bild. *B gewählt?* Die freie Hälfte bündelt weiterhin. → **N8** Aufgabe 3"
+        }
+      ]
+    },
+    {
+      "id": "N12",
+      "titel": "Das Auge",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 25,
+      "hilfsmittel": "Regelheft",
+      "checkliste": [
+        "c8",
+        "c7"
+      ],
+      "kategorie": "neu",
+      "bild": "img/st_N12.svg",
+      "pdf": "pdf/N12_Das_Auge.pdf",
+      "aufgaben": [
+        {
+          "id": "N12-1a",
+          "label": "1a",
+          "punkte": 3,
+          "afb": "I",
+          "loesung": "1 Hornhaut, 2 Iris, 3 Pupille, 4 Augenlinse, 5 Netzhaut, 6 Sehnerv\n\nJe zwei richtige Begriffe 1 P."
+        },
+        {
+          "id": "N12-1b",
+          "label": "1b",
+          "punkte": 2,
+          "afb": "I",
+          "loesung": "- Iris: Sie macht die Pupille größer oder kleiner und regelt so, wie viel Licht ins Auge fällt (1 P).\n- Netzhaut: Auf ihr entsteht das Bild. Ihre Sinneszellen wandeln das Licht in elektrische Signale um, der Sehnerv leitet sie zum Gehirn (1 P)."
+        },
+        {
+          "id": "N12-2a",
+          "label": "2a",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Die Brennweite des Auges beträgt nur etwa 2 cm, der Baum ist 20 m entfernt: $g > 2 \\cdot f$ (1 P).\n\nDas Bild ist also reell, umgekehrt und kleiner als der Baum (1 P)."
+        },
+        {
+          "id": "N12-2b",
+          "label": "2b",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Das Gehirn verarbeitet die Signale der Netzhaut. Es hat gelernt, das umgekehrte Bild richtig zu deuten."
+        },
+        {
+          "id": "N12-3a",
+          "label": "3a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "Es ist immer nur einer der beiden Gegenstände scharf, der andere ist verschwommen."
+        },
+        {
+          "id": "N12-3b",
+          "label": "3b",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Die Augenlinse wird stärker gewölbt (1 P).\n\nDadurch wird ihre Brennweite kleiner. Das Licht des nahen Stifts wird stark genug gebrochen, sodass das scharfe Bild wieder auf der Netzhaut liegt (1 P)."
+        },
+        {
+          "id": "N12-3c",
+          "label": "3c",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "Die Aussage ist **falsch**. Im Fotoapparat ändert sich der Abstand zwischen Linse und Sensor, die Brennweite bleibt gleich (1 P).\n\nIm Auge bleibt der Abstand zur Netzhaut gleich, dafür ändert sich die Brennweite der Augenlinse (1 P).\n\nGemeinsam ist beiden, dass eine Sammellinse ein reelles, umgekehrtes Bild erzeugt."
+        }
+      ]
+    },
+    {
+      "id": "N13",
+      "titel": "Brille, Lupe und Fernrohr",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 25,
+      "hilfsmittel": "Regelheft",
+      "checkliste": [
+        "c9",
+        "c8",
+        "c7",
+        "c4"
+      ],
+      "kategorie": "neu",
+      "bild": "img/st_N13.svg",
+      "pdf": "pdf/N13_Brille_Lupe_Fernrohr.pdf",
+      "aufgaben": [
+        {
+          "id": "N13-1a",
+          "label": "1a",
+          "punkte": 2,
+          "afb": "I",
+          "loesung": "- Auge A: Die Strahlen treffen sich schon **vor** der Netzhaut.\n- Auge B: Die Strahlen würden sich erst **hinter** der Netzhaut treffen (zusammen 1 P).\n\nAuf der Netzhaut entsteht beide Male ein Fleck statt eines Punktes: Das Bild ist unscharf (1 P)."
+        },
+        {
+          "id": "N13-1b",
+          "label": "1b",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "- Auge A ist **kurzsichtig**: Es sieht ferne Gegenstände unscharf (1 P).\n- Auge B ist **weitsichtig**: Es sieht nahe Gegenstände unscharf (1 P)."
+        },
+        {
+          "id": "N13-1c",
+          "label": "1c",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "- Auge A: **Zerstreuungslinse**. Sie weitet das Licht vor dem Auge etwas auf, der Treffpunkt rückt nach hinten auf die Netzhaut (1 P).\n- Auge B: **Sammellinse**. Sie bündelt das Licht schon vor dem Auge etwas, der Treffpunkt rückt nach vorn auf die Netzhaut (1 P)."
+        },
+        {
+          "id": "N13-2",
+          "label": "2",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Vergrößert wie eine Lupe wirkt nur eine Sammellinse. Die Brille gleicht also Weitsichtigkeit aus. Auch richtig: Alterssichtigkeit."
+        },
+        {
+          "id": "N13-3a",
+          "label": "3a",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Das Okular wirkt als **Lupe**: Man sieht ein vergrößertes virtuelles Bild des Zwischenbildes (1 P).\n\nNur dann wirkt das Okular als Lupe. Weiter weg entstünde wieder ein reelles Bild hinter dem Okular (1 P)."
+        },
+        {
+          "id": "N13-3b",
+          "label": "3b",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Das Zwischenbild liegt $60\\,\\mathrm{cm}$ hinter dem Objektiv und $4\\,\\mathrm{cm}$ vor dem Okular (1 P).\n\n$60\\,\\mathrm{cm} + 4\\,\\mathrm{cm} = 64\\,\\mathrm{cm}$ (1 P)"
+        },
+        {
+          "id": "N13-3c",
+          "label": "3c",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "Das Zwischenbild ist reell und umgekehrt. Das Okular dreht es als Lupe nicht wieder um, denn das Bild einer Lupe ist aufrecht zum Zwischenbild (1 P).\n\nBeim Mond stört das kaum. Bei einem Schiff stört es, deshalb richten Ferngläser das Bild mit Prismen wieder auf (1 P)."
         }
       ]
     },

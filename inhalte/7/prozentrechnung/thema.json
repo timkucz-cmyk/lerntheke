@@ -3,7 +3,7 @@
   "titel": "Prozent- und Zinsrechnung",
   "fach": "mathe",
   "anrede": "du",
-  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | Taschenrechner nur in N6 | V3 am Ende: Probearbeit wie in der Klassenarbeit, dort ohne Regelheft",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | Taschenrechner nur in N6 und N7 | V3 am Ende: Probearbeit wie in der Klassenarbeit, dort ohne Regelheft",
   "checkliste": [
     {
       "id": "g1",
@@ -44,6 +44,10 @@
     {
       "id": "c6",
       "text": "Prozentangaben in Alltag und Werbung beurteilen (Worauf bezieht sich der Grundwert?)"
+    },
+    {
+      "id": "c7",
+      "text": "Zinseszinsen berechnen: das Guthaben nach mehreren Jahren bestimmen, wenn die Zinsen auf dem Konto bleiben"
     }
   ],
   "phasen": [
@@ -78,7 +82,8 @@
       "checkliste": [
         "c4",
         "c5",
-        "c6"
+        "c6",
+        "c7"
       ]
     }
   ],
@@ -733,6 +738,65 @@
           "punkte": 2,
           "afb": "III",
           "loesung": "Laden A: 3 Paar zum Preis von 2, also $2 \\cdot 6 = 12$ €. Pro Paar sind das $12 : 3 = 4$ €. Man spart ein Drittel, also etwa 33 %.\n\nLaden B: pro Paar $0{,}7 \\cdot 6 = 4{,}2$, also 4,20 €. Man spart 30 %.\n\n- Wer **3 Paar** braucht, kauft bei A günstiger (12 € statt 12,60 €).\n- Wer nur **1 oder 2 Paar** braucht, kauft bei B günstiger (2 Paar: 8,40 € statt 12 €).\n- Bei mehr Paaren wechselt es: 4 Paar A 18 €, B 16,80 €; 6 Paar A 24 €, B 25,20 €.\n\nEs kommt also darauf an, wie viele Paare man wirklich braucht. Bei A lohnt es sich nur in vollen Dreierpacks.\n\n1 P Vergleich pro Paar, 1 P Beurteilung mit Bedingung."
+        }
+      ]
+    },
+    {
+      "id": "N7",
+      "titel": "Zinseszins",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 25,
+      "hilfsmittel": "Taschenrechner",
+      "checkliste": [
+        "c7",
+        "c5"
+      ],
+      "kategorie": "neu",
+      "bild": "img/st_N7.svg",
+      "pdf": "pdf/N7_Zinseszins.pdf",
+      "aufgaben": [
+        {
+          "id": "N7-1a",
+          "label": "1a",
+          "punkte": 3,
+          "afb": "I",
+          "loesung": "| Jahr | Guthaben am Anfang | Zinsen | Guthaben am Ende |\n|---|---|---|---|\n| 1 | 2000 € | 60 € | 2060 € |\n| 2 | 2060 € | 61,80 € | 2121,80 € |\n| 3 | 2121,80 € | 63,65 € | 2185,45 € |\n\nZinsen im 3. Jahr: $2121{,}80 \\cdot 0{,}03 = 63{,}654 \\approx 63{,}65$\n\nJe Zeile 1 P."
+        },
+        {
+          "id": "N7-1b",
+          "label": "1b",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Die Zinsen kommen zum Guthaben dazu. Im nächsten Jahr ist der Grundwert größer, also sind auch 3 % davon mehr."
+        },
+        {
+          "id": "N7-2a",
+          "label": "2a",
+          "punkte": 1,
+          "afb": "II",
+          "loesung": "Am Jahresende sind es 100 % Guthaben und 3 % Zinsen, zusammen $103\\,\\% = 1{,}03$."
+        },
+        {
+          "id": "N7-2b",
+          "label": "2b",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Jedes Jahr wird mit 1,03 multipliziert, also fünfmal (1 P):\n\n$2000 \\cdot 1{,}03 \\cdot 1{,}03 \\cdot 1{,}03 \\cdot 1{,}03 \\cdot 1{,}03 = 2000 \\cdot 1{,}03^5 \\approx 2318{,}55$\n\nMila hat nach 5 Jahren **2318,55 €** (1 P). Wer jedes Jahr auf Cent rundet, erhält 2318,54 €, das ist auch richtig.\n\n*2300 € heraus?* Dann hast du fünfmal 60 € addiert und den Zinseszins vergessen."
+        },
+        {
+          "id": "N7-3",
+          "label": "3",
+          "punkte": 3,
+          "afb": "II",
+          "loesung": "Angebot A (1 P): $5000 \\cdot 0{,}04 = 200$ und $10 \\cdot 200 = 2000$, also **2000 €**.\n\nAngebot B: Guthaben nach 10 Jahren $5000 \\cdot 1{,}04^{10} \\approx 7401{,}22$ (1 P). Zinsen: $7401{,}22 - 5000 = 2401{,}22$, also **2401,22 €** (1 P). Wer jedes Jahr auf Cent rundet, erhält 2401,21 €, das ist auch richtig."
+        },
+        {
+          "id": "N7-4",
+          "label": "4",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "Nach 14 Jahren: $100 \\cdot 1{,}05^{14} \\approx 197{,}99$. Nach 15 Jahren: $100 \\cdot 1{,}05^{15} \\approx 207{,}89$ (1 P).\n\nJules Aussage ist **falsch**. Das Guthaben hat sich schon nach 15 Jahren mehr als verdoppelt, weil auch die Zinsen verzinst werden (1 P).\n\nEs genügt auch die Rechnung für 20 Jahre: $100 \\cdot 1{,}05^{20} \\approx 265{,}33$, das ist deutlich mehr als 200 €."
         }
       ]
     },

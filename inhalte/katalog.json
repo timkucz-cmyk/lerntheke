@@ -24,7 +24,7 @@
           "name": "Prozent- und Zinsrechnung",
           "fach": "mathe",
           "aktiv": true,
-          "beschreibung": "Grundwert, Prozentwert, Prozentsatz, Rabatte, Preiserhöhungen und Zinsen – mit dem Dreisatz als Grundlage"
+          "beschreibung": "Grundwert, Prozentwert, Prozentsatz, Rabatte, Preiserhöhungen, Zinsen und Zinseszins – mit dem Dreisatz als Grundlage"
         },
         {
           "id": "geometrie",
@@ -78,7 +78,7 @@
           "name": "Quadratische Funktionen – Lerntheke",
           "fach": "mathe",
           "aktiv": true,
-          "beschreibung": "Normalparabel, Scheitelpunktform, Normalform, quadratische Ergänzung, quadratische Gleichungen, p,q-Formel, Modellieren"
+          "beschreibung": "Normalparabel, Scheitelpunktform, Normalform, quadratische Ergänzung, quadratische Gleichungen, p,q-Formel, Wurzelgleichungen, Modellieren"
         },
         {
           "id": "pythagoras",
@@ -92,7 +92,7 @@
           "name": "Optik – Lerntheke",
           "fach": "physik",
           "aktiv": true,
-          "beschreibung": "Licht und Schatten, Reflexion und Spiegelbild, Lichtbrechung, Totalreflexion, Sammel- und Zerstreuungslinsen, Brennpunkt, Bildentstehung, Lupe"
+          "beschreibung": "Licht und Schatten, Reflexion und Spiegelbild, Lichtbrechung, Totalreflexion, Sammel- und Zerstreuungslinsen, Brennpunkt, Bildentstehung, Lupe, Auge, Brille, Fernrohr"
         },
         {
           "id": "reelle-zahlen",
@@ -210,7 +210,7 @@
           "name": "Potenzen – Lerntheke",
           "fach": "mathe",
           "aktiv": true,
-          "beschreibung": "Potenzschreibweise, negative und gebrochene Exponenten, Potenzgesetze, wissenschaftliche Schreibweise"
+          "beschreibung": "Potenzschreibweise, negative und gebrochene Exponenten, Potenzgesetze, wissenschaftliche Schreibweise, ganzrationale Funktionen, biquadratische Gleichungen"
         },
         {
           "id": "bewegungen",

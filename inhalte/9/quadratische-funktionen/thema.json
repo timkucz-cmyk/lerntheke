@@ -80,6 +80,10 @@
     {
       "id": "c13",
       "text": "Sachprobleme mit quadratischen Gleichungen lösen, größte und kleinste Werte über den Scheitelpunkt bestimmen und Ergebnisse deuten"
+    },
+    {
+      "id": "c14",
+      "text": "Einfache Wurzelgleichungen durch Quadrieren lösen und die Lösungen mit der Probe prüfen"
     }
   ],
   "phasen": [
@@ -129,7 +133,8 @@
         "c8",
         "c9",
         "c10",
-        "c11"
+        "c11",
+        "c14"
       ]
     },
     {
@@ -1277,6 +1282,73 @@
           "punkte": 1,
           "afb": "II",
           "loesung": "Durch 4 teilen: $x^2 + 10x - 11 = 0$; $x_{1,2} = -5 \\pm \\sqrt{25 + 11} = -5 \\pm 6$, also $x_1 = 1$ (die Lösung $-11$ ist keine Breite). Der Weg ist **1 m** breit. Probe: $14 \\cdot 10 = 140$ ✓"
+        }
+      ]
+    },
+    {
+      "id": "N15",
+      "titel": "Wurzelgleichungen",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 25,
+      "hilfsmittel": "ohne Taschenrechner",
+      "checkliste": [
+        "c14",
+        "c10",
+        "g6"
+      ],
+      "kategorie": "neu",
+      "bild": "img/st_N15.svg",
+      "pdf": "pdf/N15_Wurzelgleichungen.pdf",
+      "aufgaben": [
+        {
+          "id": "N15-1a",
+          "label": "1a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "Quadrieren: $x - 3 = 16$, also $x = 19$. Probe: $\\sqrt{19 - 3} = \\sqrt{16} = 4$ ✓"
+        },
+        {
+          "id": "N15-1b",
+          "label": "1b",
+          "punkte": 2,
+          "afb": "I",
+          "loesung": "Wurzel allein (1 P): $\\sqrt{2x + 1} = 3$\n\nQuadrieren (1 P): $2x + 1 = 9$, also $x = 4$. Probe: $\\sqrt{9} - 3 = 0$ ✓"
+        },
+        {
+          "id": "N15-2a",
+          "label": "2a",
+          "punkte": 3,
+          "afb": "II",
+          "loesung": "Quadrieren (1 P): $x + 6 = x^2$, also $x^2 - x - 6 = 0$\n\np,q-Formel (1 P): $x = 0{,}5 \\pm \\sqrt{0{,}25 + 6} = 0{,}5 \\pm 2{,}5$, also $x = 3$ oder $x = -2$\n\nProbe (1 P): $\\sqrt{3 + 6} = 3$ ✓, aber $\\sqrt{-2 + 6} = 2 \\ne -2$ ✗\n\nDie einzige Lösung ist $x = 3$."
+        },
+        {
+          "id": "N15-2b",
+          "label": "2b",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Quadrieren: $4x - 3 = x^2$, also $x^2 - 4x + 3 = 0$. p,q-Formel: $x = 2 \\pm 1$, also $x = 1$ oder $x = 3$ (1 P)\n\nProbe (1 P): $\\sqrt{4 - 3} = 1$ ✓ und $\\sqrt{12 - 3} = 3$ ✓\n\nHier sind beide Zahlen Lösungen."
+        },
+        {
+          "id": "N15-3",
+          "label": "3",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Eine Quadratwurzel ist nie negativ, also kann sie nicht $-3$ sein (1 P).\n\nProbe für $x = 7$: $\\sqrt{7 + 2} = 3 \\ne -3$ ✗. Toms Zahl kommt nur durch das Quadrieren zustande, denn $3^2 = (-3)^2$ (1 P)."
+        },
+        {
+          "id": "N15-4a",
+          "label": "4a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$2 = \\sqrt{\\frac{h}{5}}$, quadrieren: $4 = \\frac{h}{5}$, also $h = 20$. Der Brunnen ist etwa **20 m** tief."
+        },
+        {
+          "id": "N15-4b",
+          "label": "4b",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "Quadrieren liefert $t^2 = \\frac{h}{5}$, also $h = 5t^2$ (1 P).\n\nBei doppelter Zeit: $5 \\cdot (2t)^2 = 4 \\cdot 5t^2$. Die Aussage ist **falsch**, der Brunnen ist viermal so tief (1 P).\n\nEin Gegenbeispiel genügt auch: 2 s → 20 m, 4 s → 80 m."
         }
       ]
     },

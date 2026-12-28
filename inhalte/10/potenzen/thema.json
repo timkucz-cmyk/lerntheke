@@ -3,7 +3,7 @@
   "titel": "Potenzen",
   "fach": "mathe",
   "anrede": "du",
-  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | Test ohne Hilfsmittel, Taschenrechner nur in V1 bis V3 | Nach Selbsteinschätzung auswählen | V4 am Ende: Probearbeit ganz ohne Hilfsmittel",
+  "hinweis": "Unsicher bei den Grundlagen? Mit G1 starten | Test ohne Hilfsmittel, Taschenrechner nur in V1 bis V3 | N10 und N11 gehören zum späteren Thema „Vertiefung Funktionen“, nicht zum Test | V4 am Ende: Probearbeit ganz ohne Hilfsmittel",
   "checkliste": [
     {
       "id": "g1",
@@ -60,6 +60,14 @@
     {
       "id": "c9",
       "text": "Die wissenschaftliche Schreibweise nutzen: mit Zahlen in wissenschaftlicher Schreibweise rechnen und sehr große und sehr kleine Größen vergleichen"
+    },
+    {
+      "id": "c10",
+      "text": "Ganzrationale Funktionen erkennen und beschreiben: Grad, Koeffizienten, Verhalten im Unendlichen"
+    },
+    {
+      "id": "c11",
+      "text": "Potenzgleichungen durch Wurzelziehen, Gleichungen durch Ausklammern und biquadratische Gleichungen lösen"
     }
   ],
   "phasen": [
@@ -107,6 +115,16 @@
       "checkliste": [
         "c8",
         "c9"
+      ]
+    },
+    {
+      "id": "p4",
+      "name": "Vertiefung Funktionen",
+      "untertitel": "Ganzrationale Funktionen, Gleichungen höheren Grades",
+      "farbe": "rot",
+      "checkliste": [
+        "c10",
+        "c11"
       ]
     }
   ],
@@ -1016,6 +1034,132 @@
           "punkte": 2,
           "afb": "III",
           "loesung": "Dauer: $40 \\cdot 24 \\cdot 3600\\,\\mathrm{s} = 3\\,456\\,000\\,\\mathrm{s} \\approx 3{,}5 \\cdot 10^6\\,\\mathrm{s}$\n\nDatenmenge: $\\left(0{,}5 \\cdot 10^6\\right) \\cdot \\left(3{,}456 \\cdot 10^6\\right) \\approx 1{,}7 \\cdot 10^{12}$ Byte\n\nDas ist mehr als $10^{12}$ Byte: Eine 1-TB-Festplatte reicht nicht, man bräuchte etwa das 1,7-Fache. Die Festplatte würde reichen, wenn die Kamera z. B. nur bei Bewegung oder mit geringerer Auflösung filmt (weniger als etwa $0{,}29\\,\\mathrm{MB}$ pro Sekunde).\n\n1 P Datenmenge, 1 P Beurteilung mit Bezug zu den Annahmen."
+        }
+      ]
+    },
+    {
+      "id": "N10",
+      "titel": "Ganzrationale Funktionen",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 25,
+      "hilfsmittel": "ohne Taschenrechner",
+      "checkliste": [
+        "c10",
+        "c1"
+      ],
+      "kategorie": "neu",
+      "bild": "img/st_N10.svg",
+      "pdf": "pdf/N10_Ganzrationale_Funktionen.pdf",
+      "aufgaben": [
+        {
+          "id": "N10-1a",
+          "label": "1a",
+          "punkte": 3,
+          "afb": "I",
+          "loesung": "- $f_1$ ist ganzrational, Grad 4 (1 P).\n- $f_3$ ist ganzrational, denn $f_3(x) = x^3 - 5x$. Der Grad ist 3 (1 P).\n- $f_2$ und $f_4$ sind nicht ganzrational: $\\frac{2}{x} = 2x^{-1}$ und $\\sqrt{x} = x^{\\frac{1}{2}}$. Die Exponenten $-1$ und $\\frac{1}{2}$ sind keine natürlichen Zahlen (1 P)."
+        },
+        {
+          "id": "N10-1b",
+          "label": "1b",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "Grad 3; Koeffizienten: $-1$ (bei $x^3$), $0$ (bei $x^2$), $4$ (bei $x$) und $-7$"
+        },
+        {
+          "id": "N10-2a",
+          "label": "2a",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "$2 \\cdot 100^3 = 2\\,000\\,000$, $-10 \\cdot 100^2 = -100\\,000$ und $1$ (1 P)\n\nDer erste Summand ist vom Betrag her 20-mal so groß wie der zweite. Allgemein ist das Verhältnis $\\frac{2x^3}{10x^2} = \\frac{x}{5}$, es wächst mit $x$ (1 P)."
+        },
+        {
+          "id": "N10-2b",
+          "label": "2b",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "- $f$ verhält sich wie $2x^3$: Für $x \\to \\infty$ gilt $f(x) \\to \\infty$, für $x \\to -\\infty$ gilt $f(x) \\to -\\infty$ (1 P).\n- $g$ verhält sich wie $-x^4$: Für $x \\to \\infty$ und für $x \\to -\\infty$ gilt $g(x) \\to -\\infty$ (1 P)."
+        },
+        {
+          "id": "N10-3",
+          "label": "3",
+          "punkte": 3,
+          "afb": "II",
+          "loesung": "- $f$ gehört zu **B**: Grad 3, positiver Koeffizient. Der Graph kommt von links unten und geht nach rechts oben.\n- $g$ gehört zu **C**: Grad 4, positiver Koeffizient. Der Graph geht auf beiden Seiten nach oben.\n- $h$ gehört zu **A**: Grad 3, negativer Koeffizient. Der Graph kommt von links oben und geht nach rechts unten.\n\nJe richtigem Graphen mit Begründung 1 P."
+        },
+        {
+          "id": "N10-4",
+          "label": "4",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "Die Aussage ist **richtig**. Der größte Exponent 3 ist ungerade: Auf der einen Seite gehen die Funktionswerte gegen $\\infty$, auf der anderen gegen $-\\infty$ (1 P).\n\nDer Graph hat keine Lücken und keine Sprünge. Er muss die x-Achse also mindestens einmal schneiden (1 P)."
+        }
+      ]
+    },
+    {
+      "id": "N11",
+      "titel": "Gleichungen höheren Grades",
+      "typ": "wahl",
+      "sozialform": "einzel",
+      "dauer_min": 25,
+      "hilfsmittel": "ohne Taschenrechner",
+      "checkliste": [
+        "c11",
+        "c3",
+        "g4"
+      ],
+      "kategorie": "neu",
+      "bild": "img/st_N11.svg",
+      "pdf": "pdf/N11_Gleichungen_hoeheren_Grades.pdf",
+      "aufgaben": [
+        {
+          "id": "N11-1a",
+          "label": "1a",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$x = \\sqrt[3]{27} = 3$"
+        },
+        {
+          "id": "N11-1b",
+          "label": "1b",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$x^4 = 16$, also $x = 2$ oder $x = -2$"
+        },
+        {
+          "id": "N11-1c",
+          "label": "1c",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "$x^4 = -16$. Es gibt keine Lösung, denn $x^4$ ist nie negativ."
+        },
+        {
+          "id": "N11-2",
+          "label": "2",
+          "punkte": 3,
+          "afb": "II",
+          "loesung": "Ausklammern (1 P): $x \\cdot (x^2 - 5x + 6) = 0$, also $x = 0$ oder $x^2 - 5x + 6 = 0$\n\np,q-Formel (1 P): $x = 2{,}5 \\pm \\sqrt{6{,}25 - 6} = 2{,}5 \\pm 0{,}5$\n\nLösungen (1 P): $x = 0$, $x = 2$ oder $x = 3$\n\nAuch richtig statt der p,q-Formel: $(x - 2) \\cdot (x - 3) = 0$.\n\n*Durch x geteilt?* Dann fehlt die Lösung $x = 0$."
+        },
+        {
+          "id": "N11-3a",
+          "label": "3a",
+          "punkte": 3,
+          "afb": "II",
+          "loesung": "Einsetzen (1 P): $u^2 - 13u + 36 = 0$\n\np,q-Formel (1 P): $u = 6{,}5 \\pm \\sqrt{42{,}25 - 36} = 6{,}5 \\pm 2{,}5$, also $u = 9$ oder $u = 4$\n\nZurück zu $x$ (1 P): $x^2 = 9$ oder $x^2 = 4$, also $x = 3$, $x = -3$, $x = 2$ oder $x = -2$"
+        },
+        {
+          "id": "N11-3b",
+          "label": "3b",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "$u^2 - 3u - 4 = 0$, also $u = 1{,}5 \\pm \\sqrt{2{,}25 + 4} = 1{,}5 \\pm 2{,}5$: $u = 4$ oder $u = -1$ (1 P)\n\n$x^2 = 4$ liefert $x = 2$ oder $x = -2$. $x^2 = -1$ hat keine Lösung (1 P)."
+        },
+        {
+          "id": "N11-4",
+          "label": "4",
+          "punkte": 2,
+          "afb": "III",
+          "loesung": "$u^2 + 3u + 2 = 0$ hat die Lösungen $u = -1$ und $u = -2$. Beide sind negativ, also gibt es kein $x$ mit $x^2 = u$ (1 P).\n\nDie Gleichung hat keine Lösung, Mias Aussage ist **falsch** (1 P).\n\nAuch ohne Rechnung: $x^4 + 3x^2 + 2$ ist immer mindestens 2."
         }
       ]
     },
