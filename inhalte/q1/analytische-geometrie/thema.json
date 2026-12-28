@@ -43,7 +43,7 @@
     },
     {
       "id": "c4",
-      "text": "Mit dem Vektorprodukt Flächeninhalte von Dreiecken und Parallelogrammen berechnen"
+      "text": "Mit dem Vektorprodukt Flächeninhalte von Dreiecken und Parallelogrammen berechnen, damit auch Rauminhalte von Prismen"
     },
     {
       "id": "c5",
@@ -294,6 +294,13 @@
           "loesung": "Ansatz $r\\vec u+s\\vec v+k\\vec z=\\vec 0$: (I) $r+k=0$, (II) $2r+s=0$, (III) $3s+k=0$\n\nAus (I) $k=-r$, aus (II) $s=-2r$; in (III): $-6r-r=-7r=0$, also $r=0$ und damit $s=k=0$.\n\nNur die triviale Lösung: $\\vec u$, $\\vec v$, $\\vec z$ sind linear unabhängig."
         },
         {
+          "id": "G2-1c",
+          "label": "1c",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "Zu a): $\\vec u$, $\\vec v$, $\\vec w$ sind linear abhängig, sie liegen in einer Ebene.\n\nZu b): $\\vec u$, $\\vec v$, $\\vec z$ sind linear unabhängig, sie liegen nicht in einer Ebene."
+        },
+        {
           "id": "G2-2",
           "label": "2",
           "punkte": 1,
@@ -407,7 +414,7 @@
       "titel": "Skalarprodukt und Vektorprodukt",
       "typ": "wahl",
       "sozialform": "einzel",
-      "dauer_min": 15,
+      "dauer_min": 20,
       "hilfsmittel": "ohne",
       "checkliste": [
         "c2",
@@ -446,6 +453,13 @@
           "punkte": 1,
           "afb": "II",
           "loesung": "$\\overrightarrow{AB}\\circ\\overrightarrow{AC}=-4+2+2=0$: Das Dreieck hat bei A einen rechten Winkel. $\\overrightarrow{AB}$ und $\\overrightarrow{AC}$ sind dann die Katheten, also $A=\\tfrac12\\cdot3\\cdot3=4{,}5$ FE (mit $|\\overrightarrow{AB}|=|\\overrightarrow{AC}|=3$). Bei einem nicht rechtwinkligen Dreieck wäre dieser Term zu groß."
+        },
+        {
+          "id": "N2-2c",
+          "label": "2c",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "$\\overrightarrow{PQ}\\times\\overrightarrow{PR}=\\begin{pmatrix} 4 \\\\ 0 \\\\ 0 \\end{pmatrix}\\times\\begin{pmatrix} 1 \\\\ 3 \\\\ 0 \\end{pmatrix}=\\begin{pmatrix} 0 \\\\ 0 \\\\ 12 \\end{pmatrix}$, also $G=\\tfrac12\\cdot12=6$ FE (1 P). Auch richtig: Grundseite 4, Höhe 3, $G=\\tfrac12\\cdot4\\cdot3$.\n\n$V=G\\cdot h=6\\cdot5=30$ VE (1 P)"
         },
         {
           "id": "N2-3a",
@@ -725,7 +739,7 @@
       "titel": "Ebenen in drei Formen",
       "typ": "wahl",
       "sozialform": "einzel",
-      "dauer_min": 20,
+      "dauer_min": 25,
       "hilfsmittel": "WTR",
       "checkliste": [
         "c5",
@@ -745,29 +759,43 @@
           "loesung": "Stützvektor $\\vec a$, Spannvektoren $\\overrightarrow{AB}=\\begin{pmatrix} 2 \\\\ -1 \\\\ -2 \\end{pmatrix}$ und $\\overrightarrow{AC}=\\begin{pmatrix} -1 \\\\ 1 \\\\ 0 \\end{pmatrix}$:\n\n$$E:\\ \\vec x=\\begin{pmatrix} 1 \\\\ 2 \\\\ 2 \\end{pmatrix}+r\\cdot\\begin{pmatrix} 2 \\\\ -1 \\\\ -2 \\end{pmatrix}+s\\cdot\\begin{pmatrix} -1 \\\\ 1 \\\\ 0 \\end{pmatrix},\\quad r,s\\in\\mathbb{R}$$\n\nAndere Stützpunkte und Vielfache der Spannvektoren sind ebenfalls richtig."
         },
         {
-          "id": "N3-1b",
+          "id": "N3-1f",
           "label": "1b",
+          "punkte": 2,
+          "afb": "I",
+          "loesung": "$r=2$, $s=1$: $\\begin{pmatrix} 1 \\\\ 0 \\\\ 2 \\end{pmatrix}+\\begin{pmatrix} 2 \\\\ 2 \\\\ 0 \\end{pmatrix}+\\begin{pmatrix} 0 \\\\ 2 \\\\ 1 \\end{pmatrix}=\\begin{pmatrix} 3 \\\\ 4 \\\\ 3 \\end{pmatrix}$, Punkt $(3 \\mid 4 \\mid 3)$ (1 P)\n\n$r=-1$, $s=0$: $\\begin{pmatrix} 1 \\\\ 0 \\\\ 2 \\end{pmatrix}-\\begin{pmatrix} 1 \\\\ 1 \\\\ 0 \\end{pmatrix}=\\begin{pmatrix} 0 \\\\ -1 \\\\ 2 \\end{pmatrix}$, Punkt $(0 \\mid -1 \\mid 2)$ (1 P)"
+        },
+        {
+          "id": "N3-1g",
+          "label": "1c",
+          "punkte": 1,
+          "afb": "I",
+          "loesung": "(I) $1+r=2$, also $r=1$; (III) $2+s=4$, also $s=2$.\n\nProbe in (II): $r+2s=1+4=5$ – passt. R liegt in H."
+        },
+        {
+          "id": "N3-1b",
+          "label": "1d",
           "punkte": 2,
           "afb": "I",
           "loesung": "$$\\overrightarrow{AB}\\times\\overrightarrow{AC}=\\begin{pmatrix} (-1)\\cdot0-(-2)\\cdot1 \\\\ (-2)\\cdot(-1)-2\\cdot0 \\\\ 2\\cdot1-(-1)\\cdot(-1) \\end{pmatrix}=\\begin{pmatrix} 2 \\\\ 2 \\\\ 1 \\end{pmatrix}$$\n\nAlso $\\vec n=\\begin{pmatrix} 2 \\\\ 2 \\\\ 1 \\end{pmatrix}$. Gleichwertig: $\\vec n$ aus $\\vec n\\circ\\overrightarrow{AB}=0$ und $\\vec n\\circ\\overrightarrow{AC}=0$ mit einer frei gewählten Koordinate."
         },
         {
           "id": "N3-1c",
-          "label": "1c",
+          "label": "1e",
           "punkte": 1,
           "afb": "I",
           "loesung": "$$E:\\ \\begin{pmatrix} 2 \\\\ 2 \\\\ 1 \\end{pmatrix}\\circ\\left(\\vec x-\\begin{pmatrix} 1 \\\\ 2 \\\\ 2 \\end{pmatrix}\\right)=0$$\n\nAuch mit dem Malpunkt statt $\\circ$ oder in der Reihenfolge $(\\vec x-\\vec a)\\circ\\vec n=0$ richtig."
         },
         {
           "id": "N3-1d",
-          "label": "1d",
+          "label": "1f",
           "punkte": 2,
           "afb": "II",
           "loesung": "Ansatz mit $\\vec n$: $2x_1+2x_2+x_3=d$\n\nPunktprobe mit A: $d=2\\cdot1+2\\cdot2+1\\cdot2=8$\n\n$$E:\\ 2x_1+2x_2+x_3=8$$\n\n(Gleichwertig: Normalengleichung ausmultiplizieren.)"
         },
         {
           "id": "N3-1e",
-          "label": "1e",
+          "label": "1g",
           "punkte": 1,
           "afb": "I",
           "loesung": "$2\\cdot1+2\\cdot1+3=7\\neq8$ – Q liegt nicht in E."
@@ -994,7 +1022,7 @@
       "titel": "Lage, Schnitt, Winkel",
       "typ": "wahl",
       "sozialform": "einzel",
-      "dauer_min": 25,
+      "dauer_min": 30,
       "hilfsmittel": "WTR",
       "checkliste": [
         "c8",
@@ -1043,22 +1071,30 @@
           "loesung": "$\\vec n_G=\\begin{pmatrix} 2 \\\\ -1 \\\\ 2 \\end{pmatrix}$ ist kein Vielfaches von $\\vec n_E=\\begin{pmatrix} 1 \\\\ 2 \\\\ 2 \\end{pmatrix}$ (erste Komponente: Faktor 2, zweite: Faktor $-0{,}5$). Also schneiden sich E und G.\n\n$$\\cos\\varphi=\\dfrac{|\\vec n_E\\circ\\vec n_G|}{|\\vec n_E|\\cdot|\\vec n_G|}=\\dfrac{|2-2+4|}{3\\cdot3}=\\dfrac49$$\n\n$\\varphi\\approx63{,}61^\\circ$"
         },
         {
-          "id": "N6-3a",
+          "id": "N6-3d",
           "label": "3a",
+          "punkte": 2,
+          "afb": "II",
+          "loesung": "Von der Seite zählen nur $x_1$ und $x_3$: K liegt 8 m vor der Wand in 5 m Höhe, die Wand ist 3 m hoch (1 P).\n\nDer Lichtstrahl fällt auf 2 m nach links um 1 m und trifft die Wand (1 P).",
+          "loesung_bild": "img/N6-3d.png"
+        },
+        {
+          "id": "N6-3a",
+          "label": "3b",
           "punkte": 2,
           "afb": "I",
           "loesung": "Lichtstrahl durch K: $\\vec x=\\begin{pmatrix} 8 \\\\ 6 \\\\ 5 \\end{pmatrix}+t\\cdot\\begin{pmatrix} -2 \\\\ 1 \\\\ -1 \\end{pmatrix}$\n\nBoden $x_3=0$: $5-t=0$, $t=5$, Punkt $(-2 \\mid 11 \\mid 0)$.\n\nWegen $x_1=-2<0$ läge der Punkt im Gebäude: Der Strahl trifft vorher die Wand."
         },
         {
           "id": "N6-3b",
-          "label": "3b",
+          "label": "3c",
           "punkte": 2,
           "afb": "II",
           "loesung": "Wand $x_1=0$: $8-2t=0$, $t=4$, Schattenpunkt $W(0 \\mid 10 \\mid 1)$.\n\nDer Schatten der Plattformkante liegt 1 m über dem Boden an der Wand (unterhalb der Wandhöhe von 3 m)."
         },
         {
           "id": "N6-3c",
-          "label": "3c",
+          "label": "3d",
           "punkte": 2,
           "afb": "III",
           "loesung": "Punkt $H(8 \\mid 6 \\mid h)$, Strahl $\\vec x=\\begin{pmatrix} 8 \\\\ 6 \\\\ h \\end{pmatrix}+t\\cdot\\begin{pmatrix} -2 \\\\ 1 \\\\ -1 \\end{pmatrix}$\n\nBoden: $h-t=0$, also $t=h$; dort ist $x_1=8-2h$.\n\nSchatten vor der Wand: $8-2h\\ge0$, also $h\\le4$.\n\nAlso fallen die Schatten von 1-m-Brett und 3-m-Plattform auf den Boden, der Schatten der 5-m-Plattform fällt auf die Wand."
