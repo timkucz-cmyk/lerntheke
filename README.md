@@ -382,7 +382,8 @@ Die App folgt dem **LMG-Unterricht-Design-System** (`Schule/2526/Claude_Design/`
   rechts den Knopf „QR-Code“. Er öffnet ein Fenster mit großem QR-Code der aktuellen Adresse
   (für den Beamer) und „Link kopieren“. Code in `app/qr-teilen.js` (eigener Encoder, keine
   Abhängigkeit; dieselbe Datei wie in den Simulationen), eingesetzt über `qrKnopf()` in `app/app.js`.
-  Neue Themen bekommen ihn automatisch.
+  Neue Themen bekommen ihn automatisch. Links daneben kopiert „Link kopieren“ dieselbe Adresse
+  (Tim, 28.12.2026); auf schmalen Bildschirmen zeigen beide Knöpfe nur ihr Symbol.
 
 Für ein neues Thema muss an der Gestaltung nichts angepasst werden. Soll ein weiteres Fach
 eine eigene Farbe bekommen, genügt ein Block `html[data-fach="…"]` in `app/style.css`

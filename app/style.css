@@ -920,7 +920,7 @@ body.start main { max-width: none; padding: 0; }
 }
 .band-link { color: #fff; font-weight: 600; font-size: 15px; min-height: var(--tap); display: inline-flex; align-items: center; }
 .band-aktionen { display: flex; align-items: center; gap: .9rem; }
-.band-kompakt .qr-knopf { margin-left: auto; }
+.band-kompakt .qr-gruppe { margin-left: auto; }
 .band-held { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 1rem 2rem; }
 .band-text { min-width: 0; }
 .band h1 { color: #fff; font-size: clamp(30px, 5vw, 44px); font-weight: 800; letter-spacing: -.02em; line-height: 1.05; margin: 0; }
@@ -957,6 +957,13 @@ body.start main { max-width: none; padding: 0; }
 .band-rolle button {
   border: 0; background: none; font: inherit; font-size: 14px; font-weight: 600; color: #4b5057;
   text-decoration: underline; cursor: pointer; min-height: 40px; padding: 0 .6rem;
+}
+/* Schmal: Titel in eigener Zeile unter den Knöpfen, sonst bleibt neben Link und QR-Code kein Platz (28.12.2026) */
+@media (max-width: 60rem) {
+  .band-kompakt .band-innen { flex-wrap: wrap; gap: .5rem; }
+  .band-kompakt .band-text { order: 1; flex: 1 0 100%; }
+  .band-kompakt .band-rechts { margin-left: auto; }
+  .band-kompakt .band-rechts + .qr-gruppe { margin-left: 0; }
 }
 @media (max-width: 40rem) {
   .band-kompakt .band-unter { display: none; }

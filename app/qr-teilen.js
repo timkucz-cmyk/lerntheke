@@ -1,7 +1,9 @@
-/* qr-teilen.js – QR-Code der aktuellen Seite oben rechts (LMG-Plattformen)
+/* qr-teilen.js – Link und QR-Code der aktuellen Seite oben rechts (LMG-Plattformen)
  *
  * Tim, 23.11.2026: In allen Lerntheken und Simulationen oben rechts ein QR-Code, damit die
  * Lehrkraft die Seite bequem mit den Schülerinnen und Schülern teilen kann.
+ *
+ * Tim, 28.12.2026: links daneben „Link kopieren“, damit er Links zu Hause verteilen kann.
  *
  * Eigenständig, ohne Abhängigkeiten, klassisches Skript (läuft auch über file://).
  * Gleiche Datei in beiden Repos: Lerntheke/app/qr-teilen.js und Simulationen/assets/qr-teilen.js.
@@ -14,7 +16,8 @@
  *     – .st-leiste-innen (Startseiten im LMG-Design)
  *     – jedes Element mit [data-qr-teilen] (leerer Platzhalter, wird zum Knopf)
  *   Seiten, die ihren Kopf selbst zeichnen (Lerntheke), setzen QRTeilen.knopfHtml() ein.
- *   Klick auf .qr-knopf öffnet ein Fenster mit großem QR-Code der aktuellen Adresse.
+ *   Klick auf .qr-knopf öffnet ein Fenster mit großem QR-Code der aktuellen Adresse,
+ *   Klick auf .link-knopf kopiert dieselbe Adresse. Beide stehen in .qr-gruppe.
  *
  * Farben: nur LMG-Tokenwerte (#fff, #17181a, #f6f6f4) bzw. Systemfarben Canvas/CanvasText; der QR-Code selbst ist immer schwarz auf weiß.
  *
@@ -300,16 +303,20 @@
   /* ═════════════════════════════ Knopf und Fenster ═════════════════════════════ */
 
   var CSS =
-    '.qr-knopf{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:4px 12px 4px 4px;margin:0;' +
+    '.qr-gruppe{display:inline-flex;align-items:center;gap:8px;flex:none}' +
+    '.qr-knopf,.link-knopf{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:4px 12px 4px 4px;margin:0;' +
     'border:1px solid rgba(0,0,0,.18);border-radius:10px;background:#fff;color:#17181a;font:inherit;font-size:15px;' +
     'font-weight:600;line-height:1;cursor:pointer;flex:none;white-space:nowrap}' +
-    '.qr-knopf:hover{background:#f6f6f4}' +
-    '.qr-knopf:focus-visible{outline:2px solid currentColor;outline-offset:2px}' +
+    '.qr-knopf:hover,.link-knopf:hover{background:#f6f6f4}' +
+    '.qr-knopf:focus-visible,.link-knopf:focus-visible{outline:2px solid currentColor;outline-offset:2px}' +
     '.qr-knopf svg{width:34px;height:34px;display:block}' +
-    '@media (max-width:599px){.qr-knopf{padding:4px}.qr-knopf .qr-text{display:none}}' +
+    '.link-knopf{padding:4px 12px;justify-content:center}' +
+    '.link-knopf svg{width:20px;height:20px;display:block;flex:none}' +
+    '.qr-status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}' +
+    '@media (max-width:599px){.qr-gruppe{gap:6px}.qr-knopf,.link-knopf{padding:4px;min-width:44px}.qr-gruppe .qr-text{display:none}}' +
     '.qr-zeile{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 10px}' +
     '.qr-zeile > .backlink,.qr-zeile > .krumen{margin:0}' +
-    '.st-leiste-innen > .qr-knopf{margin-left:auto}' +
+    '.st-leiste-innen > .qr-gruppe{margin-left:auto}' +
     '.qr-fenster{border:0;border-radius:16px;padding:20px;width:min(92vw,640px);max-height:94vh;' +
     'background:Canvas;color:CanvasText;box-shadow:0 20px 60px rgba(0,0,0,.35)}' +
     '.qr-fenster::backdrop{background:rgba(10,12,14,.72)}' +
@@ -320,7 +327,7 @@
     '.qr-fenster button{min-height:44px;padding:0 18px;border-radius:10px;border:1px solid rgba(127,127,127,.5);' +
     'background:transparent;color:inherit;font:inherit;font-weight:600;cursor:pointer}' +
     '.qr-fenster button.qr-primaer{background:CanvasText;border-color:CanvasText;color:Canvas}' +
-    '@media print{.qr-knopf,.qr-fenster{display:none!important}}';
+    '@media print{.qr-gruppe,.qr-knopf,.qr-fenster{display:none!important}}';
 
   var ICON = '<svg viewBox="0 0 29 29" aria-hidden="true" shape-rendering="crispEdges">' +
     '<rect width="29" height="29" fill="#fff"/><path fill="#000" d="' +
@@ -330,10 +337,22 @@
     'M13 2h2v2h-2zM13 6h3v3h-3zM13 11h2v2h-2zM2 13h3v2h-3zM7 13h4v2h-4zM13 14h3v3h-3zM18 13h2v3h-2z' +
     'M22 13h5v2h-5zM18 18h3v3h-3zM23 18h4v2h-4zM13 19h2v2h-2zM13 23h3v4h-3zM18 23h2v4h-2zM22 22h2v2h-2zM25 24h2v3h-2z"/></svg>';
 
+  function strichIcon(pfad) {
+    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" ' +
+      'stroke-linejoin="round" aria-hidden="true">' + pfad + '</svg>';
+  }
+  var LINK_ICON = strichIcon('<path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/>' +
+    '<path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/>');
+  var HAKEN_ICON = strichIcon('<path d="M5 13l4.5 4.5L19 7"/>');
+  var LINK_INHALT = LINK_ICON + '<span class="qr-text">Link kopieren</span>';
+
+  /** „Link kopieren“ und „QR-Code“ nebeneinander. */
   function knopfHtml() {
-    return '<button type="button" class="qr-knopf noprint" title="QR-Code dieser Seite zum Teilen anzeigen" ' +
+    return '<span class="qr-gruppe noprint"><button type="button" class="link-knopf" ' +
+      'title="Link dieser Seite kopieren" aria-label="Link dieser Seite kopieren">' + LINK_INHALT + '</button>' +
+      '<button type="button" class="qr-knopf noprint" title="QR-Code dieser Seite zum Teilen anzeigen" ' +
       'aria-label="QR-Code dieser Seite zum Teilen anzeigen" aria-haspopup="dialog">' + ICON +
-      '<span class="qr-text">QR-Code</span></button>';
+      '<span class="qr-text">QR-Code</span></button></span>';
   }
 
   function esc(s) {
@@ -372,9 +391,48 @@
       knopf.textContent = ok ? 'Kopiert' : 'Kopieren nicht möglich';
       setTimeout(function () { knopf.textContent = 'Link kopieren'; }, 1800);
     }
+    inZwischenablage(url, knopf.closest('dialog'), fertig);
+  }
+
+  /** Kopiert url und ruft fertig(ok) auf. Ersatzweg über ein Textfeld, falls die Zwischenablage gesperrt ist. */
+  function inZwischenablage(url, ort, fertig) {
+    function ersatz() {
+      var aktiv = document.activeElement, feld = document.createElement('textarea'), ok = false;
+      feld.value = url;
+      feld.setAttribute('readonly', '');
+      feld.style.cssText = 'position:fixed;top:0;left:0;opacity:0;font-size:16px';
+      (ort || document.body).appendChild(feld);
+      feld.select();
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      feld.remove();
+      if (aktiv && aktiv.focus) aktiv.focus();
+      fertig(ok);
+    }
     if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(url).then(function () { fertig(true); }, function () { fertig(false); });
-    } else fertig(false);
+      navigator.clipboard.writeText(url).then(function () { fertig(true); }, ersatz);
+    } else ersatz();
+  }
+
+  var status = null;
+  function linkKopieren(knopf) {
+    inZwischenablage(location.href, null, function (ok) {
+      if (!ok) { oeffnen(); return; }                          // Adresse steht im Fenster zum Markieren
+      if (!status) {
+        status = document.createElement('div');
+        status.className = 'qr-status';
+        status.setAttribute('role', 'status');
+        document.body.appendChild(status);
+      }
+      clearTimeout(knopf._qrZeit);
+      knopf.style.width = knopf.offsetWidth + 'px';            // Breite halten, damit der Kopf nicht springt
+      knopf.innerHTML = HAKEN_ICON + '<span class="qr-text">Kopiert</span>';
+      status.textContent = 'Link kopiert';
+      knopf._qrZeit = setTimeout(function () {
+        knopf.innerHTML = LINK_INHALT;
+        knopf.style.width = '';
+        status.textContent = '';
+      }, 1800);
+    });
   }
 
   function einhaengen(wurzel) {
@@ -411,7 +469,9 @@
 
   document.addEventListener('click', function (e) {
     var k = e.target.closest && e.target.closest('.qr-knopf');
-    if (k) { e.preventDefault(); oeffnen(); }
+    if (k) { e.preventDefault(); oeffnen(); return; }
+    k = e.target.closest && e.target.closest('.link-knopf');
+    if (k) { e.preventDefault(); linkKopieren(k); }
   });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
   else start();
